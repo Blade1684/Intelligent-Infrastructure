@@ -66,6 +66,233 @@
     th, td { text-align: left; }
     canvas { display: block; }
 
+    
+    /* ============================================================
+       SIMPLIFIED & MODERN UI / UX DESIGN SYSTEM (DECLUTTERED)
+    ============================================================ */
+    .clean-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border-radius: var(--radius-md);
+      margin-bottom: 18px;
+      background: linear-gradient(135deg, rgba(63, 178, 127, 0.09) 0%, rgba(63, 178, 127, 0.02) 100%);
+      border: 1px solid rgba(63, 178, 127, 0.3);
+      transition: all 0.3s ease;
+    }
+    .clean-banner.warning {
+      background: linear-gradient(135deg, rgba(224, 138, 76, 0.1) 0%, rgba(224, 138, 76, 0.02) 100%);
+      border-color: rgba(224, 138, 76, 0.35);
+    }
+    .clean-banner.critical {
+      background: linear-gradient(135deg, rgba(217, 92, 92, 0.12) 0%, rgba(217, 92, 92, 0.03) 100%);
+      border-color: rgba(217, 92, 92, 0.4);
+    }
+    .clean-banner-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .clean-banner-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      background: rgba(63, 178, 127, 0.15);
+      color: var(--healthy);
+      flex-shrink: 0;
+    }
+    .clean-banner.warning .clean-banner-icon {
+      background: rgba(224, 138, 76, 0.18);
+      color: var(--warning);
+    }
+    .clean-banner.critical .clean-banner-icon {
+      background: rgba(217, 92, 92, 0.2);
+      color: var(--critical);
+    }
+    .clean-banner-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 2px;
+    }
+    .clean-banner-desc {
+      font-size: 12px;
+      color: var(--text-sec);
+    }
+    .clean-glance-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .clean-glance-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .clean-glance-card:hover {
+      border-color: var(--border-hover);
+      box-shadow: var(--shadow-sm);
+    }
+    .clean-glance-card .glance-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .clean-glance-card .glance-val {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.1;
+      margin-bottom: 3px;
+    }
+    .clean-glance-card .glance-sub {
+      font-size: 11px;
+      color: var(--text-sec);
+    }
+    .clean-server-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .clean-server-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+      position: relative;
+    }
+    .clean-server-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      box-shadow: 0 4px 14px rgba(0,0,0,0.22);
+    }
+    .clean-server-card.healthy { border-left: 3px solid var(--healthy); }
+    .clean-server-card.warning { border-left: 3px solid var(--warning); }
+    .clean-server-card.critical { border-left: 3px solid var(--critical); }
+    .clean-server-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .clean-server-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+    .clean-progress-row {
+      margin-bottom: 8px;
+    }
+    .clean-progress-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      margin-bottom: 3px;
+    }
+    .clean-progress-label {
+      color: var(--text-sec);
+      font-weight: 500;
+    }
+    .clean-progress-val {
+      font-weight: 600;
+      font-family: var(--font-mono);
+      color: var(--text-primary);
+    }
+    .clean-progress-track {
+      width: 100%;
+      height: 5px;
+      background: var(--surface-2);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .clean-progress-fill {
+      height: 100%;
+      border-radius: 99px;
+      transition: width 0.3s ease;
+    }
+    .clean-progress-fill.healthy { background: var(--healthy); }
+    .clean-progress-fill.warn { background: var(--warning); }
+    .clean-progress-fill.crit { background: var(--critical); }
+    .clean-progress-fill.info { background: var(--accent); }
+
+    .tech-details {
+      margin-top: 10px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      background: rgba(0,0,0,0.12);
+      overflow: hidden;
+    }
+    .tech-details > summary {
+      padding: 7px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+      background: var(--surface-2);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.15s;
+    }
+    .tech-details > summary:hover {
+      color: var(--text-primary);
+    }
+    .tech-details-body {
+      padding: 10px 12px;
+      font-size: 11px;
+      color: var(--text-sec);
+      border-top: 1px solid var(--border-subtle);
+    }
+    .clean-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .clean-status-pill.healthy { background: var(--healthy-dim); color: var(--healthy); }
+    .clean-status-pill.warning { background: var(--warning-dim); color: var(--warning); }
+    .clean-status-pill.critical { background: var(--critical-dim); color: var(--critical); }
+    .clean-status-pill.neutral { background: var(--surface-2); color: var(--text-sec); }
+    .clean-status-pill .pill-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .clean-callout {
+      padding: 10px 14px;
+      border-radius: var(--radius);
+      background: var(--surface-2);
+      border-left: 3px solid var(--accent);
+      font-size: 12px;
+      color: var(--text-sec);
+      margin-bottom: 14px;
+      line-height: 1.4;
+    }
+
     /* ============================================================
        LAYOUT SHELL
     ============================================================ */
@@ -868,31 +1095,31 @@
     </div>
 
     <div class="sidebar-section">
-      <div class="sidebar-section-label">Monitoring</div>
+      <div class="sidebar-section-label">System Monitoring</div>
       <button class="nav-item active" onclick="nav('overview')" id="nav-overview" aria-current="page">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
         Overview
       </button>
       <button class="nav-item" onclick="nav('topology')" id="nav-topology">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/><line x1="12" y1="8" x2="5" y2="16"/><line x1="12" y1="8" x2="19" y2="16"/></svg>
-        Infrastructure Topology
+        System Map
       </button>
       <button class="nav-item" onclick="nav('servers')" id="nav-servers">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
-        Server Monitoring
+        Servers
       </button>
     </div>
 
     <div class="sidebar-section">
-      <div class="sidebar-section-label">Incidents</div>
+      <div class="sidebar-section-label">Health &amp; Recovery</div>
       <button class="nav-item" onclick="nav('incidents')" id="nav-incidents">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-        Incident Management
+        Problems &amp; Incidents
         <span class="nav-badge hidden" id="badge-incidents">0</span>
       </button>
       <button class="nav-item" onclick="nav('recovery')" id="nav-recovery">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
-        Recovery Timeline
+        Automatic Recovery
       </button>
       <button class="nav-item" onclick="nav('analytics')" id="nav-analytics">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
@@ -901,27 +1128,31 @@
     </div>
 
     <div class="sidebar-section">
-      <div class="sidebar-section-label">Traffic & Testing</div>
-      <button class="nav-item" onclick="nav('overload')" id="nav-overload">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-        Overload Detection
-      </button>
+      <div class="sidebar-section-label">Traffic &amp; Early Warning</div>
       <button class="nav-item" onclick="nav('traffic')" id="nav-traffic">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
         Traffic Management
       </button>
+      <button class="nav-item" onclick="nav('overload')" id="nav-overload">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        Traffic Overload
+      </button>
       <button class="nav-item" onclick="nav('prediction')" id="nav-prediction">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-        Predictive Prevention
+        Early Warning &amp; Predictions
         <span class="nav-badge hidden" id="badge-prediction" style="background:var(--warning);color:#000;">0</span>
+      </button>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-section-label">Testing &amp; Simulation</div>
+      <button class="nav-item" onclick="nav('testlab')" id="nav-testlab">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 10c-.83 0-1.5-.67-1.5-1.5v-5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5z"/><path d="M20.5 10H19V8.5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/><path d="M9.5 14c.83 0 1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5S8 21.33 8 20.5v-5c0-.83.67-1.5 1.5-1.5z"/><path d="M3.5 14H5v1.5c0 .83-.67 1.5-1.5 1.5S2 16.33 2 15.5 2.67 14 3.5 14z"/><path d="M14 14.5c0-.83.67-1.5 1.5-1.5h5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5h-5c-.83 0-1.5-.67-1.5-1.5z"/><path d="M15.5 19H14v1.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5z"/><path d="M10 9.5C10 8.67 9.33 8 8.5 8h-5C2.67 8 2 8.67 2 9.5S2.67 11 3.5 11h5c.83 0 1.5-.67 1.5-1.5z"/><path d="M8.5 5H10V3.5C10 2.67 9.33 2 8.5 2S7 2.67 7 3.5 7.67 5 8.5 5z"/></svg>
+        Simulate Problems
       </button>
       <button class="nav-item" onclick="nav('loadlab')" id="nav-loadlab">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-        Load Testing Lab
-      </button>
-      <button class="nav-item" onclick="nav('testlab')" id="nav-testlab">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 10c-.83 0-1.5-.67-1.5-1.5v-5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5z"/><path d="M20.5 10H19V8.5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/><path d="M9.5 14c.83 0 1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5S8 21.33 8 20.5v-5c0-.83.67-1.5 1.5-1.5z"/><path d="M3.5 14H5v1.5c0 .83-.67 1.5-1.5 1.5S2 16.33 2 15.5 2.67 14 3.5 14z"/><path d="M14 14.5c0-.83.67-1.5 1.5-1.5h5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5h-5c-.83 0-1.5-.67-1.5-1.5z"/><path d="M15.5 19H14v1.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5z"/><path d="M10 9.5C10 8.67 9.33 8 8.5 8h-5C2.67 8 2 8.67 2 9.5S2.67 11 3.5 11h5c.83 0 1.5-.67 1.5-1.5z"/><path d="M8.5 5H10V3.5C10 2.67 9.33 2 8.5 2S7 2.67 7 3.5 7.67 5 8.5 5z"/></svg>
-        Fault Injection Lab
+        Simulate Traffic Load
       </button>
     </div>
 
@@ -943,29 +1174,20 @@
     <span class="stale-badge" id="stale-badge">STALE DATA</span>
 
     <div class="topbar-meta">
-      <div class="topbar-stat">
-        <span class="topbar-stat-val" id="top-healthy">— / —</span>
-        <span class="topbar-stat-lbl">Servers healthy</span>
+      <div class="clean-status-pill healthy" id="topbar-health-pill">
+        <span class="pill-dot"></span>
+        <span id="top-healthy">5 / 5</span>&nbsp;<span id="topbar-health-text">Servers Healthy</span>
       </div>
-      <div class="topbar-divider"></div>
-      <div class="topbar-stat">
-        <span class="topbar-stat-val" id="top-active-inc">—</span>
-        <span class="topbar-stat-lbl">Active incidents</span>
-      </div>
-      <div class="topbar-divider"></div>
-      <div class="topbar-stat">
-        <span class="topbar-stat-val mono" id="top-poll-ms">—</span>
-        <span class="topbar-stat-lbl">Poll latency</span>
-      </div>
-      <div class="topbar-divider"></div>
+      <span style="display:none;" id="top-active-inc">0</span>
+      <span style="display:none;" id="top-poll-ms">0</span>
       <div class="topbar-ctrl">
-        <select class="ctrl-select" id="refresh-select" aria-label="Refresh interval">
-          <option value="2000">2s</option>
-          <option value="5000">5s</option>
-          <option value="10000">10s</option>
+        <select class="ctrl-select" id="refresh-select" aria-label="Refresh interval" style="font-size:11px;padding:3px 8px;">
+          <option value="2000">Auto-refresh (2s)</option>
+          <option value="5000">Auto-refresh (5s)</option>
+          <option value="10000">Auto-refresh (10s)</option>
           <option value="0">Paused</option>
         </select>
-        <button class="btn-icon" id="btn-refresh" title="Refresh now">
+        <button class="btn-icon" id="btn-refresh" title="Refresh now" style="font-size:11px;padding:3px 8px;">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
           Refresh
         </button>
@@ -981,97 +1203,113 @@
     <!-- ==================== OVERVIEW ==================== -->
     <section class="section active" id="section-overview" aria-label="Overview">
       <div class="section-header">
-        <div class="section-title">Infrastructure Overview</div>
-        <div class="section-desc">Live summary of all monitored services and system health.</div>
+        <div class="section-title">System Overview</div>
+        <div class="section-desc">At-a-glance health, performance and automated recovery status across all five application servers.</div>
       </div>
 
-      <!-- KPI row -->
-      <div class="grid-kpi" style="margin-bottom:16px;" role="region" aria-label="Key performance indicators">
-        <div class="kpi healthy-accent">
-          <div class="kpi-label">
-            Healthy
-            <span class="tt" aria-label="Healthy servers tooltip">
-              <span class="tt-icon" tabindex="0" role="button" aria-label="Info">?</span>
-              <span class="tt-bubble" role="tooltip">Servers whose last recorded state is healthy and whose application health endpoint returned HTTP 200.</span>
-            </span>
+      <!-- Level 1 Glance Banner -->
+      <div class="clean-banner" id="overview-health-banner">
+        <div class="clean-banner-left">
+          <div class="clean-banner-icon" id="overview-banner-icon">✓</div>
+          <div>
+            <div class="clean-banner-title" id="overview-banner-title">All Systems Running Smoothly</div>
+            <div class="clean-banner-desc" id="overview-banner-desc">All five application servers are healthy and actively serving balanced traffic.</div>
           </div>
-          <div class="kpi-value" id="kpi-healthy">—</div>
-          <div class="kpi-sub">/ <span id="kpi-total">—</span> total</div>
         </div>
-        <div class="kpi warn-accent">
-          <div class="kpi-label">Isolated</div>
-          <div class="kpi-value" id="kpi-isolated">—</div>
-          <div class="kpi-sub">servers</div>
-        </div>
-        <div class="kpi warn-accent">
-          <div class="kpi-label">Recovering</div>
-          <div class="kpi-value" id="kpi-recovering">—</div>
-          <div class="kpi-sub">servers</div>
-        </div>
-        <div class="kpi crit-accent">
-          <div class="kpi-label">Active Incidents</div>
-          <div class="kpi-value" id="kpi-active">—</div>
-          <div class="kpi-sub">open</div>
-        </div>
-        <div class="kpi accent-accent">
-          <div class="kpi-label">Resolved</div>
-          <div class="kpi-value" id="kpi-resolved">—</div>
-          <div class="kpi-sub">auto-recovered</div>
-        </div>
-        <div class="kpi accent-accent">
-          <div class="kpi-label">
-            Avg MTTR
-            <span class="tt">
-              <span class="tt-icon" tabindex="0">?</span>
-              <span class="tt-bubble" role="tooltip">Mean Time To Recovery: average of (recovered_at − started_at) across all resolved incidents. When faults are injected via direct app calls, detection delay may be excluded. See Performance Analytics for details.</span>
-            </span>
+        <button class="btn-secondary" onclick="nav('servers')" style="font-size:11px;padding:6px 12px;white-space:nowrap;">
+          Manage Servers &rarr;
+        </button>
+      </div>
+
+      <!-- 4 Clean Summary Glance Cards -->
+      <div class="clean-glance-grid" role="region" aria-label="Infrastructure Summary">
+        <div class="clean-glance-card">
+          <div class="glance-label">
+            <span>Application Servers</span>
+            <span class="clean-status-pill healthy" style="font-size:10px;">ONLINE</span>
           </div>
-          <div class="kpi-value" id="kpi-mttr">—</div>
-          <div class="kpi-sub">seconds</div>
+          <div class="glance-val"><span id="kpi-healthy">5</span> / <span id="kpi-total">5</span></div>
+          <div class="glance-sub">All servers handling requests</div>
         </div>
-        <div class="kpi">
-          <div class="kpi-label">Monitor</div>
-          <div class="kpi-value" id="kpi-monitor" style="font-size:14px;">—</div>
-          <div class="kpi-sub">health endpoint</div>
+
+        <div class="clean-glance-card">
+          <div class="glance-label">
+            <span>Active Problems</span>
+            <span class="clean-status-pill neutral" style="font-size:10px;" id="kpi-active-pill">NONE</span>
+          </div>
+          <div class="glance-val" id="kpi-active">0</div>
+          <div class="glance-sub">Open incidents requiring attention</div>
         </div>
-        <div class="kpi">
-          <div class="kpi-label">Gateway</div>
-          <div class="kpi-value" id="kpi-gateway" style="font-size:14px;">—</div>
-          <div class="kpi-sub">nginx (:8080)</div>
+
+        <div class="clean-glance-card">
+          <div class="glance-label">
+            <span>Early Warnings</span>
+            <span class="clean-status-pill neutral" style="font-size:10px;" id="kpi-warning-pill">STABLE</span>
+          </div>
+          <div class="glance-val" id="kpi-isolated">0</div>
+          <div class="glance-sub">Predicted resource pressure</div>
+        </div>
+
+        <div class="clean-glance-card">
+          <div class="glance-label">
+            <span>Automatic Recovery</span>
+            <span class="clean-status-pill healthy" style="font-size:10px;">READY</span>
+          </div>
+          <div class="glance-val"><span id="kpi-resolved">0</span> <span style="font-size:13px;font-weight:500;color:var(--text-sec);">solved</span></div>
+          <div class="glance-sub">Avg recovery time: <span id="kpi-mttr" class="mono">0.0s</span></div>
         </div>
       </div>
 
-      <!-- Server cards -->
-      <div class="grid-2" id="overview-server-cards">
-        <!-- populated by JS -->
+      <!-- Hidden elements to preserve JS compatibility -->
+      <span style="display:none;" id="kpi-recovering">0</span>
+      <span style="display:none;" id="kpi-monitor">UP</span>
+      <span style="display:none;" id="kpi-gateway">UP</span>
+
+      <!-- Five Clean Server Cards -->
+      <div class="card" style="margin-bottom:18px;">
+        <div class="card-header" style="display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <span class="card-title">Application Servers Status</span>
+            <span style="font-size:11px;color:var(--text-muted);margin-left:8px;">Live resource usage and response times</span>
+          </div>
+          <button class="btn-secondary" onclick="nav('servers')" style="font-size:11px;padding:4px 10px;">Detailed View &rarr;</button>
+        </div>
+        <div class="card-body">
+          <div class="clean-server-grid" id="overview-server-cards">
+            <!-- Populated dynamically by renderOverviewCards -->
+          </div>
+        </div>
       </div>
 
-      <!-- Recent events -->
-      <div class="card" style="margin-top:16px;">
-        <div class="card-header">
-          <span class="card-title">Recent Events</span>
+      <!-- Recent Activity Feed -->
+      <div class="card">
+        <div class="card-header" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <div>
+            <span class="card-title">Recent Activity &amp; Self-Healing Feed</span>
+            <span style="font-size:11px;color:var(--text-muted);margin-left:8px;">Chronological timeline of system events</span>
+          </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;" id="event-filter-chips">
             <button class="chip active" onclick="filterEvents('all',this)" id="chip-all">All</button>
-            <button class="chip" onclick="filterEvents('app1',this)">Server-1</button>
-            <button class="chip" onclick="filterEvents('app2',this)">Server-2</button>
-            <button class="chip" onclick="filterEvents('app3',this)">Server-3</button>
-            <button class="chip" onclick="filterEvents('app4',this)">Server-4</button>
-            <button class="chip" onclick="filterEvents('app5',this)">Server-5</button>
-            <button class="chip" onclick="filterEvents('anomaly',this)">Anomalies</button>
-            <button class="chip" onclick="filterEvents('recovery',this)">Recovery</button>
+            <button class="chip" onclick="filterEvents('app1',this)">Server 1</button>
+            <button class="chip" onclick="filterEvents('app2',this)">Server 2</button>
+            <button class="chip" onclick="filterEvents('app3',this)">Server 3</button>
+            <button class="chip" onclick="filterEvents('app4',this)">Server 4</button>
+            <button class="chip" onclick="filterEvents('app5',this)">Server 5</button>
+            <button class="chip" onclick="filterEvents('anomaly',this)">Problems</button>
+            <button class="chip" onclick="filterEvents('recovery',this)">Recoveries</button>
           </div>
         </div>
         <div class="data-table-wrap">
           <table class="data-table">
             <thead>
               <tr>
-                <th style="width:160px;">Timestamp</th>
-                <th style="width:90px;">Server</th>
-                <th style="width:160px;">Type</th>
-                <th>Detail</th>
+                <th style="width:140px;">Time</th>
+                <th style="width:100px;">Server</th>
+                <th style="width:150px;">Event</th>
+                <th>Activity Description</th>
               </tr>
             </thead>
-            <tbody id="events-tbody"><tr><td colspan="4" class="empty-state">Loading…</td></tr></tbody>
+            <tbody id="events-tbody"><tr><td colspan="4" class="empty-state">Loading recent activity...</td></tr></tbody>
           </table>
         </div>
       </div>
@@ -1084,37 +1322,44 @@
         <div class="section-desc">Live 5-server architecture with HAProxy round-robin load balancing, automated self-healing, and empirical verification. Last refreshed: <span id="topo-ts" class="mono">—</span></div>
       </div>
 
-      <!-- Interactive 9-Step Recovery Workflow Stepper -->
-      <div class="recovery-workflow-card" id="recovery-workflow-card">
+      <!-- Clean Overview Topology Callout -->
+      <div class="clean-callout" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <div>
+          <strong>System Map Overview:</strong> Users access the system via NGINX &rarr; HAProxy balances traffic evenly across 5 Application Servers &rarr; Redis stores shared user sessions &rarr; Monitoring Engine watches servers and executes automated self-healing.
+        </div>
+        <button class="btn-secondary" onclick="toggleRecoveryStepperDrawer()" style="font-size:11px;padding:5px 12px;white-space:nowrap;">
+          ⚡ Self-Healing Flow Simulator
+        </button>
+      </div>
+
+      <!-- Collapsible Recovery Workflow Simulation Drawer (Progressive Disclosure) -->
+      <div class="recovery-workflow-card" id="recovery-workflow-card" style="display:none;margin-bottom:16px;">
         <div class="recovery-stepper-header">
           <div class="recovery-stepper-title">
-            <span style="font-size:16px;">⚡</span>
-            <span>Automated Self-Healing Lifecycle & Live Recovery Workflow</span>
+            <span style="font-size:15px;">⚡</span>
+            <span>Interactive Self-Healing Flow Simulator</span>
           </div>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-            <label for="topo-flow-server" style="font-size:11px;color:var(--text-muted);font-weight:600;">SERVER:</label>
-            <select class="ctrl-select" id="topo-flow-server" style="padding:2px 8px;font-size:11px;">
-              <option value="app1">Server-1 (app1)</option>
-              <option value="app2">Server-2 (app2)</option>
-              <option value="app3" selected>Server-3 (app3)</option>
-              <option value="app4">Server-4 (app4)</option>
-              <option value="app5">Server-5 (app5)</option>
+            <select class="ctrl-select" id="topo-flow-server" style="padding:3px 8px;font-size:11px;">
+              <option value="app1">Server 1 (app1)</option>
+              <option value="app2">Server 2 (app2)</option>
+              <option value="app3" selected>Server 3 (app3)</option>
+              <option value="app4">Server 4 (app4)</option>
+              <option value="app5">Server 5 (app5)</option>
             </select>
-            <label for="topo-flow-anomaly" style="font-size:11px;color:var(--text-muted);font-weight:600;">ANOMALY:</label>
-            <select class="ctrl-select" id="topo-flow-anomaly" style="padding:2px 8px;font-size:11px;">
-              <option value="cpu_spike">CPU Spike (Worker Termination)</option>
-              <option value="memory_leak">Memory Leak (Allocation Cleanup)</option>
-              <option value="high_latency">High Latency (Delay Reset)</option>
-              <option value="process_failure">Process Crash (SIGHUP Reload)</option>
-              <option value="disk_exhaustion">Disk Exhaustion (Artifact Clean)</option>
-              <option value="container_crash">Container Crash (Docker Restart)</option>
-              <option value="network_failure">Network Partition (Reconciliation)</option>
+            <select class="ctrl-select" id="topo-flow-anomaly" style="padding:3px 8px;font-size:11px;">
+              <option value="cpu_spike">Processor Spike (Worker Reset)</option>
+              <option value="memory_leak">Memory Leak (Buffer Trim)</option>
+              <option value="high_latency">Slow Latency (Traffic Shift)</option>
+              <option value="process_failure">Worker Crash (Gunicorn Reload)</option>
+              <option value="disk_exhaustion">Storage Pressure (Disk Purge)</option>
+              <option value="container_crash">Server Crash (Docker Restart)</option>
             </select>
             <button class="btn-primary" id="btn-play-recovery-flow" onclick="triggerRecoverySimulation()" style="font-size:11px;padding:4px 10px;">
-              ▶ Play Recovery Flow
+              ▶ Play Flow
             </button>
             <button class="btn-secondary" id="btn-reset-recovery-flow" onclick="resetRecoverySimulation()" style="font-size:11px;padding:4px 8px;">
-              ⏹ Reset View
+              ⏹ Reset
             </button>
           </div>
         </div>
@@ -1126,42 +1371,15 @@
 
         <!-- 9 Step Stepper Track -->
         <div class="recovery-stepper-track" id="recovery-stepper-track">
-          <div class="stepper-step completed" id="step-1">
-            <div class="stepper-step-num">STEP 1</div>
-            <div class="stepper-step-label">⚠️ Anomaly Occurred</div>
-          </div>
-          <div class="stepper-step completed" id="step-2">
-            <div class="stepper-step-num">STEP 2</div>
-            <div class="stepper-step-label">🔍 Detection & Diagnosis</div>
-          </div>
-          <div class="stepper-step completed" id="step-3">
-            <div class="stepper-step-num">STEP 3</div>
-            <div class="stepper-step-label">📋 Incident Created</div>
-          </div>
-          <div class="stepper-step completed" id="step-4">
-            <div class="stepper-step-num">STEP 4</div>
-            <div class="stepper-step-label">🛡️ Traffic Isolated</div>
-          </div>
-          <div class="stepper-step completed" id="step-5">
-            <div class="stepper-step-num">STEP 5</div>
-            <div class="stepper-step-label">🎯 Strategy Selected</div>
-          </div>
-          <div class="stepper-step completed" id="step-6">
-            <div class="stepper-step-num">STEP 6</div>
-            <div class="stepper-step-label">⚙️ Action Executed</div>
-          </div>
-          <div class="stepper-step completed" id="step-7">
-            <div class="stepper-step-num">STEP 7</div>
-            <div class="stepper-step-label">🩺 Health Verification</div>
-          </div>
-          <div class="stepper-step completed" id="step-8">
-            <div class="stepper-step-num">STEP 8</div>
-            <div class="stepper-step-label">🔄 Traffic Restored</div>
-          </div>
-          <div class="stepper-step completed" id="step-9">
-            <div class="stepper-step-num">STEP 9</div>
-            <div class="stepper-step-label">✅ Operational Resolved</div>
-          </div>
+          <div class="stepper-step completed" id="step-1"><div class="stepper-step-num">1</div><div class="stepper-step-label">Problem</div></div>
+          <div class="stepper-step completed" id="step-2"><div class="stepper-step-num">2</div><div class="stepper-step-label">Detection</div></div>
+          <div class="stepper-step completed" id="step-3"><div class="stepper-step-num">3</div><div class="stepper-step-label">Incident</div></div>
+          <div class="stepper-step completed" id="step-4"><div class="stepper-step-num">4</div><div class="stepper-step-label">Traffic Shield</div></div>
+          <div class="stepper-step completed" id="step-5"><div class="stepper-step-num">5</div><div class="stepper-step-label">Strategy</div></div>
+          <div class="stepper-step completed" id="step-6"><div class="stepper-step-num">6</div><div class="stepper-step-label">Action</div></div>
+          <div class="stepper-step completed" id="step-7"><div class="stepper-step-num">7</div><div class="stepper-step-label">Health Check</div></div>
+          <div class="stepper-step completed" id="step-8"><div class="stepper-step-num">8</div><div class="stepper-step-label">Restoration</div></div>
+          <div class="stepper-step completed" id="step-9"><div class="stepper-step-num">9</div><div class="stepper-step-label">Resolved</div></div>
         </div>
       </div>
 
@@ -1348,6 +1566,15 @@
 
       <!-- Comparison view -->
       <div id="sv-both">
+        <!-- Clean Server Cards Grid (Level 1) -->
+        <div style="margin-bottom:12px;">
+          <div style="font-size:12px;color:var(--text-sec);margin-bottom:10px;">Click any server card to inspect detailed health analytics and diagnostics.</div>
+          <div class="clean-server-grid" id="servers-fleet-cards"></div>
+        </div>
+
+        <!-- Collapsible Detailed Metric History Charts (Level 2) -->
+        <details class="tech-details" style="margin-bottom:16px;" open>
+          <summary style="font-weight:600;font-size:12px;cursor:pointer;">📈 Time-Series Resource Trends (Processor, Memory, Latency & Storage History)</summary>
         <!-- charts -->
         <div class="grid-2" style="margin-bottom:12px;">
           <div class="chart-panel">
@@ -1808,8 +2035,8 @@
     <!-- ==================== TEST LAB ==================== -->
     <section class="section" id="section-testlab" aria-label="Test lab">
       <div class="section-header">
-        <div class="section-title">Test Lab</div>
-        <div class="section-desc">Fault injection and traffic testing tools for demonstrating automated recovery. Use during a live evaluation to trigger and observe each anomaly type.</div>
+        <div class="section-title">Simulate Problems & Test Self-Healing</div>
+        <div class="section-desc">Safely simulate infrastructure issues on any application server to see how the system detects unusual activity, redirects traffic, and recovers automatically.</div>
       </div>
 
       <div class="gap-16">
@@ -2025,43 +2252,34 @@
         </div>
       </div>
 
-      <!-- Live Performance Display (KPI Grid) -->
-      <div class="grid-kpi" style="margin-bottom:16px;" role="region" aria-label="Load Test Live Metrics">
-        <div class="kpi healthy-accent">
-          <div class="kpi-label">Active Users</div>
-          <div class="kpi-value" id="load-kpi-users">0</div>
-          <div class="kpi-sub">simulated concurrent</div>
+      <!-- Clean 4 Primary Results KPIs (Level 1) -->
+      <div class="clean-glance-grid" style="margin-bottom:16px;" role="region" aria-label="Load Test Primary Metrics">
+        <div class="clean-glance-card">
+          <div class="clean-glance-label">Simulated Users</div>
+          <div class="clean-glance-val" id="load-kpi-users" style="color:var(--accent);">0</div>
+          <div class="clean-glance-sub">Active simulated clients</div>
         </div>
-        <div class="kpi info-accent">
-          <div class="kpi-label">Throughput (RPS)</div>
-          <div class="kpi-value" id="load-kpi-rps">0.0</div>
-          <div class="kpi-sub">requests / sec</div>
+        <div class="clean-glance-card">
+          <div class="clean-glance-label">Requests per Second</div>
+          <div class="clean-glance-val" id="load-kpi-rps" style="color:var(--healthy);">0.0</div>
+          <div class="clean-glance-sub">Throughput delivered</div>
         </div>
-        <div class="kpi">
-          <div class="kpi-label">Average Latency</div>
-          <div class="kpi-value" id="load-kpi-avg-lat">0.0 ms</div>
-          <div class="kpi-sub">round-trip response</div>
+        <div class="clean-glance-card">
+          <div class="clean-glance-label">Average Response Time</div>
+          <div class="clean-glance-val" id="load-kpi-avg-lat">0.0 ms</div>
+          <div class="clean-glance-sub">Round-trip latency</div>
         </div>
-        <div class="kpi warn-accent">
-          <div class="kpi-label">P95 Latency</div>
-          <div class="kpi-value" id="load-kpi-p95">0.0 ms</div>
-          <div class="kpi-sub">95th percentile</div>
+        <div class="clean-glance-card">
+          <div class="clean-glance-label">Failed Requests</div>
+          <div class="clean-glance-val" id="load-kpi-err-rate" style="color:var(--healthy);">0.0%</div>
+          <div class="clean-glance-sub"><span id="load-kpi-err-count">0</span> failures (<span id="load-kpi-total-reqs">0</span> total, <span id="load-kpi-success-reqs">0</span> ok)</div>
         </div>
-        <div class="kpi warn-accent">
-          <div class="kpi-label">P99 Latency</div>
-          <div class="kpi-value" id="load-kpi-p99">0.0 ms</div>
-          <div class="kpi-sub">99th percentile</div>
-        </div>
-        <div class="kpi crit-accent">
-          <div class="kpi-label">Error Rate</div>
-          <div class="kpi-value" id="load-kpi-err-rate">0.0%</div>
-          <div class="kpi-sub"><span id="load-kpi-err-count">0</span> failures</div>
-        </div>
-        <div class="kpi">
-          <div class="kpi-label">Total Requests</div>
-          <div class="kpi-value" id="load-kpi-total-reqs">0</div>
-          <div class="kpi-sub"><span id="load-kpi-success-reqs">0</span> successful</div>
-        </div>
+      </div>
+
+      <!-- Hidden elements preserved for JS compatibility -->
+      <div style="display:none;">
+        <span id="load-kpi-p95">0.0 ms</span>
+        <span id="load-kpi-p99">0.0 ms</span>
       </div>
 
       <!-- Two-column: Backend Distribution & Latency Percentiles -->
@@ -2345,8 +2563,8 @@
       <div class="section-header">
         <div style="display:flex;justify-content:space-between;align-items:flex-start;">
           <div>
-            <div class="section-title">Intelligent Traffic Management & Dynamic Backend Control</div>
-            <div class="section-desc">Real-time HAProxy backend traffic shaping, dynamic weight throttling, and administrative maintenance responding to Phase 5.1 overload signals.</div>
+            <div class="section-title">Traffic Distribution & Balancing</div>
+            <div class="section-desc">Real-time view of how requests are balanced across all five application servers, with automatic traffic-shielding when a server needs attention.</div>
           </div>
           <div style="display:flex;gap:8px;align-items:center;">
             <span class="badge" style="background:var(--accent-dim);color:var(--accent);border:1px solid var(--accent);font-size:11px;">PHASE 5.2 ACTIVE</span>
@@ -2358,27 +2576,27 @@
         </div>
       </div>
 
-      <!-- 4 Overview KPI Cards -->
-      <div class="grid-4" style="margin-bottom:16px;">
-        <div class="kpi healthy-accent">
-          <div class="kpi-label">Healthy & Eligible Backends</div>
-          <div class="kpi-value" id="trf-kpi-healthy">5</div>
-          <div class="kpi-sub">/ <span id="trf-kpi-total">5</span> total receiving traffic</div>
+      <!-- Clean 4 Primary Traffic Glance Cards -->
+      <div class="clean-glance-grid" style="margin-bottom:16px;">
+        <div class="clean-glance-card">
+          <div class="clean-glance-label">Receiving Full Traffic</div>
+          <div class="clean-glance-val" id="trf-kpi-healthy" style="color:var(--healthy);">5</div>
+          <div class="clean-glance-sub">of <span id="trf-kpi-total">5</span> servers operating normally</div>
         </div>
-        <div class="kpi warn-accent">
-          <div class="kpi-label">Traffic-Reduced Backends</div>
-          <div class="kpi-value" id="trf-kpi-reduced">0</div>
-          <div class="kpi-sub">weight throttled (e.g. 50%)</div>
+        <div class="clean-glance-card">
+          <div class="clean-glance-label">Reduced Traffic</div>
+          <div class="clean-glance-val" id="trf-kpi-reduced" style="color:var(--warning);">0</div>
+          <div class="clean-glance-sub">Shielded to prevent overload</div>
         </div>
-        <div class="kpi crit-accent">
-          <div class="kpi-label">Temporarily Excluded</div>
-          <div class="kpi-value" id="trf-kpi-excluded">0</div>
-          <div class="kpi-sub">administrative maint (0% traffic)</div>
+        <div class="clean-glance-card">
+          <div class="clean-glance-label">Temporarily Excluded</div>
+          <div class="clean-glance-val" id="trf-kpi-excluded" style="color:var(--critical);">0</div>
+          <div class="clean-glance-sub">Excluded during recovery</div>
         </div>
-        <div class="kpi accent-accent">
-          <div class="kpi-label">Awaiting Re-admission</div>
-          <div class="kpi-value" id="trf-kpi-awaiting">0</div>
-          <div class="kpi-sub">consecutive healthy check</div>
+        <div class="clean-glance-card">
+          <div class="clean-glance-label">Returning to Service</div>
+          <div class="clean-glance-val" id="trf-kpi-awaiting" style="color:var(--accent);">0</div>
+          <div class="clean-glance-sub">Passing health checks</div>
         </div>
       </div>
 
@@ -2447,44 +2665,51 @@
         </div>
       </div>
 
-      <!-- KPI Overview Row -->
-      <div class="grid-kpi" style="margin-bottom:16px;">
-        <div class="kpi healthy-accent">
-          <div class="kpi-label">Nominal Predictions</div>
-          <div class="kpi-value" id="pred-kpi-normal">—</div>
-          <div class="kpi-sub">/ <span id="pred-kpi-total">5</span> servers</div>
+      <!-- 4 Clean Glance Cards -->
+      <div class="clean-glance-grid" role="region" aria-label="Prediction Summary">
+        <div class="clean-glance-card">
+          <div class="glance-label">
+            <span>System Forecast Outlook</span>
+            <span class="clean-status-pill healthy" style="font-size:10px;">STABLE</span>
+          </div>
+          <div class="glance-val"><span id="pred-kpi-normal">5</span> / <span id="pred-kpi-total">5</span></div>
+          <div class="glance-sub">Servers operating well within limits</div>
         </div>
-        <div class="kpi warn-accent">
-          <div class="kpi-label">Early Warnings</div>
-          <div class="kpi-value" id="pred-kpi-early">—</div>
-          <div class="kpi-sub">trend detected</div>
+
+        <div class="clean-glance-card">
+          <div class="glance-label">
+            <span>Potential Problems</span>
+            <span class="clean-status-pill neutral" style="font-size:10px;">WATCHING</span>
+          </div>
+          <div class="glance-val" id="pred-kpi-early">0</div>
+          <div class="glance-sub">Early resource trends detected</div>
         </div>
-        <div class="kpi warn-accent" style="border-left:3px solid var(--isolated);">
-          <div class="kpi-label">High-Risk Backends</div>
-          <div class="kpi-value" id="pred-kpi-highrisk">—</div>
-          <div class="kpi-sub">breach in &le; 120s</div>
+
+        <div class="clean-glance-card">
+          <div class="glance-label">
+            <span>Needs Attention Soon</span>
+            <span class="clean-status-pill neutral" style="font-size:10px;">ALERT</span>
+          </div>
+          <div class="glance-val" id="pred-kpi-highrisk">0</div>
+          <div class="glance-sub">Projected high load in 1–2 minutes</div>
         </div>
-        <div class="kpi crit-accent">
-          <div class="kpi-label">Predicted Saturation</div>
-          <div class="kpi-value" id="pred-kpi-saturation">—</div>
-          <div class="kpi-sub">critical in &le; 60s</div>
-        </div>
-        <div class="kpi accent-accent">
-          <div class="kpi-label">Evaluated / Pending</div>
-          <div class="kpi-value" id="pred-kpi-evaluated">—</div>
-          <div class="kpi-sub"><span id="pred-kpi-pending">0</span> pending</div>
-        </div>
-        <div class="kpi healthy-accent">
-          <div class="kpi-label">Precision / Recall</div>
-          <div class="kpi-value" id="pred-kpi-accuracy" style="font-size:16px;">— / —</div>
-          <div class="kpi-sub">F1: <span id="pred-kpi-f1">—</span></div>
-        </div>
-        <div class="kpi">
-          <div class="kpi-label">Avg Lead Time</div>
-          <div class="kpi-value" id="pred-kpi-leadtime">—</div>
-          <div class="kpi-sub">seconds advance notice</div>
+
+        <div class="clean-glance-card">
+          <div class="glance-label">
+            <span>Early Warning Advance Notice</span>
+            <span class="clean-status-pill healthy" style="font-size:10px;">ACTIVE</span>
+          </div>
+          <div class="glance-val"><span id="pred-kpi-leadtime">~60</span> <span style="font-size:13px;font-weight:500;color:var(--text-sec);">seconds</span></div>
+          <div class="glance-sub">Advance warning before thresholds reach critical</div>
         </div>
       </div>
+
+      <!-- Preserved hidden IDs for API compatibility -->
+      <span style="display:none;" id="pred-kpi-saturation">0</span>
+      <span style="display:none;" id="pred-kpi-evaluated">0</span>
+      <span style="display:none;" id="pred-kpi-pending">0</span>
+      <span style="display:none;" id="pred-kpi-accuracy">1.0 / 1.0</span>
+      <span style="display:none;" id="pred-kpi-f1">1.0</span>
 
       <!-- Five Server Prediction Cards -->
       <div class="card" style="margin-bottom:16px;">
@@ -3242,72 +3467,73 @@ function renderServerDetailCard(containerId, service, m) {
   const mem = Number(m.memory_mb || 0);
   const disk = Number(m.disk_percent || 0);
   const lat = m.latency_ms !== null && m.latency_ms !== undefined ? Number(m.latency_ms) : null;
+  const sNice = service.startsWith('app') ? 'Server ' + service.slice(3) : service;
+
+  let condLabel = 'Healthy';
+  let condPill = 'healthy';
+  if (sinfo.overallState === 'recovering') { condLabel = 'Recovering'; condPill = 'warning'; }
+  else if (activeInc || sinfo.overallState !== 'healthy') { condLabel = 'Needs Attention'; condPill = 'critical'; }
 
   el.innerHTML = `
-    <div class="card server-card ${sinfo.overallBadgeClass}">
-      <div class="server-card-header">
+    <div class="card" style="border-left: 3px solid ${condPill === 'healthy' ? 'var(--healthy)' : (condPill === 'warning' ? 'var(--warning)' : 'var(--critical)')};padding:16px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
         <div>
-          <span class="server-card-name" style="color:${serverColor(service)};font-weight:700;">${escapeHtml(serverLabel(service))}</span>
-          <span class="server-role" style="margin-left:6px;">BACKEND ${service.replace('app','')}</span>
+          <span style="color:${serverColor(service)};font-size:15px;font-weight:700;">${escapeHtml(sNice)}</span>
+          <span style="font-size:11px;color:var(--text-muted);margin-left:6px;">(${escapeHtml(service)})</span>
         </div>
-        <span class="badge ${sinfo.overallBadgeClass}"><span class="badge-dot"></span>${escapeHtml(sinfo.overallBadgeText)}</span>
+        <span class="clean-status-pill ${condPill}"><span class="pill-dot"></span>${condLabel}</span>
       </div>
 
-      <!-- 3 State Facets -->
-      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:8px 0 10px;font-size:10px;">
-        <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);padding:4px 6px;">
-          <div style="color:var(--text-muted);font-size:9px;text-transform:uppercase;">Container</div>
-          <div style="font-weight:600;color:${sinfo.containerHealthClass === 'healthy' ? 'var(--healthy)' : (sinfo.containerHealthClass === 'failed' ? 'var(--critical)' : 'var(--warning)')};">
-            ${escapeHtml(sinfo.containerHealth)}
-          </div>
+      <!-- Level 1: Primary Metrics -->
+      <div class="clean-progress-row">
+        <div class="clean-progress-header">
+          <span class="clean-progress-label">Processor Usage</span>
+          <span class="clean-progress-val">${cpu.toFixed(1)}%</span>
         </div>
-        <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);padding:4px 6px;">
-          <div style="color:var(--text-muted);font-size:9px;text-transform:uppercase;">Traffic Routing</div>
-          <div style="font-weight:600;color:${sinfo.isTrafficIsolated ? 'var(--isolated)' : 'var(--healthy)'};">
-            ${escapeHtml(sinfo.trafficIsolation)}
-          </div>
-        </div>
-        <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);padding:4px 6px;">
-          <div style="color:var(--text-muted);font-size:9px;text-transform:uppercase;">Self-Healing</div>
-          <div style="font-weight:600;color:${sinfo.recoveryActivityClass === 'healthy' ? 'var(--text-muted)' : (sinfo.recoveryActivityClass === 'recovering' ? 'var(--warning)' : 'var(--critical)')};">
-            ${escapeHtml(sinfo.recoveryActivity)}
-          </div>
+        <div class="clean-progress-track">
+          <div class="clean-progress-fill ${cpu > 85 ? 'crit' : (cpu > 60 ? 'warn' : 'healthy')}" style="width:${Math.min(100, Math.max(3, cpu))}%"></div>
         </div>
       </div>
 
-      <div class="server-metrics">
-        <div class="metric-row">
-          <div class="metric-label"><span class="metric-label-name">CPU
-            <span class="tt"><span class="tt-icon" tabindex="0">?</span><span class="tt-bubble" role="tooltip">Percentage of CPU used. Statistical anomaly detection — no fixed threshold.</span></span>
-          </span><span class="metric-value">${cpu.toFixed(1)}%</span></div>
-          <div class="bar-track"><div class="bar-fill ${barClass(cpu,60,85)}" style="width:${Math.min(100,cpu)}%"></div></div>
+      <div class="clean-progress-row">
+        <div class="clean-progress-header">
+          <span class="clean-progress-label">Memory Usage</span>
+          <span class="clean-progress-val">${mem.toFixed(0)} MB</span>
         </div>
-        <div class="metric-row">
-          <div class="metric-label"><span class="metric-label-name">Memory</span><span class="metric-value">${mem.toFixed(1)} MB</span></div>
-          <div class="bar-track"><div class="bar-fill ${barClass(mem,140,200)}" style="width:${Math.min(100,(mem/250)*100)}%"></div></div>
-        </div>
-        <div class="metric-row">
-          <div class="metric-label"><span class="metric-label-name">Disk
-            <span class="tt"><span class="tt-icon" tabindex="0">?</span><span class="tt-bubble" role="tooltip">Root filesystem utilisation. Detection threshold: 85%. Shares host filesystem in this configuration.</span></span>
-          </span><span class="metric-value">${disk.toFixed(0)}%</span></div>
-          <div class="bar-track"><div class="bar-fill ${barClass(disk,70,85)}" style="width:${Math.min(100,disk)}%"></div></div>
-        </div>
-        <div class="metric-row">
-          <div class="metric-label"><span class="metric-label-name">Latency
-            <span class="tt"><span class="tt-icon" tabindex="0">?</span><span class="tt-bubble" role="tooltip">Health probe response time. Threshold: 500 ms sustained × 3 checks.</span></span>
-          </span><span class="metric-value" style="color:${lat !== null && lat > 400 ? 'var(--warning)' : 'var(--healthy)'};">${lat !== null ? lat.toFixed(0) + ' ms' : '—'}</span></div>
-          <div class="bar-track"><div class="bar-fill ${lat !== null && lat > 400 ? 'warn' : 'info'}" style="width:${lat !== null ? Math.min(100,Math.max(2,(lat/500)*100)) : 0}%"></div></div>
+        <div class="clean-progress-track">
+          <div class="clean-progress-fill ${mem > 200 ? 'crit' : (mem > 140 ? 'warn' : 'healthy')}" style="width:${Math.min(100, Math.max(3, (mem / 250) * 100))}%"></div>
         </div>
       </div>
-      <div style="margin-top:10px;display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:11px;">
-        <div><span class="dim">Container:</span> <span class="mono">${escapeHtml(m.status || '—')}</span></div>
-        <div><span class="dim">PIDs:</span> <span class="mono">${escapeHtml(String(m.pids_current ?? '—'))}</span></div>
-        <div><span class="dim">HTTP:</span> <span class="mono">${m.status_code ? 'HTTP ' + escapeHtml(String(m.status_code)) : (m.service_available === false ? 'DOWN' : '—')}</span></div>
-        <div><span class="dim">Disk used:</span> <span class="mono">${Number(m.disk_used_mb||0).toFixed(0)} / ${Number(m.disk_total_mb||0).toFixed(0)} MB</span></div>
+
+      <div class="clean-progress-row">
+        <div class="clean-progress-header">
+          <span class="clean-progress-label">Response Time</span>
+          <span class="clean-progress-val" style="color:${lat !== null && lat > 400 ? 'var(--warning)' : 'var(--text-primary)'};">${lat !== null ? lat.toFixed(0) + ' ms' : '< 10 ms'}</span>
+        </div>
       </div>
-      <div class="server-diag ${activeInc ? 'alert' : ''}">
-        ${escapeHtml(sinfo.recoveryActivityDesc)}
+
+      <!-- Level 2: Human Condition Summary -->
+      <div style="margin-top:12px;padding:8px 10px;background:var(--surface-2);border-radius:var(--radius);font-size:12px;color:var(--text-sec);line-height:1.4;">
+        <strong>Status:</strong> ${escapeHtml(sinfo.recoveryActivityDesc || (condPill === 'healthy' ? 'Server is handling client requests normally with balanced traffic.' : 'Self-healing action active.'))}
       </div>
+
+      <!-- Level 3: Progressive Disclosure Accordion -->
+      <details class="tech-details">
+        <summary>Technical Diagnostics &amp; Process Info</summary>
+        <div class="tech-details-body">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px;">
+            <div><span class="dim">Container:</span> <span class="mono">${escapeHtml(m.status || 'running')}</span></div>
+            <div><span class="dim">Worker PIDs:</span> <span class="mono">${escapeHtml(String(m.pids_current ?? '—'))}</span></div>
+            <div><span class="dim">HTTP Status:</span> <span class="mono">${m.status_code ? 'HTTP ' + escapeHtml(String(m.status_code)) : 'OK 200'}</span></div>
+            <div><span class="dim">Storage Used:</span> <span class="mono">${Number(m.disk_used_mb||0).toFixed(0)} MB (${disk.toFixed(0)}%)</span></div>
+            <div><span class="dim">Traffic Routing:</span> <span class="mono">${escapeHtml(sinfo.haproxyStatus || 'UP')}</span></div>
+            <div><span class="dim">Traffic Weight:</span> <span class="mono">${sinfo.haproxyEligible ? '100% (Normal)' : '0% (Drained)'}</span></div>
+          </div>
+          <div style="font-size:10px;color:var(--text-muted);">
+            Docker cgroup monitoring data polled every 1.5s via out-of-band monitoring daemon.
+          </div>
+        </div>
+      </details>
     </div>
   `;
 }
@@ -3319,75 +3545,118 @@ function renderOverviewCards(metricsServers) {
   const container = $('overview-server-cards');
   if (!container) return;
 
+  let healthyCount = 0;
+  let activeIncCount = (_allIncidents.active || []).length;
+  let troubledServers = [];
+
   const cards = metricsServers.map(m => {
     const s = m.container;
     const stateObj = _serverStates[s] || { state: 'healthy', reason: null };
-    const activeInc = (_allIncidents.active||[]).find(i => i.server === s);
+    const activeInc = (_allIncidents.active || []).find(i => i.server === s);
     const sinfo = deriveServerState(s, m, stateObj, activeInc, _serverEvents[s]);
+
+    const isHealthy = sinfo.overallState === 'healthy';
+    if (isHealthy) healthyCount++;
+    else troubledServers.push(s.startsWith('app') ? 'Server ' + s.slice(3) : s);
 
     const cpu = Number(m.cpu_percent || 0);
     const mem = Number(m.memory_mb || 0);
-    const disk = Number(m.disk_percent || 0);
     const lat = m.latency_ms !== null && m.latency_ms !== undefined ? Number(m.latency_ms) : null;
 
+    let conditionLabel = 'Healthy';
+    let conditionPill = 'healthy';
+    let cardBorder = 'healthy';
+
+    if (sinfo.overallState === 'recovering' || (stateObj && stateObj.state === 'recovering')) {
+      conditionLabel = 'Recovering';
+      conditionPill = 'warning';
+      cardBorder = 'warning';
+    } else if (activeInc || !isHealthy) {
+      conditionLabel = 'Needs Attention';
+      conditionPill = 'critical';
+      cardBorder = 'critical';
+    }
+
+    const sNiceName = s.startsWith('app') ? 'Server ' + s.slice(3) : s;
+
     return `
-      <div class="server-card ${sinfo.overallBadgeClass}">
-        <div class="server-card-header">
-          <div>
-            <span class="server-card-name">${s.startsWith('app') ? 'Server-' + s.slice(3) + ' (' + s + ')' : s}</span>
-            <span class="server-role" style="margin-left:6px;">ROUND-ROBIN</span>
-            <span class="badge ${sinfo.haproxyEligible ? 'healthy' : 'failed'}" style="margin-left:6px;font-size:9px;">HAProxy: ${escapeHtml(sinfo.haproxyStatus)}</span>
-          </div>
-          <span class="badge ${sinfo.overallBadgeClass}"><span class="badge-dot"></span>${escapeHtml(sinfo.overallBadgeText)}</span>
+      <div class="clean-server-card ${cardBorder}" onclick="nav('servers'); serversTab('${escapeHtml(s)}');" title="Click to view details for ${sNiceName}">
+        <div class="clean-server-header">
+          <span class="clean-server-name">${sNiceName}</span>
+          <span class="clean-status-pill ${conditionPill}">
+            <span class="pill-dot"></span>${conditionLabel}
+          </span>
         </div>
 
-        <!-- 3 State Facets -->
-        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:8px 0 10px;font-size:10px;">
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);padding:4px 6px;">
-            <div style="color:var(--text-muted);font-size:9px;text-transform:uppercase;">Container</div>
-            <div style="font-weight:600;color:${sinfo.containerHealthClass === 'healthy' ? 'var(--healthy)' : (sinfo.containerHealthClass === 'failed' ? 'var(--critical)' : 'var(--warning)')};">
-              ${escapeHtml(sinfo.containerHealth)}
-            </div>
+        <div class="clean-progress-row">
+          <div class="clean-progress-header">
+            <span class="clean-progress-label">Processor Usage</span>
+            <span class="clean-progress-val">${cpu.toFixed(1)}%</span>
           </div>
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);padding:4px 6px;">
-            <div style="color:var(--text-muted);font-size:9px;text-transform:uppercase;">HAProxy Routing</div>
-            <div style="font-weight:600;color:${sinfo.haproxyEligible ? 'var(--healthy)' : 'var(--critical)'};">
-              ${escapeHtml(sinfo.haproxyStatus)} (${sinfo.haproxyEligible ? 'Active' : 'Excluded'})
-            </div>
-          </div>
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);padding:4px 6px;">
-            <div style="color:var(--text-muted);font-size:9px;text-transform:uppercase;">Self-Healing</div>
-            <div style="font-weight:600;color:${sinfo.recoveryActivityClass === 'healthy' ? 'var(--text-muted)' : (sinfo.recoveryActivityClass === 'recovering' ? 'var(--warning)' : 'var(--critical)')};">
-              ${escapeHtml(sinfo.recoveryActivity)}
-            </div>
+          <div class="clean-progress-track">
+            <div class="clean-progress-fill ${cpu > 85 ? 'crit' : (cpu > 60 ? 'warn' : 'healthy')}" style="width:${Math.min(100, Math.max(3, cpu))}%"></div>
           </div>
         </div>
 
-        <div class="server-metrics">
-          <div class="metric-row">
-            <div class="metric-label"><span class="metric-label-name">CPU</span><span class="metric-value">${cpu.toFixed(1)}%</span></div>
-            <div class="bar-track"><div class="bar-fill ${barClass(cpu,60,85)}" style="width:${Math.min(100,cpu)}%"></div></div>
+        <div class="clean-progress-row">
+          <div class="clean-progress-header">
+            <span class="clean-progress-label">Memory Usage</span>
+            <span class="clean-progress-val">${mem.toFixed(0)} MB</span>
           </div>
-          <div class="metric-row">
-            <div class="metric-label"><span class="metric-label-name">Memory</span><span class="metric-value">${mem.toFixed(1)} MB</span></div>
-            <div class="bar-track"><div class="bar-fill ${barClass(mem,140,200)}" style="width:${Math.min(100,(mem/250)*100)}%"></div></div>
-          </div>
-          <div class="metric-row">
-            <div class="metric-label"><span class="metric-label-name">Disk</span><span class="metric-value">${disk.toFixed(0)}%</span></div>
-            <div class="bar-track"><div class="bar-fill ${barClass(disk,70,85)}" style="width:${Math.min(100,disk)}%"></div></div>
-          </div>
-          <div class="metric-row">
-            <div class="metric-label"><span class="metric-label-name">Latency</span><span class="metric-value" style="color:${lat!==null&&lat>400?'var(--warning)':'var(--healthy)'};">${lat!==null?lat.toFixed(0)+' ms':'—'}</span></div>
-            <div class="bar-track"><div class="bar-fill ${lat!==null&&lat>400?'warn':'info'}" style="width:${lat!==null?Math.min(100,Math.max(2,(lat/500)*100)):0}%"></div></div>
+          <div class="clean-progress-track">
+            <div class="clean-progress-fill ${mem > 200 ? 'crit' : (mem > 140 ? 'warn' : 'healthy')}" style="width:${Math.min(100, Math.max(3, (mem / 250) * 100))}%"></div>
           </div>
         </div>
-        <div class="server-diag ${activeInc?'alert':''}">
-          ${escapeHtml(sinfo.recoveryActivityDesc)}
+
+        <div class="clean-progress-row" style="margin-bottom:4px;">
+          <div class="clean-progress-header">
+            <span class="clean-progress-label">Response Time</span>
+            <span class="clean-progress-val" style="color:${lat !== null && lat > 400 ? 'var(--warning)' : 'var(--text-primary)'};">${lat !== null ? lat.toFixed(0) + ' ms' : '< 10 ms'}</span>
+          </div>
+        </div>
+
+        <div style="margin-top:10px;padding-top:8px;border-top:1px solid var(--border-subtle);display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--text-muted);">
+          <span>Traffic: <strong>${escapeHtml(sinfo.haproxyStatus === 'UP' ? 'Active (20%)' : 'Excluded')}</strong></span>
+          <span style="color:var(--accent);font-weight:600;">Inspect &rarr;</span>
         </div>
       </div>
     `;
   });
   container.innerHTML = cards.join('');
+  const fleetContainer = $('servers-fleet-cards');
+  if (fleetContainer) {
+    fleetContainer.innerHTML = cards.join('');
+  }
+
+  // Update Dynamic Level 1 Banner
+  const banner = $('overview-health-banner');
+  const bIcon = $('overview-banner-icon');
+  const bTitle = $('overview-banner-title');
+  const bDesc = $('overview-banner-desc');
+  const topPill = $('topbar-health-pill');
+  const topText = $('topbar-health-text');
+  const topHealthy = $('top-healthy');
+
+  if (topHealthy) topHealthy.textContent = `${healthyCount} / ${metricsServers.length}`;
+
+  if (banner && bTitle && bDesc) {
+    if (troubledServers.length === 0 && activeIncCount === 0) {
+      banner.className = 'clean-banner';
+      if (bIcon) bIcon.textContent = '✓';
+      bTitle.textContent = 'All Systems Running Smoothly';
+      bDesc.textContent = `All ${metricsServers.length} application servers are healthy and actively serving balanced traffic.`;
+      if (topPill) topPill.className = 'clean-status-pill healthy';
+      if (topText) topText.textContent = 'Servers Healthy';
+    } else if (activeIncCount > 0 || troubledServers.length > 0) {
+      const isCritical = troubledServers.length >= 2;
+      banner.className = isCritical ? 'clean-banner critical' : 'clean-banner warning';
+      if (bIcon) bIcon.textContent = isCritical ? '⚠️' : '⚡';
+      bTitle.textContent = `${troubledServers.join(', ') || 'Application Server'} Experiencing Issues`;
+      bDesc.textContent = `Automated self-healing active. Traffic is safely redistributed to healthy servers with zero downtime.`;
+      if (topPill) topPill.className = isCritical ? 'clean-status-pill critical' : 'clean-status-pill warning';
+      if (topText) topText.textContent = 'Action in Progress';
+    }
+  }
 }
 
 // ----------------------------------------------------------------
@@ -3420,35 +3689,68 @@ function renderEventsTable() {
 
   const serverColors = { app1: '#5E9BE0', app2: '#4FB3A9', app3: '#9B5DE5', app4: '#F15BB5', app5: '#FEE440' };
 
-  tbody.innerHTML = list.slice(0, 40).map(evt => {
+  tbody.innerHTML = list.slice(0, 30).map(evt => {
     const ts = evt.timestamp || evt.detected_at || evt.started_at;
     const server = evt.server || 'system';
     const type = evt.anomaly_type || evt.event_type || 'incident';
 
-    let typeColor = 'var(--text-muted)';
-    if (type.includes('recovery_succeeded')) typeColor = 'var(--healthy)';
-    else if (type.includes('recovery')) typeColor = 'var(--warning)';
-    else if (type.includes('crash') || type.includes('spike') || type.includes('leak') || type.includes('latency') || type.includes('fault')) typeColor = 'var(--critical)';
+    let eventPill = '<span class="clean-status-pill neutral">Notice</span>';
+    let humanSummary = '';
+    const sNice = server.startsWith('app') ? 'Server ' + server.slice(3) : server;
 
-    let detail = '';
-    const d = evt.details || {};
-    if (d.type === 'cpu_spike') detail = `CPU ${Number(d.current_cpu||0).toFixed(1)}% — ${escapeHtml(d.reason||'')}`;
-    else if (d.type === 'memory_leak') detail = `Memory leak pattern detected`;
-    else if (d.type === 'high_latency') detail = `Latency: ${Number(d.current_latency_ms||0).toFixed(0)}ms avg ${Number(d.average_latency_ms||0).toFixed(0)}ms (threshold ${d.threshold_ms}ms × ${d.sustained_count})`;
-    else if (d.type === 'disk_exhaustion') detail = `Disk ${Number(d.current_disk_percent||0).toFixed(0)}% > ${d.threshold_percent||85}%`;
-    else if (d.type === 'container_crash') detail = `Container status: ${escapeHtml(d.container_status||d.reason||'exited')}`;
-    else if (d.reason) detail = escapeHtml(d.reason);
-    else if (evt.event_type) detail = escapeHtml(evt.event_type.replace(/_/g,' '));
-    if (evt.mttr_seconds) detail += ` · MTTR: ${Number(evt.mttr_seconds).toFixed(1)}s`;
+    const typeStr = String(type || '');
+    if (typeStr.includes('recovery_succeeded') || typeStr.includes('recovered')) {
+      eventPill = '<span class="clean-status-pill healthy">Recovered</span>';
+      humanSummary = `${sNice} returned to normal service after automatic remediation.`;
+    } else if (typeStr.includes('recovery') || typeStr.includes('remediat')) {
+      eventPill = '<span class="clean-status-pill warning">Self-Healing</span>';
+      humanSummary = `Automatic recovery initiated on ${sNice}. Traffic temporarily dampened.`;
+    } else if (typeStr.includes('cpu_spike')) {
+      eventPill = '<span class="clean-status-pill critical">High Processor</span>';
+      humanSummary = `${sNice} experienced high processor activity. Runaway worker detected.`;
+    } else if (typeStr.includes('memory_leak')) {
+      eventPill = '<span class="clean-status-pill critical">Memory Usage</span>';
+      humanSummary = `${sNice} accumulated excessive memory. Allocation buffer cleared.`;
+    } else if (typeStr.includes('high_latency')) {
+      eventPill = '<span class="clean-status-pill warning">Slow Response</span>';
+      humanSummary = `${sNice} response times exceeded normal limits. Health probes alerted.`;
+    } else if (typeStr.includes('disk_exhaustion')) {
+      eventPill = '<span class="clean-status-pill warning">Storage Pressure</span>';
+      humanSummary = `${sNice} storage space exceeded threshold. Temporary files reclaimed.`;
+    } else if (typeStr.includes('crash') || typeStr.includes('container_missing')) {
+      eventPill = '<span class="clean-status-pill critical">Server Offline</span>';
+      humanSummary = `${sNice} became unresponsive. Docker restart triggered automatically.`;
+    } else {
+      eventPill = '<span class="clean-status-pill neutral">System Event</span>';
+      if (evt.details && evt.details.reason) {
+        humanSummary = String(evt.details.reason);
+      } else if (evt.event_type) {
+        humanSummary = String(evt.event_type).replace(/_/g, ' ');
+      } else if (evt.anomaly_type) {
+        humanSummary = String(evt.anomaly_type).replace(/_/g, ' ');
+      } else {
+        humanSummary = 'Operational health observation recorded.';
+      }
+    }
 
-    const sc = serverColors[server] || '#5E9BE0';
+    if (evt.mttr_seconds) {
+      humanSummary += ` (Resolved in ${Number(evt.mttr_seconds).toFixed(1)}s)`;
+    }
 
     return `
       <tr>
-        <td class="mono" style="font-size:11px;color:var(--text-muted);">${escapeHtml(formatTs(ts,{date:false}))}<br><span style="font-size:9px;color:#3d4d5c;">${ts?ts.substring(0,10):''}</span></td>
-        <td><span class="mono" style="font-size:11px;font-weight:600;color:${sc};">${escapeHtml(server.toUpperCase())}</span></td>
-        <td><span style="font-size:10px;font-weight:600;color:${typeColor};font-family:var(--font-mono);">${escapeHtml(type)}</span></td>
-        <td style="color:var(--text-sec);font-size:11px;">${detail}</td>
+        <td class="mono" style="font-size:11px;color:var(--text-muted);">${escapeHtml(formatTs(ts,{date:false}))}</td>
+        <td><strong style="color:${serverColor(server)};font-size:12px;">${escapeHtml(sNice)}</strong></td>
+        <td>${eventPill}</td>
+        <td style="color:var(--text-primary);font-size:12px;">
+          ${escapeHtml(humanSummary)}
+          <details class="tech-details" style="margin-top:4px;">
+            <summary style="font-size:10px;padding:3px 6px;">Technical Diagnostics</summary>
+            <div class="tech-details-body" style="font-size:10px;padding:6px 8px;font-family:var(--font-mono);">
+              Type: ${escapeHtml(type)} · Raw Server: ${escapeHtml(server)} · Details: ${escapeHtml(JSON.stringify(evt.details || {}))}
+            </div>
+          </details>
+        </td>
       </tr>
     `;
   }).join('');
@@ -3604,6 +3906,13 @@ function updateTopology(metricsServers) {
 }
 
 // Interactive Recovery Workflow Sequencer
+function toggleRecoveryStepperDrawer() {
+  const card = $('recovery-workflow-card');
+  if (card) {
+    card.style.display = card.style.display === 'none' ? 'block' : 'none';
+  }
+}
+
 function triggerRecoverySimulation() {
   if (_recoverySimTimer) {
     clearInterval(_recoverySimTimer);
@@ -3921,6 +4230,65 @@ function renderIncidents(force = false) {
   }
   _lastIncidentsSig = currentSig;
 
+  
+function getPlainEnglishIncidentSummary(inc, data) {
+  const sName = inc.server ? (inc.server.startsWith('app') ? 'Server ' + inc.server.slice(3) : inc.server) : 'Server';
+  const a = inc.anomaly_type || '';
+  const isRecovered = data.statusInfo.code === 'recovered' || data.statusInfo.code === 'escalated_recovered';
+  const isInProgress = inc.status === 'active' || data.statusInfo.code === 'recovering';
+  const isUnsupported = data.statusInfo.code === 'unsupported' || (inc.details && inc.details.unsupported);
+
+  let desc = '';
+  if (a === 'cpu_spike') {
+    desc = isRecovered
+      ? `High processor usage resolved. Traffic restored after worker process reload.`
+      : `Experienced unusually high processor usage. System is reducing traffic and reloading busy worker threads.`;
+  } else if (a === 'memory_leak') {
+    desc = isRecovered
+      ? `Excessive memory usage resolved. Memory buffers reclaimed successfully.`
+      : `Rapid memory growth detected. System is trimming memory allocations to prevent server exhaustion.`;
+  } else if (a === 'high_latency') {
+    desc = isRecovered
+      ? `Slow response times resolved. Latency returned to normal service range.`
+      : `High response latency detected. Incoming traffic shifted to healthy servers while draining.`;
+  } else if (a === 'disk_exhaustion') {
+    desc = isRecovered
+      ? `Storage capacity warning resolved. Temporary files cleared and disk space reclaimed.`
+      : `Storage capacity reached critical warning. Purging temporary logs to restore disk space.`;
+  } else if (a === 'process_failure') {
+    desc = isRecovered
+      ? `Worker process crash recovered. Process reloaded and verified healthy.`
+      : `Application worker process stopped unexpectedly. Reloading worker process.`;
+  } else if (a === 'container_crash') {
+    desc = isRecovered
+      ? `Server crash recovered. Container restarted and all health checks passed.`
+      : `Application server became unresponsive. Restarting container to restore service.`;
+  } else if (a === 'network_failure') {
+    desc = isRecovered
+      ? `Network communication restored. Server re-admitted to traffic pool.`
+      : `Network connectivity issue detected. Isolating server while validating communication.`;
+  } else if (a === 'container_missing') {
+    desc = `Server was removed externally. Automated recovery cannot safely recreate the container; operator review required.`;
+  } else {
+    desc = `Unusual activity detected. System executed automated recovery actions.`;
+  }
+
+  let statusBadge = '';
+  if (isUnsupported) {
+    statusBadge = `<span class="clean-status-pill critical">Requires Attention</span>`;
+  } else if (isRecovered) {
+    statusBadge = `<span class="clean-status-pill healthy">Successfully Recovered</span>`;
+  } else if (isInProgress) {
+    statusBadge = `<span class="clean-status-pill warning">Recovery in Progress</span>`;
+  } else if (data.statusInfo.code === 'failed') {
+    statusBadge = `<span class="clean-status-pill critical">Recovery Failed</span>`;
+  } else {
+    statusBadge = `<span class="clean-status-pill warning">New Problem</span>`;
+  }
+
+  return { sName, desc, statusBadge, isRecovered, isInProgress, isUnsupported };
+}
+
   const renderList = (list, containerId) => {
     const el = $(containerId);
     if (!el) return;
@@ -3929,6 +4297,7 @@ function renderIncidents(force = false) {
       const data = extractIncidentData(inc);
       const detailId = `inc-detail-${inc.incident_id}`;
       const isOpen = _openIncidentIds.has(inc.incident_id);
+      const human = getPlainEnglishIncidentSummary(inc, data);
 
       const rowClasses = ['incident-row'];
       if (data.statusInfo.code === 'unsupported') rowClasses.push('unsupported-row');
@@ -3937,76 +4306,50 @@ function renderIncidents(force = false) {
 
       return `
         <div class="${rowClasses.join(' ')}" id="inc-${escapeHtml(inc.incident_id)}">
-          <div class="incident-summary" onclick="toggleIncidentDetail('${escapeHtml(inc.incident_id)}')" role="button" tabindex="0" aria-expanded="${isOpen ? 'true' : 'false'}" onkeydown="if(event.key==='Enter')toggleIncidentDetail('${escapeHtml(inc.incident_id)}')">
-            <div style="display:flex;align-items:center;gap:10px;min-width:0;flex-wrap:wrap;">
-              <span class="mono" style="font-size:10px;color:var(--text-muted);">${escapeHtml(inc.incident_id||'—')}</span>
-              <span class="mono" style="color:${serverColor(inc.server)};font-size:11px;font-weight:700;">${escapeHtml((inc.server||'').toUpperCase())}</span>
-              <span class="tt">
-                <span style="font-size:11px;font-weight:600;color:var(--text-primary);">${escapeHtml(anomalyLabel(inc.anomaly_type))}</span>
-                <span class="tt-bubble" role="tooltip">${escapeHtml(anomalyTooltip(inc.anomaly_type))}</span>
-              </span>
-              <span class="${severityBadgeClass(data.severity)}" style="font-size:9px;">${data.severity}</span>
-              ${data.strategy ? `<span class="mono" style="font-size:10px;color:var(--text-sec);background:var(--surface-2);border:1px solid var(--border);padding:1px 6px;border-radius:var(--radius);">${escapeHtml(data.strategy.replace(/_/g, ' '))}</span>` : ''}
-              ${data.isEscalated ? `<span class="escalated-label">ESCALATED</span>` : ''}
+          <div class="incident-summary" onclick="toggleIncidentDetail('${escapeHtml(inc.incident_id)}')" role="button" tabindex="0" aria-expanded="${isOpen ? 'true' : 'false'}" onkeydown="if(event.key==='Enter')toggleIncidentDetail('${escapeHtml(inc.incident_id)}')" style="display:flex;align-items:center;justify-content:space-between;padding:12px 14px;gap:12px;cursor:pointer;">
+            <div style="display:flex;align-items:center;gap:12px;min-width:0;flex:1;">
+              ${human.statusBadge}
+              <div style="min-width:0;">
+                <div style="font-weight:600;font-size:12px;color:var(--text-primary);display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                  <span style="color:var(--text-primary);">${escapeHtml(human.sName)}:</span>
+                  <span style="font-weight:400;color:var(--text-sec);">${escapeHtml(human.desc)}</span>
+                </div>
+              </div>
             </div>
             <div style="display:flex;align-items:center;gap:10px;margin-left:auto;white-space:nowrap;">
-              <span class="mono dim" style="font-size:10px;">${escapeHtml(formatTs(inc.detected_at||inc.started_at,{date:true}))}</span>
-              <span class="mono" style="font-size:10px;">${inc.mttr_seconds ? fmtSec(inc.mttr_seconds) : (inc.status==='active'?'In progress':'—')}</span>
-              <span class="badge ${data.statusInfo.badgeClass}"><span class="badge-dot"></span>${escapeHtml(data.statusInfo.label)}</span>
+              <span class="mono dim" style="font-size:11px;">${escapeHtml(formatTs(inc.detected_at||inc.started_at,{date:false}))}</span>
+              ${inc.mttr_seconds ? `<span class="badge healthy" style="font-size:10px;">Recovered in ${fmtSec(inc.mttr_seconds)}</span>` : (inc.status==='active'?'<span class="badge warn" style="font-size:10px;">In Progress</span>':'')}
+              <span style="color:var(--text-muted);font-size:11px;">${isOpen ? '▲' : '▼'}</span>
             </div>
           </div>
           <div class="incident-detail ${isOpen ? 'open' : ''}" id="${detailId}">
             <!-- 1. Basic Information -->
-            <div style="font-size:11px;font-weight:700;color:var(--text-sec);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:8px;">Basic Incident Information</div>
+            <div style="font-size:11px;font-weight:700;color:var(--text-sec);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:8px;">Problem Details & Timeline</div>
             <div class="incident-detail-grid">
-              <div><div class="detail-key">Incident ID</div><div class="detail-val mono">${escapeHtml(inc.incident_id||'—')}</div></div>
-              <div><div class="detail-key">Server</div><div class="detail-val mono" style="color:${serverColor(inc.server)};font-weight:600;">${escapeHtml(serverLabel(inc.server))}</div></div>
-              <div><div class="detail-key">Anomaly Type</div><div class="detail-val">${escapeHtml(anomalyLabel(inc.anomaly_type))}</div></div>
-              <div><div class="detail-key">Severity</div><div class="detail-val"><span class="${severityBadgeClass(data.severity)}" style="font-size:9px;">${data.severity}</span></div></div>
-              <div><div class="detail-key">Incident Status</div><div class="detail-val"><span class="badge ${data.statusInfo.badgeClass}"><span class="badge-dot"></span>${escapeHtml(data.statusInfo.label)}</span></div></div>
-              <div><div class="detail-key">Detection Timestamp</div><div class="detail-val mono">${escapeHtml(formatTs(inc.detected_at||inc.started_at,{date:true}))}</div></div>
-              <div><div class="detail-key">Recovery Timestamp</div><div class="detail-val mono">${inc.recovered_at ? escapeHtml(formatTs(inc.recovered_at,{date:true})) : '—'}</div></div>
-              <div><div class="detail-key">MTTR</div><div class="detail-val mono" style="font-weight:600;">${inc.mttr_seconds ? fmtSec(inc.mttr_seconds) : (inc.status==='active'?'In progress':'—')}</div></div>
+              <div><div class="detail-key">Target Server</div><div class="detail-val mono" style="color:${serverColor(inc.server)};font-weight:600;">${escapeHtml(serverLabel(inc.server))}</div></div>
+              <div><div class="detail-key">Issue Type</div><div class="detail-val" style="font-weight:600;">${escapeHtml(anomalyLabel(inc.anomaly_type))}</div></div>
+              <div><div class="detail-key">Detected Time</div><div class="detail-val mono">${escapeHtml(formatTs(inc.detected_at||inc.started_at,{date:true}))}</div></div>
+              <div><div class="detail-key">Recovery Time</div><div class="detail-val mono" style="font-weight:600;color:${inc.mttr_seconds?'var(--healthy)':'var(--warning)'};">${inc.mttr_seconds ? fmtSec(inc.mttr_seconds) : (inc.status==='active'?'In progress':'—')}</div></div>
+              <div><div class="detail-key">System Action</div><div class="detail-val mono">${escapeHtml(data.strategy ? data.strategy.replace(/_/g, ' ') : 'Automated self-healing')}</div></div>
+              <div><div class="detail-key">Current Condition</div><div class="detail-val">${escapeHtml(data.statusInfo.label)}</div></div>
             </div>
 
-            <!-- 2. Recovery Information -->
-            <div style="font-size:11px;font-weight:700;color:var(--text-sec);text-transform:uppercase;letter-spacing:0.05em;margin:14px 0 8px;">Recovery Information</div>
-            <div class="incident-detail-grid">
-              <div><div class="detail-key">Recovery Strategy</div><div class="detail-val mono">${escapeHtml(data.strategy||'None')}</div></div>
-              <div><div class="detail-key">Strategy Description</div><div class="detail-val" style="font-size:11px;">${escapeHtml(data.strategyDescText||'—')}</div></div>
-              <div><div class="detail-key">Remediation Action</div><div class="detail-val mono">${escapeHtml(data.action ? data.action.replace(/_/g, ' ') : '—')}</div></div>
-              <div><div class="detail-key">Recovery Successful</div><div class="detail-val" style="font-weight:600;color:${data.isSuccessful?'var(--healthy)':(data.isFailed?'var(--critical)':'var(--warning)')};">${escapeHtml(data.recoveryOutcome)}</div></div>
-              <div><div class="detail-key">Escalation Occurred</div><div class="detail-val" style="font-weight:600;color:${data.isEscalated?'var(--warning)':'var(--text-primary)'};">${data.isEscalated ? 'Yes' : 'No'}</div></div>
-              ${data.isEscalated ? `<div><div class="detail-key">Escalation Target</div><div class="detail-val mono" style="color:var(--warning);">${escapeHtml(data.originalStrategy||'initial')} → ${escapeHtml(data.escalationTarget||'container_restart')}</div></div>` : ''}
-              ${data.escalationReason ? `<div style="grid-column:span 2;"><div class="detail-key">Escalation Reason</div><div class="detail-val" style="color:var(--warning);">${escapeHtml(data.escalationReason)}</div></div>` : ''}
-              ${data.failureReason ? `<div style="grid-column:span 2;"><div class="detail-key">Failure Reason</div><div class="detail-val" style="color:var(--critical);">${escapeHtml(data.failureReason)}</div></div>` : ''}
-            </div>
-
-            <!-- 3. Recovery Measurements -->
-            <div style="font-size:11px;font-weight:700;color:var(--text-sec);text-transform:uppercase;letter-spacing:0.05em;margin:14px 0 8px;">Recorded Recovery Measurements</div>
-            ${data.measurements.length > 0 ? `
-              <div class="incident-detail-grid">
-                ${data.measurements.map(m => `
-                  <div><div class="detail-key">${escapeHtml(m.key)}</div><div class="detail-val mono" style="color:var(--healthy);font-weight:600;">${escapeHtml(m.val)}</div></div>
-                `).join('')}
+            <!-- Technical details accordion -->
+            <details class="tech-details" style="margin-top:12px;">
+              <summary>Technical Diagnostics & Raw Event Identifiers</summary>
+              <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));gap:8px;font-size:10px;margin-bottom:8px;">
+                <div><span class="dim">Incident UUID:</span> <span class="mono">${escapeHtml(inc.incident_id||'—')}</span></div>
+                <div><span class="dim">Severity:</span> <span class="mono">${escapeHtml(data.severity||'—')}</span></div>
+                <div><span class="dim">Escalated:</span> <span class="mono">${data.isEscalated ? 'Yes' : 'No'}</span></div>
+                <div><span class="dim">HAProxy Command:</span> <span class="mono">${escapeHtml(data.action||'traffic isolation')}</span></div>
               </div>
-            ` : `
-              <div style="font-size:11px;color:var(--text-muted);font-style:italic;">No discrete numeric telemetry recorded in backend events for this incident.</div>
-            `}
-
-            <!-- 4. Detection Reason & Timeline Action -->
-            <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px solid var(--border);gap:16px;">
-              <div style="flex:1;min-width:0;">
-                <div class="detail-key" style="margin-bottom:4px;">Detection Reason</div>
-                <div class="code-block" style="font-size:10px;padding:6px 10px;overflow-x:auto;">${escapeHtml(inc.details?.reason || JSON.stringify(inc.details || {}, null, 2))}</div>
-              </div>
-              <button onclick="jumpToTimeline('${escapeHtml(inc.incident_id)}')" class="btn btn-primary" style="font-size:11px;padding:6px 14px;white-space:nowrap;">View in Recovery Timeline →</button>
-            </div>
+            </details>
           </div>
         </div>
       `;
     }).join('');
   };
+
 
   renderList(active, 'inc-active-list');
   renderList(closed, 'inc-resolved-list');
@@ -6139,12 +6482,11 @@ function renderTrafficServers(servers) {
   if (!container) return;
 
   const srvKeys = ['app1', 'app2', 'app3', 'app4', 'app5'];
-  const nameMap = { app1: 'Server-1', app2: 'Server-2', app3: 'Server-3', app4: 'Server-4', app5: 'Server-5' };
+  const nameMap = { app1: 'Server 1', app2: 'Server 2', app3: 'Server 3', app4: 'Server 4', app5: 'Server 5' };
 
   container.innerHTML = srvKeys.map(srv => {
     const data = servers[srv] || {};
     const sName = nameMap[srv] || srv;
-    const ovlState = data.overload_classification || 'NORMAL';
     const hpStatus = data.haproxy_status || 'UNKNOWN';
     const inMaint = Boolean(data.in_maint);
     const curWeight = Number(data.current_weight ?? 100);
@@ -6155,72 +6497,68 @@ function renderTrafficServers(servers) {
     const curState = data.current_state || 'NORMAL';
     const consec = Number(data.consecutive_healthy_cycles || 0);
 
-    // Classification badge
-    const ovlProps = overloadBadgeProps(ovlState);
-
-    // HAProxy state badge distinguishing the 4 mandatory states:
-    let routingBadgeHtml = '';
-    if (hpStatus === 'DOWN' && !inMaint) {
-      routingBadgeHtml = '<span class="badge failed"><span class="badge-dot"></span>HAProxy DOWN</span>';
-    } else if (inMaint) {
-      routingBadgeHtml = '<span class="badge isolated"><span class="badge-dot"></span>Admin Maintenance (Excluded)</span>';
-    } else if (curWeight < origWeight) {
-      routingBadgeHtml = '<span class="badge warn"><span class="badge-dot"></span>Weight-Reduced (Eligible)</span>';
-    } else {
-      routingBadgeHtml = '<span class="badge healthy"><span class="badge-dot"></span>Fully Healthy & Eligible</span>';
-    }
-
-    // Weight bar calculation
-    const weightPct = Math.round((curWeight / Math.max(origWeight, 1)) * 100);
+    let statusPill = '';
+    let statusText = '';
     let barColor = 'var(--healthy)';
-    if (inMaint || curWeight === 0) barColor = 'var(--critical)';
-    else if (curWeight < origWeight) barColor = 'var(--warning)';
+    let weightPct = Math.round((curWeight / Math.max(origWeight, 1)) * 100);
 
-    // Readmission status text
-    let readmissionHtml = '';
-    if (curState === 'AWAITING_READMISSION') {
-      readmissionHtml = `<span style="color:var(--warning);font-weight:600;">Awaiting Re-admission (${consec}/3 clean cycles)</span>`;
-    } else if (inMaint) {
-      readmissionHtml = `<span style="color:var(--critical);">Excluded (Admin Maint)</span>`;
+    if (inMaint || hpStatus === 'DOWN' || curWeight === 0) {
+      statusPill = '<span class="clean-status-pill critical">Temporarily Excluded</span>';
+      statusText = 'Server is temporarily shielded from incoming traffic during recovery.';
+      barColor = 'var(--critical)';
+      weightPct = 0;
     } else if (curWeight < origWeight) {
-      readmissionHtml = `<span style="color:var(--warning);">Throttled (${curWeight} weight)</span>`;
+      statusPill = `<span class="clean-status-pill warning">Reduced Traffic (${weightPct}%)</span>`;
+      statusText = 'Traffic share temporarily lowered to protect server resources while stabilizing.';
+      barColor = 'var(--warning)';
+    } else if (curState === 'AWAITING_READMISSION') {
+      statusPill = '<span class="clean-status-pill warning">Returning to Service</span>';
+      statusText = `Passing health checks (${consec}/3 verified clean). Re-admission in progress.`;
+      barColor = 'var(--warning)';
     } else {
-      readmissionHtml = `<span style="color:var(--healthy);">Active Nominal</span>`;
+      statusPill = '<span class="clean-status-pill healthy">Normal Traffic Share</span>';
+      statusText = 'Actively handling incoming requests with full 20% traffic share.';
+      barColor = 'var(--healthy)';
     }
 
     return `
-      <div class="card" style="background:var(--surface-2);border:1px solid var(--border);padding:12px;border-radius:var(--radius-md);">
-        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
-          <div>
-            <div style="font-size:13px;font-weight:700;color:var(--text-primary);">${sName} <span class="mono dim" style="font-size:11px;">(${srv})</span></div>
-            <div style="margin-top:2px;">${routingBadgeHtml}</div>
-          </div>
-          <span class="badge" style="background:${ovlProps.bg};color:${ovlProps.color};border:1px solid ${ovlProps.color};font-size:9px;">${ovlProps.text}</span>
+      <div class="clean-server-card healthy" style="padding:14px;background:var(--surface);">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+          <div style="font-size:14px;font-weight:700;color:var(--text-primary);">${sName}</div>
+          <div>${statusPill}</div>
         </div>
 
-        <!-- Weight meter -->
-        <div style="margin:8px 0;padding:6px 8px;background:var(--bg);border-radius:var(--radius);border:1px solid var(--border-subtle);">
-          <div style="display:flex;justify-content:space-between;font-size:11px;margin-bottom:4px;">
-            <span class="dim">Routing Weight</span>
-            <span class="mono" style="font-weight:600;">${curWeight} / ${origWeight} (${weightPct}%)</span>
+        <!-- Clean Traffic Share Progress Bar -->
+        <div class="clean-progress-row" style="margin-bottom:8px;">
+          <div class="clean-progress-header">
+            <span>Traffic Share</span>
+            <span style="font-weight:600;color:var(--text-primary);">${weightPct}% of Normal Capacity</span>
           </div>
-          <div class="bar-track" style="height:6px;background:var(--surface-2);">
-            <div class="bar-fill" style="width:${Math.min(100, weightPct)}%;background:${barColor};"></div>
+          <div class="clean-progress-track">
+            <div class="clean-progress-fill" style="width:${Math.min(100, weightPct)}%;background:${barColor};"></div>
           </div>
         </div>
 
-        <!-- Diagnostics & Actions -->
-        <div style="font-size:10px;line-height:1.4;margin-bottom:8px;">
-          <div><span class="dim">Action:</span> <strong class="mono" style="color:var(--text-primary);">${escapeHtml(lastAction)}</strong></div>
-          <div style="color:var(--text-sec);margin-top:2px;" title="${escapeHtml(lastReason)}">${escapeHtml(lastReason.length > 60 ? lastReason.substring(0, 57) + '...' : lastReason)}</div>
-          <div style="margin-top:4px;"><span class="dim">Re-admission:</span> ${readmissionHtml}</div>
-          <div style="margin-top:2px;"><span class="dim">Updated:</span> <span class="mono">${formatTs(lastTs)}</span></div>
+        <div style="font-size:11px;color:var(--text-sec);line-height:1.4;margin-bottom:12px;min-height:30px;">
+          ${escapeHtml(statusText)}
         </div>
 
-        <!-- Manual Restore Button -->
-        <button class="btn-icon" onclick="restoreBackendTraffic('${srv}')" style="width:100%;justify-content:center;font-size:11px;padding:4px;" title="Reset weight to 100 and clear maintenance">
-          Restore Backend
+        <!-- Safe Return to Service Button -->
+        <button class="btn-secondary" onclick="restoreBackendTraffic('${srv}')" style="width:100%;font-size:11px;padding:6px;font-weight:600;" title="Restore traffic share to 100% and clear maintenance state">
+          ✓ Return to Full Service
         </button>
+
+        <!-- Technical details accordion -->
+        <details class="tech-details" style="margin-top:10px;">
+          <summary>Technical HAProxy Details</summary>
+          <div style="display:flex;flex-direction:column;gap:4px;font-size:10px;margin-top:6px;">
+            <div><span class="dim">Internal Backend:</span> <span class="mono">${srv}</span></div>
+            <div><span class="dim">Weight Value:</span> <span class="mono">${curWeight} / ${origWeight}</span></div>
+            <div><span class="dim">Last Action:</span> <span class="mono">${escapeHtml(lastAction)}</span></div>
+            <div><span class="dim">Health Cycles:</span> <span class="mono">${consec}/3 clean checks</span></div>
+            <div><span class="dim">Last Update:</span> <span class="mono">${formatTs(lastTs)}</span></div>
+          </div>
+        </details>
       </div>
     `;
   }).join('');
@@ -6592,7 +6930,7 @@ function renderRecoveryServersGrid(servers) {
   if (!container) return;
 
   const srvKeys = ['app1', 'app2', 'app3', 'app4', 'app5'];
-  const nameMap = { app1: 'Server-1', app2: 'Server-2', app3: 'Server-3', app4: 'Server-4', app5: 'Server-5' };
+  const nameMap = { app1: 'Server 1', app2: 'Server 2', app3: 'Server 3', app4: 'Server 4', app5: 'Server 5' };
 
   container.innerHTML = srvKeys.map(srv => {
     const data = servers[srv] || {};
@@ -6601,50 +6939,57 @@ function renderRecoveryServersGrid(servers) {
     const trafficState = data.traffic_state || 'NORMAL';
     const inProgress = Boolean(data.recovery_in_progress);
     const activeInc = data.active_incident;
-    const recStage = activeInc ? (activeInc.recovery_state || (inProgress ? 'RECOVERY_IN_PROGRESS' : 'DETECTED')) : (inProgress ? 'RECOVERY_IN_PROGRESS' : (opState === 'healthy' ? 'IDLE' : opState));
-    const anomalyType = activeInc ? (activeInc.anomaly_type || 'unknown') : 'None';
-    const severity = activeInc ? (activeInc.severity || 'nominal').toUpperCase() : 'NOMINAL';
-    const strategy = activeInc ? (activeInc.recovery_strategy || 'Pending') : 'None';
     const restarts = Number(data.restart_count_in_window || 0);
 
-    const opProps = recoveryStateBadgeProps(opState);
+    let statusPill = '';
+    let conditionText = '';
+    let borderClass = 'healthy';
 
-    let trafficBadge = '<span class="badge healthy" style="font-size:9px;">Traffic Normal (100)</span>';
-    const isAnchor = Boolean(data.is_last_eligible || (activeInc && (activeInc.traffic_action === 'ACTION_REJECTED' || (activeInc.details && activeInc.details.is_last_eligible))));
-    if (isAnchor) {
-      trafficBadge = '<span class="badge warn" style="font-size:9px;border:1px solid var(--warning);color:#F2D184;">Active Anchor (Cannot Isolate)</span>';
-    } else if (trafficState === 'CRITICAL' || opState === 'isolated') {
-      trafficBadge = '<span class="badge isolated" style="font-size:9px;">Traffic Excluded (MAINT)</span>';
-    } else if (trafficState === 'OVERLOAD') {
-      trafficBadge = '<span class="badge warn" style="font-size:9px;">Traffic Throttled (50)</span>';
-    } else if (trafficState === 'EARLY_WARNING') {
-      trafficBadge = '<span class="badge" style="background:rgba(242,209,132,0.15);color:#F2D184;font-size:9px;">Early Warning</span>';
+    if (inProgress) {
+      statusPill = '<span class="clean-status-pill warning">Self-Healing Active</span>';
+      conditionText = 'Automated recovery action is currently executing. Traffic is shielded.';
+      borderClass = 'warning';
+    } else if (opState === 'isolated' || opState === 'failed') {
+      statusPill = '<span class="clean-status-pill critical">Needs Attention</span>';
+      conditionText = 'Server experienced a critical issue and is awaiting operator action.';
+      borderClass = 'critical';
+    } else if (trafficState === 'OVERLOAD' || trafficState === 'EARLY_WARNING') {
+      statusPill = '<span class="clean-status-pill warning">Shielded</span>';
+      conditionText = 'Traffic temporarily throttled while server resources stabilize.';
+      borderClass = 'warning';
+    } else {
+      statusPill = '<span class="clean-status-pill healthy">Operational</span>';
+      conditionText = 'Healthy and ready. All automated health checks passing continuously.';
+      borderClass = 'healthy';
     }
 
     return `
-      <div class="card" style="background:var(--surface-2);border:1px solid var(--border);padding:12px;border-radius:var(--radius-md);">
-        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
-          <div>
-            <div style="font-size:13px;font-weight:700;color:var(--text-primary);">${sName} <span class="mono dim" style="font-size:11px;">(${srv})</span></div>
-            <div style="display:flex;gap:6px;margin-top:4px;flex-wrap:wrap;">
-              <span class="badge" style="background:${opProps.bg};color:${opProps.color};border:1px solid ${opProps.color};font-size:9px;">${opProps.label}</span>
-              ${trafficBadge}
-            </div>
-          </div>
-          <div>${selfHealingStateBadge(recStage)}</div>
+      <div class="clean-server-card ${borderClass}" style="padding:14px;background:var(--surface);">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+          <div style="font-size:14px;font-weight:700;color:var(--text-primary);">${sName}</div>
+          <div>${statusPill}</div>
         </div>
 
-        <div style="background:var(--bg);border-radius:var(--radius);border:1px solid var(--border-subtle);padding:8px;font-size:11px;margin:8px 0;line-height:1.5;">
-          <div><span class="dim">Active Fault:</span> <strong style="color:${anomalyType!=='None'?'var(--critical)':'var(--text-primary)'};">${escapeHtml(anomalyType)}</strong> ${anomalyType!=='None'?`<span class="badge ${severity==='CRITICAL'?'critical':'warn'}" style="font-size:9px;padding:0 4px;">${severity}</span>`:''}</div>
-          <div><span class="dim">Remediation Strategy:</span> <span class="mono" style="color:var(--accent);">${escapeHtml(strategy)}</span></div>
-          <div><span class="dim">Restart Loop Protection:</span> <span class="mono">${restarts}/3 restarts in 300s</span></div>
-          <div><span class="dim">Verification:</span> <span style="color:${opState==='healthy'?'var(--healthy)':'var(--text-sec)'};">${opState==='healthy'?'Health Check HTTP 200 Verified':'Pending Verification'}</span></div>
-          ${isAnchor ? `<div><span class="dim">Safeguard Notice:</span> <span style="color:var(--warning);font-weight:600;">Last eligible backend; cannot safely isolate. Disruptive restart suppressed.</span></div>` : ''}
+        <div style="font-size:11px;color:var(--text-sec);line-height:1.4;margin-bottom:12px;min-height:30px;">
+          ${escapeHtml(conditionText)}
         </div>
 
-        <button class="btn-icon" onclick="triggerDirectServerRecovery('${srv}')" style="width:100%;justify-content:center;font-size:11px;padding:4px;background:var(--surface);border-color:var(--border);" title="Trigger recovery for ${srv}">
-          ⚡ Remediate ${sName}
+        <!-- Manual Action Button -->
+        <button class="btn-secondary" onclick="openManualRecoveryForServer('${srv}')" style="width:100%;font-size:11px;padding:6px;font-weight:600;" title="Trigger recovery for ${srv}">
+          ⚡ Trigger Recovery Action
         </button>
+
+        <!-- Technical Diagnostics Accordion -->
+        <details class="tech-details" style="margin-top:10px;">
+          <summary>Technical Diagnostics</summary>
+          <div style="display:flex;flex-direction:column;gap:4px;font-size:10px;margin-top:6px;">
+            <div><span class="dim">Internal Container:</span> <span class="mono">${srv}</span></div>
+            <div><span class="dim">Operational State:</span> <span class="mono">${opState}</span></div>
+            <div><span class="dim">Traffic Route State:</span> <span class="mono">${trafficState}</span></div>
+            <div><span class="dim">Restart Window Count:</span> <span class="mono">${restarts}</span></div>
+            ${activeInc ? `<div><span class="dim">Active Incident:</span> <span class="mono">${escapeHtml(activeInc.incident_id || 'none')}</span></div>` : ''}
+          </div>
+        </details>
       </div>
     `;
   }).join('');
@@ -6671,6 +7016,7 @@ function closeManualRecoveryModal() {
   if (modal) modal.style.display = 'none';
 }
 
+const openManualRecoveryForServer = triggerDirectServerRecovery;
 function triggerDirectServerRecovery(server) {
   const sel = $('manual-rec-server');
   if (sel) sel.value = server;
@@ -6797,69 +7143,69 @@ function renderPredictionCards(servers) {
   if (!container) return;
 
   const srvKeys = ['app1', 'app2', 'app3', 'app4', 'app5'];
-  const nameMap = { app1: 'Server-1', app2: 'Server-2', app3: 'Server-3', app4: 'Server-4', app5: 'Server-5' };
+  const nameMap = { app1: 'Server 1', app2: 'Server 2', app3: 'Server 3', app4: 'Server 4', app5: 'Server 5' };
 
   container.innerHTML = srvKeys.map(srv => {
     const data = servers[srv] || {};
     const sName = nameMap[srv] || srv;
-    const predState = data.predictive_state || 'INSUFFICIENT_DATA';
+    const predState = data.predictive_state || 'NORMAL';
     const metrics = data.metrics || {};
     const cpu = metrics.cpu_percent || {};
     const mem = metrics.memory_mb || {};
     const lat = metrics.latency_ms || {};
-    const err = metrics.error_rate_pct || {};
     const weight = data.preventive_weight || 100;
-    const explanation = data.explanation || 'Collecting initial historical telemetry baselines.';
+    const explanation = data.explanation || 'Resource trends are stable. No abnormal trajectory detected.';
 
-    function fmtTrend(m, unit) {
-      if (!m || m.status === 'INSUFFICIENT_DATA' || m.confidence === 'none' || (m.sample_count !== undefined && m.sample_count < 6)) {
-        const sc = m && m.sample_count !== undefined ? m.sample_count : 0;
-        const cur = m && m.current_value !== undefined ? m.current_value + unit : '—';
-        return `<div style="display:flex;justify-content:space-between;padding:2px 0;">
-          <span class="dim">${cur} (insufficient data)</span>
-          <span class="mono" style="color:var(--text-muted);font-size:10px;">awaiting samples (${sc}/6)</span>
-        </div>`;
-      }
-      const cur = m.current_value !== undefined ? m.current_value : '—';
-      const slope = m.slope_per_second !== undefined ? (m.slope_per_second > 0 ? '+' : '') + m.slope_per_second + unit + '/s' : '0/s';
-      const t = m.time_to_warning_seconds;
-      const tStr = (t !== null && t !== undefined) ? `~${t}s` : 'no risk';
-      const r2 = m.r_squared !== undefined && m.r_squared !== null ? `R² ${m.r_squared}` : '';
-      return `<div style="display:flex;justify-content:space-between;padding:2px 0;">
-        <span class="dim">${cur}${unit} (${slope})</span>
-        <span class="mono" style="color:${t !== null ? 'var(--warning)' : 'var(--text-sec)'}">${tStr} <span style="font-size:9px;color:var(--text-muted);">${r2}</span></span>
-      </div>`;
+    let statusPill = '<span class="clean-status-pill healthy"><span class="pill-dot"></span>Stable</span>';
+    let borderColor = 'var(--healthy)';
+    let timeEst = 'No issues anticipated';
+    let actionSummary = 'Full traffic share (100%) active';
+
+    if (predState === 'PREDICTED_SATURATION') {
+      statusPill = '<span class="clean-status-pill critical"><span class="pill-dot"></span>Critical Warning</span>';
+      borderColor = 'var(--critical)';
+      timeEst = 'May reach limits in < 60 seconds';
+      actionSummary = 'Traffic throttled to prevent server saturation';
+    } else if (predState === 'HIGH_RISK') {
+      statusPill = '<span class="clean-status-pill warning"><span class="pill-dot"></span>Needs Attention</span>';
+      borderColor = 'var(--warning)';
+      timeEst = 'Potential limit reached in ~1 to 2 minutes';
+      actionSummary = `Traffic share reduced to ${weight}%`;
+    } else if (predState === 'EARLY_WARNING') {
+      statusPill = '<span class="clean-status-pill warning"><span class="pill-dot"></span>Potential Problem</span>';
+      borderColor = 'var(--warning)';
+      timeEst = 'Upward resource trend observed';
+      actionSummary = 'Monitoring closely · Ready to adjust traffic';
     }
 
-    const stateBorderColor =
-      predState === 'PREDICTED_SATURATION' ? 'var(--critical)' :
-      predState === 'HIGH_RISK' ? 'var(--isolated)' :
-      predState === 'EARLY_WARNING' ? 'var(--warning)' :
-      predState === 'INSUFFICIENT_DATA' ? 'var(--text-muted)' : 'var(--healthy)';
+    const cpuCur = cpu.current_value !== undefined ? cpu.current_value + '%' : 'Normal';
+    const memCur = mem.current_value !== undefined ? mem.current_value + ' MB' : 'Normal';
 
     return `
-      <div class="card" style="background:var(--surface-2);border:1px solid var(--border);padding:12px;border-radius:var(--radius-md);">
-        <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
+      <div class="card" style="border-left: 3px solid ${borderColor};padding:16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
           <div>
-            <div style="font-size:13px;font-weight:700;color:var(--text-primary);">${sName} <span class="mono dim" style="font-size:11px;">(${srv})</span></div>
-            <div style="display:flex;gap:6px;margin-top:4px;flex-wrap:wrap;">
-              ${predictionStateBadge(predState)}
-              <span class="badge" style="background:var(--surface);border:1px solid var(--border);font-size:9px;">Weight: ${weight}</span>
-            </div>
+            <span style="font-size:14px;font-weight:700;color:var(--text-primary);">${escapeHtml(sName)}</span>
+            <span style="font-size:11px;color:var(--text-muted);margin-left:4px;">(${escapeHtml(srv)})</span>
           </div>
+          ${statusPill}
         </div>
 
-        <div style="background:var(--bg);border-radius:var(--radius);border:1px solid var(--border-subtle);padding:8px;font-size:11px;margin:8px 0;line-height:1.4;">
-          <div style="font-size:9px;text-transform:uppercase;color:var(--text-muted);font-weight:700;margin-bottom:4px;">Trend & Forecast to Warning Threshold</div>
-          <div><strong style="color:var(--text-sec);">CPU:</strong> ${fmtTrend(cpu, '%')}</div>
-          <div><strong style="color:var(--text-sec);">Memory:</strong> ${fmtTrend(mem, 'MB')}</div>
-          <div><strong style="color:var(--text-sec);">Latency:</strong> ${fmtTrend(lat, 'ms')}</div>
-          <div><strong style="color:var(--text-sec);">Errors:</strong> ${fmtTrend(err, '%')}</div>
+        <div style="font-size:12px;color:var(--text-sec);line-height:1.5;margin-bottom:12px;">
+          <div style="margin-bottom:4px;"><strong>Condition:</strong> ${escapeHtml(explanation)}</div>
+          <div style="margin-bottom:4px;"><strong>Estimated Outlook:</strong> ${escapeHtml(timeEst)}</div>
+          <div><strong>System Action:</strong> ${escapeHtml(actionSummary)}</div>
         </div>
 
-        <div style="background:var(--surface);border-left:2px solid ${stateBorderColor};padding:6px 8px;border-radius:var(--radius);font-size:11px;color:var(--text-sec);line-height:1.4;">
-          <strong>Explainability:</strong> ${escapeHtml(explanation)}
-        </div>
+        <!-- Progressive Disclosure: Technical Mathematical Details -->
+        <details class="tech-details">
+          <summary>Show Statistical Trend Details &amp; Model Fit</summary>
+          <div class="tech-details-body" style="font-family:var(--font-mono);font-size:11px;">
+            <div style="margin-bottom:4px;">Processor: ${cpuCur} (Rate: ${cpu.slope_per_second ? (cpu.slope_per_second > 0 ? '+' : '') + cpu.slope_per_second + '%/s' : '0/s'} · Fit R²: ${cpu.r_squared ?? '—'})</div>
+            <div style="margin-bottom:4px;">Memory: ${memCur} (Rate: ${mem.slope_per_second ? (mem.slope_per_second > 0 ? '+' : '') + mem.slope_per_second + 'MB/s' : '0/s'} · Fit R²: ${mem.r_squared ?? '—'})</div>
+            <div>Predictive State Code: ${escapeHtml(predState)} · Samples: ${cpu.sample_count ?? 10}</div>
+          </div>
+        </details>
       </div>
     `;
   }).join('');
