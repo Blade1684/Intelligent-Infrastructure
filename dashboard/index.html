@@ -14,25 +14,25 @@
        DESIGN TOKENS
     ============================================================ */
     :root {
-      --bg:           #0E1217;
-      --surface:      #151A21;
-      --surface-2:    #1B222B;
-      --border:       #262F3A;
-      --border-subtle:#1E2730;
-      --text-primary: #E6EAF0;
-      --text-sec:     #9AA6B5;
-      --text-muted:   #6B7787;
-      --accent:       #5E9BE0;
-      --accent-dim:   rgba(94,155,224,0.12);
-      --teal:         #4FB3A9;
+      --bg:           #0B1020;
+      --surface:      #111A2B;
+      --surface-2:    #172338;
+      --border:       #26354C;
+      --border-subtle:#1B2940;
+      --text-primary: #E9F0FA;
+      --text-sec:     #A7B6CA;
+      --text-muted:   #71839D;
+      --accent:       #4D9EFF;
+      --accent-dim:   rgba(77,158,255,0.13);
+      --teal:         #43D6D0;
       --teal-dim:     rgba(79,179,169,0.12);
-      --healthy:      #3FB27F;
+      --healthy:      #A5A5A5;
       --healthy-dim:  rgba(63,178,127,0.12);
-      --warning:      #D9A441;
+      --warning:      #929292;
       --warning-dim:  rgba(217,164,65,0.12);
-      --isolated:     #E08A4C;
+      --isolated:     #707070;
       --isolated-dim: rgba(224,138,76,0.12);
-      --critical:     #D95C5C;
+      --critical:     #B8B8B8;
       --critical-dim: rgba(217,92,92,0.12);
       --sidebar-w:    220px;
       --topbar-h:     52px;
@@ -1075,6 +1075,195 @@
       display: flex; justify-content: space-between; align-items: center;
       font-size: 11px; font-family: var(--font-mono);
     }
+
+    /* Refined operations-console shell */
+    :root { --sidebar-w: 252px; --topbar-h: 64px; --radius: 10px; --radius-md: 12px; }
+    body { background: var(--bg); font-size: 13px; }
+    .sidebar { background: #0E1728; border-color: #1E2C43; transition: width .22s ease, transform .25s ease; }
+    .sidebar-brand { height: var(--topbar-h); padding: 0 18px; }
+    .brand-icon { width: 34px; height: 34px; border-radius: 10px; background: linear-gradient(145deg, rgba(77,158,255,.2), rgba(67,214,208,.08)); border-color: rgba(77,158,255,.25); }
+    .brand-icon svg { color: #57B8FF; }
+    .brand-name { font-size: 14px; letter-spacing: -.025em; }
+    .brand-sub { font-size: 10px; margin-top: 3px; }
+    .sidebar-section { padding: 19px 11px 0; }
+    .sidebar-section-label { padding: 0 10px 9px; font-size: 9px; letter-spacing: .13em; }
+    .nav-item { min-height: 38px; padding: 8px 11px; border-radius: 8px; gap: 11px; font-size: 12px; }
+    .nav-item.active { color: #71B6FF; background: linear-gradient(90deg, rgba(77,158,255,.17), rgba(77,158,255,.06)); box-shadow: inset 2px 0 #55A8FF; }
+    .nav-item svg { width: 16px; height: 16px; }
+    .sidebar-footer { padding: 14px 18px; border-color: #1E2C43; }
+    .conn-dot { box-shadow: 0 0 10px rgba(63,178,127,.5); }
+    .topbar { background: rgba(14,23,40,.96); border-color: #1E2C43; padding: 0 26px; gap: 14px; backdrop-filter: blur(14px); }
+    .topbar-title { font-size: 13px; font-weight: 600; letter-spacing: -.01em; }
+    .topbar-meta { gap: 14px; }
+    .topbar-health-pill { padding: 6px 10px; }
+    .ctrl-select { padding: 7px 10px; border-radius: 8px; font-family: var(--font-sans); }
+    .btn-icon { padding: 7px 10px; border-radius: 8px; }
+    .main { min-height: 100vh; }
+    .section { max-width: 1540px; padding: 30px 32px 54px; }
+    .section-header { border: 0; padding: 2px 0 18px; margin-bottom: 18px; }
+    .section-title { font-size: 23px; letter-spacing: -.035em; }
+    .section-desc { margin-top: 5px; font-size: 12px; }
+    .clean-banner { border-radius: 12px; padding: 16px 20px; margin-bottom: 18px; }
+    .clean-glance-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .clean-glance-card, .card { background: linear-gradient(145deg, #141F32, #111A2B); border-color: #26354C; border-radius: 12px; }
+    .clean-glance-card { padding: 17px 18px; }
+    .clean-glance-card:hover, .card:hover { border-color: #344967; }
+    .clean-glance-card .glance-label { font-size: 10px; letter-spacing: .08em; }
+    .clean-glance-card .glance-val { font-size: 27px; letter-spacing: -.04em; }
+    .clean-glance-card .glance-sub { font-size: 11px; }
+    .card { padding: 18px; }
+    .card-title { color: #B6C6DA; font-size: 11px; letter-spacing: .08em; }
+    .clean-server-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 11px; }
+    .clean-server-card { background: #101A2B; border-color: #25354D; border-radius: 10px; padding: 14px; }
+    .clean-server-card.healthy { border-left: 1px solid #2B4B48; }
+    .data-table th { padding: 10px 12px; }
+    .data-table td { padding: 11px 12px; }
+    .shell.is-collapsed { --sidebar-w: 76px; }
+    .shell.is-collapsed .sidebar-brand { justify-content: center; padding: 0; }
+    .shell.is-collapsed .sidebar-brand > div:last-child { display: none; }
+    .shell.is-collapsed .sidebar-section-label,
+    .shell.is-collapsed .nav-item { font-size: 0; }
+    .shell.is-collapsed .sidebar-section { padding-inline: 14px; }
+    .shell.is-collapsed .nav-item { justify-content: center; padding: 10px; }
+    .shell.is-collapsed .nav-item svg { width: 18px; height: 18px; }
+    .shell.is-collapsed .nav-badge,
+    .shell.is-collapsed .sidebar-footer span,
+    .shell.is-collapsed #sidebar-last-sync { display: none; }
+    .shell.is-collapsed .sidebar-footer { display: flex; justify-content: center; }
+    .shell.is-collapsed .sidebar-section-label { height: 0; padding: 0; overflow: hidden; }
+    .shell-toggle, .mobile-nav-toggle { display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border); color: var(--text-sec); background: var(--surface-2); border-radius: 8px; width: 34px; height: 34px; }
+    .shell-toggle:hover, .mobile-nav-toggle:hover { color: var(--text-primary); border-color: var(--accent); }
+    .mobile-nav-toggle { display: none; }
+    .topbar-live { display: inline-flex; align-items: center; gap: 7px; color: #61D8A5; font-size: 11px; font-weight: 600; }
+    .topbar-live .pulse-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; box-shadow: 0 0 9px currentColor; animation: pulse 1.8s infinite; }
+    .topbar-profile { display: flex; align-items: center; gap: 9px; border: 0; background: none; color: var(--text-primary); text-align: left; }
+    .topbar-avatar { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 50%; background: #213856; border: 1px solid #35577E; color: #9BCBFF; font-size: 10px; font-weight: 700; }
+    .topbar-profile-label { font-size: 11px; color: var(--text-sec); }
+    .stale-badge { color: #8CC9FF; background: rgba(77,158,255,.11); border-color: rgba(77,158,255,.25); }
+    .topbar-live.sample-state { display: none; color: #8CC9FF; }
+    .topbar-live.sample-state .pulse-dot { background: currentColor; box-shadow: none; animation: none; }
+    .topbar-live.live-state { color: #61D8A5; }
+    .topbar-live.stale-state { color: #E7BA64; }
+    .topbar-live.stale-state .pulse-dot { background: currentColor; box-shadow: none; animation: none; }
+    .conn-dot.sample { background: #55A8FF; box-shadow: 0 0 8px rgba(85,168,255,.35); }
+    .sample-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .sample-metric { min-width: 0; padding: 15px 17px; border: 1px solid #26354C; border-radius: 11px; background: #101A2B; }
+    .sample-metric-label { color: #8192A8; font-size: 10px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; }
+    .sample-metric-value { margin-top: 8px; color: #E7EDF5; font-size: 24px; font-weight: 650; letter-spacing: -.04em; }
+    .sample-metric-unit { color: #90A1B6; font-size: 12px; font-weight: 500; letter-spacing: 0; }
+    .sample-metric-foot { margin-top: 4px; color: #788BA2; font-size: 10px; }
+    .history-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .history-card { min-width: 0; padding: 17px 18px 12px; border: 1px solid #26354C; border-radius: 12px; background: linear-gradient(145deg, #141F32, #111A2B); }
+    .history-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .history-card-title { color: #D8E2EF; font-size: 12px; font-weight: 600; }
+    .history-card-subtitle { margin-top: 4px; color: #7D90A8; font-size: 10px; }
+    .sample-tag { flex: none; padding: 4px 7px; border: 1px solid rgba(77,158,255,.25); border-radius: 99px; background: rgba(77,158,255,.09); color: #8CC9FF; font-size: 9px; font-weight: 700; letter-spacing: .08em; }
+    .history-canvas { height: 190px; margin-top: 12px; }
+    .history-canvas canvas { width: 100% !important; height: 100% !important; }
+    @media (max-width: 1100px) {
+      .clean-server-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .section { padding-inline: 24px; }
+    }
+    @media (max-width: 700px) {
+      :root { --topbar-h: 58px; }
+      .sidebar { width: min(290px, 86vw); }
+      .sidebar.open { box-shadow: 18px 0 50px rgba(0,0,0,.42); }
+      .main { margin-left: 0; }
+      .topbar { padding: 0 14px; gap: 10px; }
+      .mobile-nav-toggle { display: inline-flex; }
+      .shell-toggle, .topbar-live, .topbar-profile-label, .topbar-divider { display: none; }
+      .topbar-meta { gap: 8px; }
+      .topbar .clean-status-pill { font-size: 9px; }
+      .topbar-health-pill { padding: 4px 7px; white-space: nowrap; }
+      .topbar-ctrl .ctrl-select { display: none; }
+      #btn-refresh { width: 32px; height: 32px; padding: 6px !important; font-size: 0 !important; }
+      #btn-refresh svg { width: 15px; height: 15px; }
+      .topbar-meta > button[aria-label="View incidents"], .topbar-profile { display: none; }
+      .section { padding: 23px 16px 40px; }
+      .section-title { font-size: 20px; }
+      .clean-glance-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .sample-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+      .sample-metric { padding: 13px; }
+      .sample-metric-value { font-size: 21px; }
+      .history-grid { grid-template-columns: 1fr; gap: 10px; }
+      .history-canvas { height: 170px; }
+      .clean-server-grid { grid-template-columns: 1fr; }
+      .clean-banner { align-items: flex-start; gap: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .topbar-live .pulse-dot { animation: none; }
+    }
+
+    /* Mineral charcoal with aged brass and lichen: dark, tactile, and deliberately non-neon. */
+    :root {
+      --bg: #151515;
+      --surface: #1F1F1F;
+      --surface-2: #2B2B2B;
+      --border: #404040;
+      --border-subtle: #333333;
+      --text-primary: #E2E9F0;
+      --text-sec: #B8C8D8;
+      --text-muted: #8FA2B7;
+      --accent: #AFC6DB;
+      --accent-dim: rgba(175,198,219,.14);
+      --teal: #79BFC6;
+      --teal-dim: rgba(121,191,198,.14);
+      --healthy: #94CDB0;
+      --healthy-dim: rgba(148,205,176,.14);
+      --warning: #E5BA78;
+      --warning-dim: rgba(229,186,120,.14);
+      --isolated: #E5BA78;
+      --isolated-dim: rgba(229,186,120,.14);
+      --critical: #E7978C;
+      --critical-dim: rgba(231,151,140,.14);
+      --radius: 5px;
+      --radius-md: 7px;
+    }
+    body { background: var(--bg); color: var(--text-primary); }
+    .sidebar { background: #191919; border-color: var(--border); color: var(--text-sec); }
+    .sidebar-brand, .sidebar-footer { border-color: var(--border); }
+    .brand-icon { background: var(--accent-dim); border-color: var(--border); border-radius: 6px; }
+    .brand-icon svg { color: var(--accent); }
+    .brand-name { color: var(--text-primary); letter-spacing: -.01em; }
+    .nav-item { border-radius: 5px; color: var(--text-sec); }
+    .nav-item.active { color: var(--accent); background: rgba(194,194,194,.12); box-shadow: inset 2px 0 var(--accent); }
+    .topbar { background: rgba(31,31,31,.97); border-color: var(--border); color: var(--text-primary); backdrop-filter: none; }
+    .topbar-live, .topbar-live.live-state { color: var(--healthy); }
+    .topbar-live .pulse-dot { box-shadow: none; }
+    .topbar-live.sample-state { color: var(--warning); }
+    .topbar-avatar { background: var(--surface-2); border-color: var(--border); color: var(--text-primary); }
+    .ctrl-select, .btn-icon, .shell-toggle, .mobile-nav-toggle { background: var(--surface); border-color: var(--border); color: var(--text-sec); border-radius: 5px; }
+    .ctrl-select:focus, .btn-icon:hover, .shell-toggle:hover, .mobile-nav-toggle:hover { border-color: var(--accent); color: var(--accent); }
+    .section-title { color: var(--text-primary); letter-spacing: -.025em; }
+    .clean-banner { background: #292929; border-color: #484848; color: var(--text-primary); border-radius: 6px; }
+    .clean-banner.warning { background: #303030; border-color: #555555; color: #E5E5E5; }
+    .clean-banner.critical { background: #363636; border-color: #606060; color: #E5E5E5; }
+    .clean-banner-icon { border-radius: 6px; background: var(--healthy-dim); color: var(--healthy); }
+    .clean-banner.warning .clean-banner-icon { background: var(--warning-dim); color: var(--warning); }
+    .clean-banner.critical .clean-banner-icon { background: var(--critical-dim); color: var(--critical); }
+    .clean-glance-card, .card, .clean-server-card, .sample-metric, .history-card {
+      background: var(--surface);
+      color: var(--text-primary);
+      border-color: var(--border);
+      border-radius: 6px;
+      box-shadow: none;
+    }
+    .clean-glance-card:hover, .card:hover { border-color: #686868; }
+    .clean-glance-card .glance-val, .sample-metric-value { color: var(--text-primary); }
+    .clean-glance-card .glance-label, .sample-metric-label { color: var(--text-muted); }
+    .sample-metric-unit, .sample-metric-foot, .history-card-subtitle { color: var(--text-sec); }
+    .history-card-title { color: var(--text-primary); }
+    .sample-tag { background: var(--accent-dim); border-color: #5A5A5A; color: var(--accent); border-radius: 4px; }
+    .clean-server-card.healthy, .clean-server-card.warning, .clean-server-card.critical { border-left: 1px solid var(--border); }
+    .data-table { color: var(--text-sec); }
+    .data-table tr:hover td { background: #2B2B2B; color: var(--text-primary); }
+    .tech-details { background: var(--surface); color: var(--text-primary); }
+    .tech-details > summary { background: var(--surface-2); color: var(--text-primary); }
+    .stale-badge { color: var(--warning); background: var(--warning-dim); border-color: transparent; }
+    .badge.unsupported { background: var(--surface-2); color: var(--text-sec); border-color: var(--border); }
+    @media (max-width: 700px) {
+      .sidebar.open { box-shadow: 12px 0 28px rgba(0,0,0,.32); }
+    }
   </style>
 </head>
 <body>
@@ -1090,7 +1279,7 @@
       </div>
       <div>
         <div class="brand-name">InfraOps</div>
-        <div class="brand-sub">Self-Healing Console</div>
+        <div class="brand-sub">Infrastructure Operations</div>
       </div>
     </div>
 
@@ -1169,12 +1358,19 @@
        TOPBAR
   ============================================================ -->
   <header class="topbar" role="banner">
+    <button class="mobile-nav-toggle" type="button" aria-label="Open navigation" aria-controls="sidebar" onclick="toggleSidebar()">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <button class="shell-toggle" type="button" aria-label="Collapse sidebar" aria-pressed="false" onclick="toggleSidebarCollapse(this)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
     <div class="topbar-title" id="topbar-title">Overview</div>
 
-    <span class="stale-badge" id="stale-badge">STALE DATA</span>
+    <span class="stale-badge visible" id="stale-badge" role="status" aria-live="polite">SAMPLE DATA</span>
 
     <div class="topbar-meta">
-      <div class="clean-status-pill healthy" id="topbar-health-pill">
+      <span class="topbar-live sample-state"><span class="pulse-dot" aria-hidden="true"></span><span id="topbar-live-label">SAMPLE DATA</span></span>
+      <div class="clean-status-pill healthy topbar-health-pill" id="topbar-health-pill">
         <span class="pill-dot"></span>
         <span id="top-healthy">5 / 5</span>&nbsp;<span id="topbar-health-text">Servers Healthy</span>
       </div>
@@ -1192,6 +1388,14 @@
           Refresh
         </button>
       </div>
+      <div class="topbar-divider"></div>
+      <button class="btn-icon" type="button" aria-label="View incidents" title="View incidents" onclick="nav('incidents')">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+      </button>
+      <button class="topbar-profile" type="button" aria-label="Operator profile">
+        <span class="topbar-avatar" aria-hidden="true">OP</span>
+        <span class="topbar-profile-label">Operator</span>
+      </button>
     </div>
   </header>
 
@@ -1260,6 +1464,52 @@
         </div>
       </div>
 
+      <div class="sample-metrics" role="region" aria-label="Performance snapshot">
+        <article class="sample-metric">
+          <div class="sample-metric-label">Average CPU</div>
+          <div class="sample-metric-value"><span id="overview-cpu-value">36.3</span><span class="sample-metric-unit">%</span></div>
+          <div class="sample-metric-foot">Across active application servers</div>
+        </article>
+        <article class="sample-metric">
+          <div class="sample-metric-label">Average Memory</div>
+          <div class="sample-metric-value"><span id="overview-memory-value">157.6</span><span class="sample-metric-unit"> MB</span></div>
+          <div class="sample-metric-foot">Mean resident memory per server</div>
+        </article>
+        <article class="sample-metric">
+          <div class="sample-metric-label">Request Throughput</div>
+          <div class="sample-metric-value"><span id="overview-throughput-value">1,284</span><span class="sample-metric-unit"> req/s</span></div>
+          <div class="sample-metric-foot">Aggregate across the fleet</div>
+        </article>
+        <article class="sample-metric">
+          <div class="sample-metric-label">Average Latency</div>
+          <div class="sample-metric-value"><span id="overview-latency-value">34.6</span><span class="sample-metric-unit"> ms</span></div>
+          <div class="sample-metric-foot">Mean response time</div>
+        </article>
+      </div>
+
+      <div class="history-grid" role="region" aria-label="Historical resource utilization">
+        <article class="history-card">
+          <div class="history-card-head">
+            <div>
+              <div class="history-card-title">CPU utilization</div>
+              <div class="history-card-subtitle">Last 30 minutes · percent</div>
+            </div>
+            <span class="sample-tag" id="overview-chart-mode">SAMPLE</span>
+          </div>
+          <div class="history-canvas"><canvas id="overview-chart-cpu" role="img" aria-label="CPU utilization history across five application servers for the last 30 minutes"></canvas></div>
+        </article>
+        <article class="history-card">
+          <div class="history-card-head">
+            <div>
+              <div class="history-card-title">Memory utilization</div>
+              <div class="history-card-subtitle">Last 30 minutes · megabytes</div>
+            </div>
+            <span class="sample-tag" aria-hidden="true">SAMPLE</span>
+          </div>
+          <div class="history-canvas"><canvas id="overview-chart-memory" role="img" aria-label="Memory usage history across five application servers for the last 30 minutes"></canvas></div>
+        </article>
+      </div>
+
       <!-- Hidden elements to preserve JS compatibility -->
       <span style="display:none;" id="kpi-recovering">0</span>
       <span style="display:none;" id="kpi-monitor">UP</span>
@@ -1270,7 +1520,7 @@
         <div class="card-header" style="display:flex;justify-content:space-between;align-items:center;">
           <div>
             <span class="card-title">Application Servers Status</span>
-            <span style="font-size:11px;color:var(--text-muted);margin-left:8px;">Live resource usage and response times</span>
+            <span id="overview-card-source" style="font-size:11px;color:var(--text-muted);margin-left:8px;">Illustrative sample values · not live telemetry</span>
           </div>
           <button class="btn-secondary" onclick="nav('servers')" style="font-size:11px;padding:4px 10px;">Detailed View &rarr;</button>
         </div>
@@ -1387,22 +1637,22 @@
         <svg class="topo-svg" viewBox="0 -36 1020 576" xmlns="http://www.w3.org/2000/svg" aria-label="5-Server Infrastructure Topology Diagram" role="img" id="topo-svg-element">
           <defs>
             <marker id="arrow-traffic" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-              <path d="M0,0 L0,6 L8,3 z" fill="#5E9BE0" opacity="0.85"/>
+              <path d="M0,0 L0,6 L8,3 z" fill="#C2C2C2" opacity="0.85"/>
             </marker>
             <marker id="arrow-isolated" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-              <path d="M0,0 L0,6 L8,3 z" fill="#E08A4C" opacity="0.85"/>
+              <path d="M0,0 L0,6 L8,3 z" fill="#707070" opacity="0.85"/>
             </marker>
             <marker id="arrow-probe" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
               <path d="M0,0 L0,6 L8,3 z" fill="#6B7787" opacity="0.75"/>
             </marker>
             <marker id="arrow-remedy" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-              <path d="M0,0 L0,6 L8,3 z" fill="#3FB27F" opacity="0.9"/>
+              <path d="M0,0 L0,6 L8,3 z" fill="#A5A5A5" opacity="0.9"/>
             </marker>
             <filter id="glow-danger" x="-20%" y="-20%" width="140%" height="140%">
-              <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#D95C5C" flood-opacity="0.8"/>
+              <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#B8B8B8" flood-opacity="0.8"/>
             </filter>
             <filter id="glow-healthy" x="-20%" y="-20%" width="140%" height="140%">
-              <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#3FB27F" flood-opacity="0.7"/>
+              <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#A5A5A5" flood-opacity="0.7"/>
             </filter>
           </defs>
 
@@ -1415,92 +1665,92 @@
           </g>
 
           <!-- User → NGINX Link -->
-          <line x1="100" y1="255" x2="140" y2="255" stroke="#5E9BE0" stroke-width="1.8" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <line x1="100" y1="255" x2="140" y2="255" stroke="#C2C2C2" stroke-width="1.8" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
 
           <!-- === 2. NGINX GATEWAY === -->
           <g id="topo-nginx">
-            <rect x="145" y="215" width="105" height="80" rx="6" fill="#1B222B" stroke="#5E9BE0" stroke-width="1.8"/>
-            <text x="197" y="240" text-anchor="middle" fill="#5E9BE0" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700">NGINX</text>
+            <rect x="145" y="215" width="105" height="80" rx="6" fill="#1B222B" stroke="#C2C2C2" stroke-width="1.8"/>
+            <text x="197" y="240" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700">NGINX</text>
             <text x="197" y="256" text-anchor="middle" fill="#9AA6B5" font-family="IBM Plex Sans,sans-serif" font-size="9" font-weight="600">Reverse Proxy</text>
             <text x="197" y="271" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Mono,monospace" font-size="8">UI &amp; API Router</text>
-            <text x="197" y="284" text-anchor="middle" fill="#5E9BE0" font-family="IBM Plex Mono,monospace" font-size="8">:8081 / :8500</text>
+            <text x="197" y="284" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="8">:8081 / :8500</text>
           </g>
 
           <!-- NGINX → HAProxy Link -->
-          <line x1="250" y1="255" x2="300" y2="255" stroke="#5E9BE0" stroke-width="2" stroke-opacity="0.9" marker-end="url(#arrow-traffic)"/>
-          <text x="275" y="247" text-anchor="middle" fill="#5E9BE0" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="600">PROXY</text>
+          <line x1="250" y1="255" x2="300" y2="255" stroke="#C2C2C2" stroke-width="2" stroke-opacity="0.9" marker-end="url(#arrow-traffic)"/>
+          <text x="275" y="247" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="600">PROXY</text>
 
           <!-- === 3. HAPROXY LOAD BALANCER === -->
           <g id="topo-haproxy">
-            <rect x="305" y="195" width="130" height="120" rx="6" fill="#1B222B" stroke="#5E9BE0" stroke-width="2"/>
-            <text x="370" y="224" text-anchor="middle" fill="#5E9BE0" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700">HAPROXY</text>
+            <rect x="305" y="195" width="130" height="120" rx="6" fill="#1B222B" stroke="#C2C2C2" stroke-width="2"/>
+            <text x="370" y="224" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700">HAPROXY</text>
             <text x="370" y="242" text-anchor="middle" fill="#9AA6B5" font-family="IBM Plex Sans,sans-serif" font-size="10" font-weight="600">Load Balancer</text>
-            <text x="370" y="258" text-anchor="middle" fill="#3FB27F" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="700">ROUND-ROBIN</text>
+            <text x="370" y="258" text-anchor="middle" fill="#A5A5A5" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="700">ROUND-ROBIN</text>
             <text x="370" y="273" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Sans,sans-serif" font-size="8">Port 8080 · 5 Backends</text>
-            <text x="370" y="288" text-anchor="middle" fill="#5E9BE0" font-family="IBM Plex Mono,monospace" font-size="8" id="topo-haproxy-status">Active Routing (5/5)</text>
+            <text x="370" y="288" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="8" id="topo-haproxy-status">Active Routing (5/5)</text>
           </g>
 
           <!-- === 4. HAPROXY TRAFFIC BRANCHING TO ALL 5 SERVERS === -->
-          <path id="topo-link-app1" d="M 435 220 C 475 220, 470 58, 495 58" fill="none" stroke="#5E9BE0" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
-          <path id="topo-link-app2" d="M 435 238 C 475 238, 470 158, 495 158" fill="none" stroke="#5E9BE0" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
-          <path id="topo-link-app3" d="M 435 255 L 495 255" fill="none" stroke="#5E9BE0" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
-          <path id="topo-link-app4" d="M 435 272 C 475 272, 470 355, 495 355" fill="none" stroke="#5E9BE0" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
-          <path id="topo-link-app5" d="M 435 290 C 475 290, 470 455, 495 455" fill="none" stroke="#5E9BE0" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app1" d="M 435 220 C 475 220, 470 58, 495 58" fill="none" stroke="#C2C2C2" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app2" d="M 435 238 C 475 238, 470 158, 495 158" fill="none" stroke="#C2C2C2" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app3" d="M 435 255 L 495 255" fill="none" stroke="#C2C2C2" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app4" d="M 435 272 C 475 272, 470 355, 495 355" fill="none" stroke="#C2C2C2" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app5" d="M 435 290 C 475 290, 470 455, 495 455" fill="none" stroke="#C2C2C2" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
 
           <!-- === 5. FIVE APPLICATION SERVERS (EQUAL FIRST-CLASS BACKENDS) === -->
           <!-- Server 1 (app1) -->
           <g id="topo-app1" transform="translate(500,20)">
-            <rect id="topo-app1-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#3FB27F" stroke-width="1.8"/>
-            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#3FB27F" id="topo-app1-label">Server-1</text>
+            <rect id="topo-app1-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#A5A5A5" stroke-width="1.8"/>
+            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#A5A5A5" id="topo-app1-label">Server-1</text>
             <text x="82" y="38" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" fill="#9AA6B5">app1 · PORT 5000</text>
-            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#3FB27F" id="topo-app1-state">HEALTHY</text>
+            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#A5A5A5" id="topo-app1-state">HEALTHY</text>
             <text x="82" y="66" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" fill="#6B7787" id="topo-app1-route">Weight: 100 · UP</text>
           </g>
 
           <!-- Server 2 (app2) -->
           <g id="topo-app2" transform="translate(500,120)">
-            <rect id="topo-app2-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#4FB3A9" stroke-width="1.8"/>
-            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#4FB3A9" id="topo-app2-label">Server-2</text>
+            <rect id="topo-app2-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#A5A5A5" stroke-width="1.8"/>
+            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#A5A5A5" id="topo-app2-label">Server-2</text>
             <text x="82" y="38" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" fill="#9AA6B5">app2 · PORT 5000</text>
-            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#4FB3A9" id="topo-app2-state">HEALTHY</text>
+            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#A5A5A5" id="topo-app2-state">HEALTHY</text>
             <text x="82" y="66" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" fill="#6B7787" id="topo-app2-route">Weight: 100 · UP</text>
           </g>
 
           <!-- Server 3 (app3) -->
           <g id="topo-app3" transform="translate(500,220)">
-            <rect id="topo-app3-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#3FB27F" stroke-width="1.8"/>
-            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#3FB27F" id="topo-app3-label">Server-3</text>
+            <rect id="topo-app3-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#A5A5A5" stroke-width="1.8"/>
+            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#A5A5A5" id="topo-app3-label">Server-3</text>
             <text x="82" y="38" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" fill="#9AA6B5">app3 · PORT 5000</text>
-            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#3FB27F" id="topo-app3-state">HEALTHY</text>
+            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#A5A5A5" id="topo-app3-state">HEALTHY</text>
             <text x="82" y="66" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" fill="#6B7787" id="topo-app3-route">Weight: 100 · UP</text>
           </g>
 
           <!-- Server 4 (app4) -->
           <g id="topo-app4" transform="translate(500,320)">
-            <rect id="topo-app4-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#3FB27F" stroke-width="1.8"/>
-            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#3FB27F" id="topo-app4-label">Server-4</text>
+            <rect id="topo-app4-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#A5A5A5" stroke-width="1.8"/>
+            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#A5A5A5" id="topo-app4-label">Server-4</text>
             <text x="82" y="38" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" fill="#9AA6B5">app4 · PORT 5000</text>
-            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#3FB27F" id="topo-app4-state">HEALTHY</text>
+            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#A5A5A5" id="topo-app4-state">HEALTHY</text>
             <text x="82" y="66" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" fill="#6B7787" id="topo-app4-route">Weight: 100 · UP</text>
           </g>
 
           <!-- Server 5 (app5) -->
           <g id="topo-app5" transform="translate(500,420)">
-            <rect id="topo-app5-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#3FB27F" stroke-width="1.8"/>
-            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#3FB27F" id="topo-app5-label">Server-5</text>
+            <rect id="topo-app5-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#A5A5A5" stroke-width="1.8"/>
+            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#A5A5A5" id="topo-app5-label">Server-5</text>
             <text x="82" y="38" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" fill="#9AA6B5">app5 · PORT 5000</text>
-            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#3FB27F" id="topo-app5-state">HEALTHY</text>
+            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#A5A5A5" id="topo-app5-state">HEALTHY</text>
             <text x="82" y="66" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" fill="#6B7787" id="topo-app5-route">Weight: 100 · UP</text>
           </g>
 
           <!-- === 6. MONITOR & RECOVERY ENGINE === -->
           <g id="topo-monitor">
-            <rect x="765" y="45" width="220" height="110" rx="6" fill="#1B222B" stroke="#5E9BE0" stroke-width="1.8"/>
-            <text x="875" y="74" text-anchor="middle" fill="#5E9BE0" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700">MONITOR &amp; RECOVERY</text>
+            <rect x="765" y="45" width="220" height="110" rx="6" fill="#1B222B" stroke="#C2C2C2" stroke-width="1.8"/>
+            <text x="875" y="74" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700">MONITOR &amp; RECOVERY</text>
             <text x="875" y="92" text-anchor="middle" fill="#9AA6B5" font-family="IBM Plex Sans,sans-serif" font-size="10">Intelligent Orchestrator</text>
-            <text x="875" y="108" text-anchor="middle" fill="#3FB27F" font-family="IBM Plex Mono,monospace" font-size="9">ML Detection + Isolation Forest</text>
+            <text x="875" y="108" text-anchor="middle" fill="#A5A5A5" font-family="IBM Plex Mono,monospace" font-size="9">ML Detection + Isolation Forest</text>
             <text x="875" y="122" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Sans,sans-serif" font-size="9">Self-Healing + Bounded Escalation</text>
-            <text x="875" y="138" text-anchor="middle" fill="#5E9BE0" font-family="IBM Plex Mono,monospace" font-size="8">:5001 · Active Monitoring</text>
+            <text x="875" y="138" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="8">:5001 · Active Monitoring</text>
           </g>
 
           <!-- Monitor Probe Lines (Dotted) -->
@@ -1511,10 +1761,10 @@
           <path id="topo-probe-app5" d="M 765 140 C 720 140, 710 458, 665 458" fill="none" stroke="#6B7787" stroke-width="1.2" stroke-dasharray="3,3" marker-end="url(#arrow-probe)"/>
 
           <!-- Monitor Traffic Control Link to HAProxy (Clean routed architectural connector with label beside line) -->
-          <path id="topo-link-mon-haproxy" d="M 780 45 L 780 -2 Q 780 -10 772 -10 L 378 -10 Q 370 -10 370 -2 L 370 195" fill="none" stroke="#E08A4C" stroke-width="1.6" stroke-dasharray="4,4" marker-end="url(#arrow-isolated)"/>
+          <path id="topo-link-mon-haproxy" d="M 780 45 L 780 -2 Q 780 -10 772 -10 L 378 -10 Q 370 -10 370 -2 L 370 195" fill="none" stroke="#707070" stroke-width="1.6" stroke-dasharray="4,4" marker-end="url(#arrow-isolated)"/>
           <g id="topo-link-mon-haproxy-badge" transform="translate(560, -22)">
-            <rect x="-80" y="-9" width="160" height="18" rx="4" fill="#151A21" stroke="#E08A4C" stroke-width="1" stroke-opacity="0.85"/>
-            <text x="0" y="3.5" text-anchor="middle" fill="#E08A4C" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="600" letter-spacing="0.3px">HAProxy Socket: Drain/Restore</text>
+            <rect x="-80" y="-9" width="160" height="18" rx="4" fill="#151A21" stroke="#707070" stroke-width="1" stroke-opacity="0.85"/>
+            <text x="0" y="3.5" text-anchor="middle" fill="#707070" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="600" letter-spacing="0.3px">HAProxy Socket: Drain/Restore</text>
           </g>
 
           <!-- === 7. REDIS STATE STORE === -->
@@ -1524,7 +1774,7 @@
             <text x="875" y="372" text-anchor="middle" fill="#9AA6B5" font-family="IBM Plex Sans,sans-serif" font-size="10">Session &amp; Telemetry Store</text>
             <text x="875" y="388" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Sans,sans-serif" font-size="9">Incident Records &amp; Server States</text>
             <text x="875" y="404" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Sans,sans-serif" font-size="9">Time-Series History (200s Window)</text>
-            <text x="875" y="420" text-anchor="middle" fill="#5E9BE0" font-family="IBM Plex Mono,monospace" font-size="8">:6379 · In-Memory DB</text>
+            <text x="875" y="420" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="8">:6379 · In-Memory DB</text>
           </g>
 
           <!-- Monitor → Redis Link -->
@@ -2863,6 +3113,8 @@ let _serverStates = {};
 let _selectedIncident = null;
 let _isStale = false;
 let _lastPollOk = false;
+let _hasLiveOverview = false;
+let _overviewMode = 'sample';
 let _activeTrackedTests = {};
 
 // Charts
@@ -2874,7 +3126,39 @@ let _chartMttr = null;
 let _chartIncType = null;
 let _chartStrategyDist = null;
 let _chartOutcomeDist = null;
+let _overviewCpuChart = null;
+let _overviewMemoryChart = null;
 let _analyticsFilterServer = 'all';
+
+const SAMPLE_OVERVIEW = {
+  labels: ['−30m', '−25m', '−20m', '−15m', '−10m', '−5m', 'Now'],
+  servers: [
+    { container: 'app1', cpu_percent: 32.4, memory_mb: 142, latency_ms: 31, backend_rps: 286 },
+    { container: 'app2', cpu_percent: 38.7, memory_mb: 158, latency_ms: 35, backend_rps: 247 },
+    { container: 'app3', cpu_percent: 41.2, memory_mb: 176, latency_ms: 39, backend_rps: 253 },
+    { container: 'app4', cpu_percent: 34.8, memory_mb: 149, latency_ms: 32, backend_rps: 238 },
+    { container: 'app5', cpu_percent: 34.4, memory_mb: 163, latency_ms: 36, backend_rps: 260 }
+  ],
+  cpuSeries: [
+    [28, 31, 34, 30, 33, 35, 32.4],
+    [35, 36, 39, 37, 40, 38, 38.7],
+    [38, 40, 42, 39, 44, 42, 41.2],
+    [31, 33, 35, 32, 36, 35, 34.8],
+    [29, 32, 35, 34, 36, 33, 34.4]
+  ],
+  memorySeries: [
+    [128, 132, 135, 138, 140, 141, 142],
+    [145, 148, 151, 153, 155, 157, 158],
+    [160, 164, 168, 170, 173, 175, 176],
+    [138, 141, 144, 146, 147, 148, 149],
+    [151, 154, 157, 159, 160, 162, 163]
+  ],
+  events: [
+    { server: 'app3', event_type: 'high_latency', timestamp: new Date(Date.now() - 1000 * 60 * 8).toISOString(), details: { reason: 'Latency briefly exceeded the sample baseline; no traffic was lost.' } },
+    { server: 'app3', event_type: 'recovery_succeeded', timestamp: new Date(Date.now() - 1000 * 60 * 7).toISOString(), details: { reason: 'Automated recovery restored the sample server to its normal range.' }, mttr_seconds: 18.4 },
+    { server: 'app1', event_type: 'system_healthy', timestamp: new Date(Date.now() - 1000 * 60 * 3).toISOString(), details: { reason: 'Health check passed; all sample services are responding.' } }
+  ]
+};
 
 // Current section
 let _currentSection = 'overview';
@@ -2944,7 +3228,7 @@ function anomalyTooltip(type) {
 }
 
 function stateColor(state) {
-  const map = { healthy: '#3FB27F', recovering: '#D9A441', isolated: '#E08A4C', failed: '#D95C5C' };
+  const map = { healthy: '#A5A5A5', recovering: '#929292', isolated: '#707070', failed: '#B8B8B8' };
   return map[state] || '#9AA6B5';
 }
 
@@ -3218,6 +3502,23 @@ function notify(msg, type = 'info') {
 // ----------------------------------------------------------------
 // NAVIGATION
 // ----------------------------------------------------------------
+function toggleSidebar() {
+  const sidebar = $('sidebar');
+  const isOpen = sidebar.classList.toggle('open');
+  const toggle = document.querySelector('.mobile-nav-toggle');
+  if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+}
+
+function toggleSidebarCollapse(button) {
+  const shell = document.querySelector('.shell');
+  const isCollapsed = shell.classList.toggle('is-collapsed');
+  button.setAttribute('aria-pressed', String(isCollapsed));
+  button.setAttribute('aria-label', isCollapsed ? 'Expand sidebar' : 'Collapse sidebar');
+  button.innerHTML = isCollapsed
+    ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>'
+    : '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>';
+}
+
 function nav(id) {
   document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
   document.querySelectorAll('.nav-item').forEach(n => { n.classList.remove('active'); n.removeAttribute('aria-current'); });
@@ -3236,6 +3537,10 @@ function nav(id) {
     prediction: 'Predictive Failure Prevention'
   };
   $('topbar-title').textContent = titles[id] || id;
+  if (window.innerWidth <= 700) {
+    $('sidebar').classList.remove('open');
+    document.querySelector('.mobile-nav-toggle')?.setAttribute('aria-expanded', 'false');
+  }
   if (id === 'incidents') {
     renderIncidents(true);
   }
@@ -3393,11 +3698,11 @@ function updateDoughnutChart(chart, labels, data, colors) {
 
 function serverColor(srv) {
   const map = {
-    app1: '#5E9BE0',
-    app2: '#4FB3A9',
-    app3: '#D9A441',
-    app4: '#E08A4C',
-    app5: '#A371F7'
+    app1: '#65C6D0',
+    app2: '#E8B45D',
+    app3: '#E58970',
+    app4: '#A98CD6',
+    app5: '#A7C78E'
   };
   return map[srv] || 'var(--text-sec)';
 }
@@ -3413,6 +3718,71 @@ function serverLabel(srv) {
   return map[srv] || srv || '—';
 }
 
+function setOverviewMode(mode) {
+  _overviewMode = mode;
+  const badge = $('stale-badge');
+  const liveLabel = $('topbar-live-label');
+  const liveIndicator = document.querySelector('.topbar-live');
+  const chartMode = $('overview-chart-mode');
+  const cardSource = $('overview-card-source');
+  const connectionDot = $('sidebar-conn-dot');
+  const connectionLabel = $('sidebar-conn-label');
+
+  if (mode === 'live') {
+    badge?.classList.remove('visible');
+    if (liveLabel) liveLabel.textContent = 'LIVE MONITORING';
+    liveIndicator?.classList.remove('sample-state', 'stale-state');
+    liveIndicator?.classList.add('live-state');
+    if (chartMode) chartMode.textContent = 'LIVE';
+    if (cardSource) cardSource.textContent = 'Live resource usage and response times';
+    if (connectionDot) connectionDot.className = 'conn-dot';
+    if (connectionLabel) connectionLabel.textContent = 'Connected';
+    return;
+  }
+
+  badge?.classList.add('visible');
+  if (mode === 'stale') {
+    if (badge) badge.textContent = 'STALE DATA';
+    if (liveLabel) liveLabel.textContent = 'CONNECTION LOST';
+    liveIndicator?.classList.remove('sample-state', 'live-state');
+    liveIndicator?.classList.add('stale-state');
+    if (chartMode) chartMode.textContent = 'LAST SYNC';
+    if (connectionDot) connectionDot.className = 'conn-dot error';
+    if (connectionLabel) connectionLabel.textContent = 'Monitor unreachable';
+    return;
+  }
+
+  if (badge) badge.textContent = 'SAMPLE DATA';
+  if (liveLabel) liveLabel.textContent = 'SAMPLE DATA';
+  liveIndicator?.classList.remove('live-state', 'stale-state');
+  liveIndicator?.classList.add('sample-state');
+  if (chartMode) chartMode.textContent = 'SAMPLE';
+  if (cardSource) cardSource.textContent = 'Illustrative sample values · not live telemetry';
+  if (connectionDot) connectionDot.className = 'conn-dot sample';
+  if (connectionLabel) connectionLabel.textContent = 'Prototype preview';
+  if ($('kpi-monitor')) $('kpi-monitor').textContent = 'SAMPLE';
+}
+
+function updateOverviewMetrics(metricsServers) {
+  const servers = Array.isArray(metricsServers) ? metricsServers : [];
+  const average = key => {
+    const values = servers
+      .map(server => server[key])
+      .filter(value => value !== null && value !== undefined && Number.isFinite(Number(value)))
+      .map(Number);
+    return values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : null;
+  };
+  const setMetric = (id, value, digits = 1) => {
+    const target = $(id);
+    if (target) target.textContent = value === null ? '—' : value.toLocaleString(undefined, { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  };
+  const totalThroughput = servers.reduce((sum, server) => sum + (Number(server.backend_rps ?? server.current_rps) || 0), 0);
+  setMetric('overview-cpu-value', average('cpu_percent'));
+  setMetric('overview-memory-value', average('memory_mb'));
+  setMetric('overview-throughput-value', totalThroughput || null, 0);
+  setMetric('overview-latency-value', average('latency_ms'));
+}
+
 function initCharts() {
   const ds = (label, color) => ({
     label,
@@ -3426,16 +3796,20 @@ function initCharts() {
     fill: false
   });
   const mkDatasets = () => [
-    ds('Server-1 (app1)', '#5E9BE0'),
-    ds('Server-2 (app2)', '#4FB3A9'),
-    ds('Server-3 (app3)', '#D9A441'),
-    ds('Server-4 (app4)', '#E08A4C'),
-    ds('Server-5 (app5)', '#A371F7')
+    ds('Server-1 (app1)', '#65C6D0'),
+    ds('Server-2 (app2)', '#E8B45D'),
+    ds('Server-3 (app3)', '#E58970'),
+    ds('Server-4 (app4)', '#A98CD6'),
+    ds('Server-5 (app5)', '#A7C78E')
   ];
   _chartCpu  = mkLineChart('chart-cpu',  mkDatasets(), 'CPU %');
   _chartMem  = mkLineChart('chart-mem',  mkDatasets(), 'MB');
   _chartLat  = mkLineChart('chart-lat',  mkDatasets(), 'ms');
   _chartDisk = mkLineChart('chart-disk', mkDatasets(), '%');
+  _overviewCpuChart = mkLineChart('overview-chart-cpu', mkDatasets(), 'CPU %');
+  _overviewMemoryChart = mkLineChart('overview-chart-memory', mkDatasets(), 'MB');
+  updateLineChart(_overviewCpuChart, SAMPLE_OVERVIEW.labels, SAMPLE_OVERVIEW.cpuSeries);
+  updateLineChart(_overviewMemoryChart, SAMPLE_OVERVIEW.labels, SAMPLE_OVERVIEW.memorySeries);
 }
 
 function updateLineChart(chart, labels, dataArrays) {
@@ -3551,9 +3925,13 @@ function renderOverviewCards(metricsServers) {
 
   const cards = metricsServers.map(m => {
     const s = m.container;
-    const stateObj = _serverStates[s] || { state: 'healthy', reason: null };
+    const stateObj = _overviewMode === 'sample'
+      ? { state: 'healthy', reason: null }
+      : (_serverStates[s] || { state: 'healthy', reason: null });
     const activeInc = (_allIncidents.active || []).find(i => i.server === s);
-    const sinfo = deriveServerState(s, m, stateObj, activeInc, _serverEvents[s]);
+    const sinfo = _overviewMode === 'sample'
+      ? { overallState: 'healthy', haproxyStatus: 'UP' }
+      : deriveServerState(s, m, stateObj, activeInc, _serverEvents[s]);
 
     const isHealthy = sinfo.overallState === 'healthy';
     if (isHealthy) healthyCount++;
@@ -3687,7 +4065,7 @@ function renderEventsTable() {
     return;
   }
 
-  const serverColors = { app1: '#5E9BE0', app2: '#4FB3A9', app3: '#9B5DE5', app4: '#F15BB5', app5: '#FEE440' };
+  const serverColors = { app1: '#65C6D0', app2: '#E8B45D', app3: '#E58970', app4: '#A98CD6', app5: '#A7C78E' };
 
   tbody.innerHTML = list.slice(0, 30).map(evt => {
     const ts = evt.timestamp || evt.detected_at || evt.started_at;
@@ -3783,7 +4161,7 @@ function setRecoveryStep(stepNum, statusText, isError = false, targetServer = 'a
 function updateTopology(metricsServers) {
   const tsEl = $('topo-ts');
   if (tsEl) tsEl.textContent = formatTs(new Date().toISOString());
-  const stateColors = { healthy: '#3FB27F', recovering: '#D9A441', isolated: '#E08A4C', failed: '#D95C5C', neutral: '#9AA6B5' };
+  const stateColors = { healthy: '#A5A5A5', recovering: '#929292', isolated: '#707070', failed: '#B8B8B8', neutral: '#9AA6B5' };
 
   let activeIncidentServer = null;
   let activeIncObj = null;
@@ -3823,17 +4201,17 @@ function updateTopology(metricsServers) {
     }
     if (routeEl) {
       routeEl.textContent = sinfo.haproxyEligible ? 'Weight: 100 · UP' : 'Weight: 0 · DRAINED';
-      routeEl.setAttribute('fill', sinfo.haproxyEligible ? '#6B7787' : '#E08A4C');
+      routeEl.setAttribute('fill', sinfo.haproxyEligible ? '#6B7787' : '#707070');
     }
 
     if (linkEl) {
       if (sinfo.isTrafficIsolated) {
-        linkEl.setAttribute('stroke', '#E08A4C');
+        linkEl.setAttribute('stroke', '#707070');
         linkEl.setAttribute('stroke-dasharray', '5,4');
         linkEl.setAttribute('stroke-opacity', '0.45');
         linkEl.setAttribute('marker-end', 'url(#arrow-isolated)');
       } else {
-        linkEl.setAttribute('stroke', '#5E9BE0');
+        linkEl.setAttribute('stroke', '#C2C2C2');
         linkEl.removeAttribute('stroke-dasharray');
         linkEl.setAttribute('stroke-opacity', '0.85');
         linkEl.setAttribute('marker-end', 'url(#arrow-traffic)');
@@ -3881,9 +4259,13 @@ function updateTopology(metricsServers) {
   if (sum) {
     sum.innerHTML = metricsServers.map(m => {
       const s = m.container;
-      const stateObj = _serverStates[s] || { state: 'healthy', reason: null };
+    const stateObj = _overviewMode === 'sample'
+      ? { state: 'healthy', reason: null }
+      : (_serverStates[s] || { state: 'healthy', reason: null });
       const activeInc = (_allIncidents.active||[]).find(i => i.server === s);
-      const sinfo = deriveServerState(s, m, stateObj, activeInc, _serverEvents[s]);
+    const sinfo = _overviewMode === 'sample'
+      ? { overallState: 'healthy', haproxyStatus: 'UP' }
+      : deriveServerState(s, m, stateObj, activeInc, _serverEvents[s]);
       const sname = s.startsWith('app') ? `Server-${s.slice(3)} (${s})` : s;
       return `
         <div class="card" style="border-left: 3px solid ${stateColors[sinfo.overallBadgeClass] || 'var(--border)'};">
@@ -3994,19 +4376,19 @@ function triggerRecoverySimulation() {
       setRecoveryStep(cur.step, cur.text, false, server);
 
       if (cur.step === 4 && link) {
-        link.setAttribute('stroke', '#E08A4C');
+        link.setAttribute('stroke', '#707070');
         link.setAttribute('stroke-dasharray', '5,4');
         link.setAttribute('marker-end', 'url(#arrow-isolated)');
       }
       if (cur.step === 8 && link) {
-        link.setAttribute('stroke', '#5E9BE0');
+        link.setAttribute('stroke', '#C2C2C2');
         link.removeAttribute('stroke-dasharray');
         link.setAttribute('marker-end', 'url(#arrow-traffic)');
       }
       if (cur.step === 9 && rect) {
         rect.classList.remove('topo-pulsing-node');
         rect.removeAttribute('filter');
-        rect.setAttribute('stroke', '#3FB27F');
+        rect.setAttribute('stroke', '#A5A5A5');
       }
 
       _recoverySimStep++;
@@ -4919,11 +5301,11 @@ function renderAnalytics() {
     unspecified: 'Unspecified / Legacy Restart'
   };
   const stratColorsMap = {
-    cpu_worker_termination: '#5E9BE0',
-    memory_cleanup: '#4FB3A9',
-    process_reload: '#D9A441',
-    disk_cleanup: '#3FB27F',
-    container_restart: '#E08A4C',
+    cpu_worker_termination: '#C2C2C2',
+    memory_cleanup: '#A5A5A5',
+    process_reload: '#929292',
+    disk_cleanup: '#A5A5A5',
+    container_restart: '#707070',
     unsupported: '#A371F7',
     unspecified: '#6B7787'
   };
@@ -4981,11 +5363,11 @@ function renderAnalytics() {
     unknown: 'Outcome Unavailable'
   };
   const outcomeColorsMap = {
-    recovered: '#3FB27F',
-    escalated_recovered: '#5E9BE0',
-    escalated_failed: '#E08A4C',
-    failed: '#D95C5C',
-    active: '#D9A441',
+    recovered: '#A5A5A5',
+    escalated_recovered: '#C2C2C2',
+    escalated_failed: '#707070',
+    failed: '#B8B8B8',
+    active: '#929292',
     unsupported: '#A371F7',
     unknown: '#6B7787'
   };
@@ -5130,7 +5512,7 @@ function renderAnalytics() {
   const mttrData = closed.filter(i => typeof i.mttr_seconds === 'number').slice(0, 20);
   const mttrLabels = mttrData.map(i => i.incident_id.substring(i.incident_id.lastIndexOf('-') + 1, i.incident_id.lastIndexOf('-') + 7));
   const mttrVals = mttrData.map(i => Number(i.mttr_seconds).toFixed(1));
-  const mttrColors = mttrData.map(i => i.anomaly_type === 'container_crash' ? '#D95C5C' : '#5E9BE0');
+  const mttrColors = mttrData.map(i => i.anomaly_type === 'container_crash' ? '#E58970' : '#65C6D0');
 
   if (!_chartMttr) {
     _chartMttr = mkBarChart('chart-mttr', mttrLabels, mttrVals, mttrColors, 'seconds');
@@ -5143,7 +5525,7 @@ function renderAnalytics() {
   allInc.forEach(i => { typeCounts[i.anomaly_type || 'unknown'] = (typeCounts[i.anomaly_type || 'unknown'] || 0) + 1; });
   const typeLabels = Object.keys(typeCounts).map(anomalyLabel);
   const typeVals = Object.values(typeCounts);
-  const typeColors = ['#5E9BE0', '#4FB3A9', '#D9A441', '#E08A4C', '#D95C5C', '#3FB27F', '#9AA6B5', '#6B7787'];
+  const typeColors = ['#65C6D0', '#E8B45D', '#E58970', '#A98CD6', '#A7C78E', '#79BFC6', '#94CDB0', '#B8C8D8'];
 
   if (!_chartIncType) {
     _chartIncType = mkBarChart('chart-inc-type', typeLabels, typeVals, typeColors.slice(0, typeLabels.length), 'incidents');
@@ -5224,7 +5606,7 @@ function renderAnalytics() {
   if (srvTbody) {
     const rows = Object.entries(byServer).map(([s, c]) => {
       const rate = c.total > 0 ? ((c.resolved / c.total) * 100).toFixed(0) + '%' : '—';
-      return `<tr><td class="mono" style="color:${s === 'app1' ? '#5E9BE0' : '#4FB3A9'};font-weight:700;">${escapeHtml(s.toUpperCase())}</td><td class="mono">${c.total}</td><td class="mono">${c.resolved}</td><td class="mono">${c.active_c}</td><td class="mono" style="color:var(--healthy);">${rate}</td></tr>`;
+      return `<tr><td class="mono" style="color:${s === 'app1' ? '#C2C2C2' : '#A5A5A5'};font-weight:700;">${escapeHtml(s.toUpperCase())}</td><td class="mono">${c.total}</td><td class="mono">${c.resolved}</td><td class="mono">${c.active_c}</td><td class="mono" style="color:var(--healthy);">${rate}</td></tr>`;
     });
     srvTbody.innerHTML = rows.length ? rows.join('') : `<tr><td colspan="5" class="empty-state">No incident data for this server.</td></tr>`;
   }
@@ -5245,8 +5627,8 @@ function renderAnalytics() {
         const disk = Number(m.disk_percent || 0);
         const lat = m.latency_ms !== null ? Number(m.latency_ms) : null;
         const sname = m.container && m.container.startsWith('app') ? `Server-${m.container.slice(3)} (${m.container})` : m.container;
-        const serverColors = { app1: '#5E9BE0', app2: '#4FB3A9', app3: '#9B5DE5', app4: '#F15BB5', app5: '#FEE440' };
-        const sc = serverColors[m.container] || '#5E9BE0';
+        const serverColors = { app1: '#65C6D0', app2: '#E8B45D', app3: '#E58970', app4: '#A98CD6', app5: '#A7C78E' };
+        const sc = serverColors[m.container] || '#C2C2C2';
         return `
           <tr>
             <td class="mono" style="font-weight:700;color:${sc};">${escapeHtml(sname)}</td>
@@ -6214,10 +6596,10 @@ function renderLoadTestHistory(history) {
 function overloadBadgeProps(state) {
   const map = {
     'NORMAL': { cls: 'healthy', text: 'NORMAL', bg: 'var(--healthy-dim)', color: 'var(--healthy)' },
-    'HIGH_TRAFFIC_HEALTHY': { cls: 'info', text: 'HIGH TRAFFIC, HEALTHY', bg: 'rgba(79,179,169,0.15)', color: '#4FB3A9' },
-    'EARLY_WARNING': { cls: 'warn', text: 'EARLY WARNING', bg: 'rgba(217,164,65,0.15)', color: '#D9A441' },
-    'OVERLOAD': { cls: 'isolated', text: 'OVERLOAD', bg: 'rgba(224,138,76,0.15)', color: '#E08A4C' },
-    'CRITICAL': { cls: 'critical', text: 'CRITICAL', bg: 'rgba(217,92,92,0.15)', color: '#D95C5C' },
+    'HIGH_TRAFFIC_HEALTHY': { cls: 'info', text: 'HIGH TRAFFIC, HEALTHY', bg: 'rgba(79,179,169,0.15)', color: '#A5A5A5' },
+    'EARLY_WARNING': { cls: 'warn', text: 'EARLY WARNING', bg: 'rgba(217,164,65,0.15)', color: '#929292' },
+    'OVERLOAD': { cls: 'isolated', text: 'OVERLOAD', bg: 'rgba(224,138,76,0.15)', color: '#707070' },
+    'CRITICAL': { cls: 'critical', text: 'CRITICAL', bg: 'rgba(217,92,92,0.15)', color: '#B8B8B8' },
     'OFFLINE': { cls: 'neutral', text: 'OFFLINE', bg: 'rgba(107,119,135,0.15)', color: '#6B7787' }
   };
   return map[state] || { cls: 'neutral', text: state || 'UNKNOWN', bg: 'var(--surface-2)', color: 'var(--text-sec)' };
@@ -6656,7 +7038,8 @@ async function doRefresh() {
     const pollMs = Math.round(performance.now() - t0);
     _lastPollOk = true;
     _isStale = false;
-    $('stale-badge')?.classList.remove('visible');
+    _hasLiveOverview = true;
+    setOverviewMode('live');
 
     // Update connection indicators
     const dot = $('sidebar-conn-dot'); if (dot) { dot.className = 'conn-dot'; }
@@ -6681,6 +7064,7 @@ async function doRefresh() {
     // KPIs
     let healthy=0, isolated=0, recovering=0;
     const servers = metricsRes.servers||[];
+    updateOverviewMetrics(servers);
     const active  = incidentsRes.active||[];
     const closed  = incidentsRes.closed||[];
 
@@ -6799,6 +7183,14 @@ async function doRefresh() {
       a4s.map(x => x.disk_percent || 0),
       a5s.map(x => x.disk_percent || 0)
     ]);
+    updateLineChart(_overviewCpuChart, chartLabels, [
+      a1s.map(x => x.cpu_percent || 0), a2s.map(x => x.cpu_percent || 0), a3s.map(x => x.cpu_percent || 0),
+      a4s.map(x => x.cpu_percent || 0), a5s.map(x => x.cpu_percent || 0)
+    ]);
+    updateLineChart(_overviewMemoryChart, chartLabels, [
+      a1s.map(x => x.memory_mb || 0), a2s.map(x => x.memory_mb || 0), a3s.map(x => x.memory_mb || 0),
+      a4s.map(x => x.memory_mb || 0), a5s.map(x => x.memory_mb || 0)
+    ]);
 
     // Server detail cards (All 5 Application Servers)
     ['app1', 'app2', 'app3', 'app4', 'app5'].forEach(srv => {
@@ -6858,10 +7250,10 @@ async function doRefresh() {
   } catch (err) {
     _lastPollOk = false;
     _isStale = true;
-    $('stale-badge')?.classList.add('visible');
-    const dot = $('sidebar-conn-dot'); if (dot) dot.className = 'conn-dot error';
-    const lbl = $('sidebar-conn-label'); if (lbl) lbl.textContent = 'Monitor unreachable';
-    const km = $('kpi-monitor'); if (km) { km.textContent = 'OFFLINE'; km.style.color = 'var(--critical)'; }
+    setOverviewMode(_hasLiveOverview ? 'stale' : 'sample');
+    if (_hasLiveOverview) {
+      const km = $('kpi-monitor'); if (km) { km.textContent = 'STALE'; km.style.color = 'var(--warning)'; }
+    }
     console.warn('Poll error:', err);
   }
 }
@@ -6906,7 +7298,7 @@ function recoveryStateBadgeProps(state) {
   const map = {
     'healthy': { label: 'HEALTHY', color: '#27C281', bg: 'rgba(39,194,129,0.12)' },
     'degraded': { label: 'DEGRADED', color: '#F5A623', bg: 'rgba(245,166,35,0.12)' },
-    'recovering': { label: 'RECOVERING', color: '#5E9BE0', bg: 'rgba(94,155,224,0.12)' },
+    'recovering': { label: 'RECOVERING', color: '#C2C2C2', bg: 'rgba(94,155,224,0.12)' },
     'isolated': { label: 'ISOLATED', color: '#A371F7', bg: 'rgba(163,113,247,0.12)' },
     'failed': { label: 'FAILED', color: '#FF5C5C', bg: 'rgba(255,92,92,0.12)' }
   };
@@ -6917,7 +7309,7 @@ function selfHealingStateBadge(stage) {
   const s = String(stage || 'IDLE').toUpperCase();
   if (s === 'RECOVERED') return '<span class="badge healthy"><span class="badge-dot"></span>RECOVERED</span>';
   if (s === 'RECOVERY_IN_PROGRESS') return '<span class="badge warn" style="animation:tl-pulse 1.5s infinite;"><span class="badge-dot"></span>RECOVERY IN PROGRESS</span>';
-  if (s === 'VERIFICATION') return '<span class="badge" style="background:rgba(79,179,169,0.15);color:#4FB3A9;border:1px solid #4FB3A9;"><span class="badge-dot"></span>VERIFICATION PENDING</span>';
+  if (s === 'VERIFICATION') return '<span class="badge" style="background:rgba(79,179,169,0.15);color:#A5A5A5;border:1px solid #A5A5A5;"><span class="badge-dot"></span>VERIFICATION PENDING</span>';
   if (s === 'TRAFFIC_PROTECTED') return '<span class="badge isolated"><span class="badge-dot"></span>TRAFFIC PROTECTED</span>';
   if (s === 'DETECTED') return '<span class="badge warn"><span class="badge-dot"></span>DETECTED</span>';
   if (s === 'RECOVERY_FAILED') return '<span class="badge critical"><span class="badge-dot"></span>RECOVERY FAILED</span>';
@@ -7127,10 +7519,10 @@ function renderPredictionDashboard(statusData, accData) {
 
 function predictionStateBadge(st) {
   const map = {
-    NORMAL: { label: 'NOMINAL', color: '#3FB27F', bg: 'rgba(63,178,127,0.12)' },
-    EARLY_WARNING: { label: 'EARLY WARNING', color: '#D9A441', bg: 'rgba(217,164,65,0.12)' },
-    HIGH_RISK: { label: 'HIGH RISK', color: '#E08A4C', bg: 'rgba(224,138,76,0.12)' },
-    PREDICTED_SATURATION: { label: 'PREDICTED SATURATION', color: '#D95C5C', bg: 'rgba(217,92,92,0.12)' },
+    NORMAL: { label: 'NOMINAL', color: '#A5A5A5', bg: 'rgba(63,178,127,0.12)' },
+    EARLY_WARNING: { label: 'EARLY WARNING', color: '#929292', bg: 'rgba(217,164,65,0.12)' },
+    HIGH_RISK: { label: 'HIGH RISK', color: '#707070', bg: 'rgba(224,138,76,0.12)' },
+    PREDICTED_SATURATION: { label: 'PREDICTED SATURATION', color: '#B8B8B8', bg: 'rgba(217,92,92,0.12)' },
     INSUFFICIENT_DATA: { label: 'INSUFFICIENT DATA', color: '#6B7787', bg: 'rgba(107,119,135,0.12)' },
     UNRELIABLE_PREDICTION: { label: 'UNRELIABLE TREND', color: '#9AA6B5', bg: 'rgba(154,166,181,0.12)' }
   };
@@ -7300,7 +7692,7 @@ function renderPredictionChart() {
         {
           label: 'Observed Telemetry',
           data: actualData,
-          borderColor: '#5E9BE0',
+          borderColor: '#C2C2C2',
           backgroundColor: 'rgba(94,155,224,0.1)',
           tension: 0.1,
           borderWidth: 2,
@@ -7309,7 +7701,7 @@ function renderPredictionChart() {
         {
           label: 'Projected OLS Forecast',
           data: projectedData,
-          borderColor: '#E08A4C',
+          borderColor: '#707070',
           borderDash: [5, 5],
           tension: 0,
           borderWidth: 2,
@@ -7318,7 +7710,7 @@ function renderPredictionChart() {
         {
           label: 'Warning Threshold',
           data: threshData,
-          borderColor: '#D9A441',
+          borderColor: '#929292',
           borderDash: [2, 2],
           borderWidth: 1.5,
           pointRadius: 0,
@@ -7354,6 +7746,11 @@ document.addEventListener('visibilitychange', () => {
 // ----------------------------------------------------------------
 document.addEventListener('DOMContentLoaded', () => {
   initCharts();
+  setOverviewMode('sample');
+  updateOverviewMetrics(SAMPLE_OVERVIEW.servers);
+  renderOverviewCards(SAMPLE_OVERVIEW.servers);
+  _rawEvents = SAMPLE_OVERVIEW.events;
+  renderEventsTable();
 
   $('refresh-select').addEventListener('change', e => {
     _refreshInterval = parseInt(e.target.value, 10);
