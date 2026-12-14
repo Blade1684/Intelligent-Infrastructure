@@ -1201,21 +1201,21 @@
       --surface-2: #2B2B2B;
       --border: #404040;
       --border-subtle: #333333;
-      --text-primary: #E5E5E5;
-      --text-sec: #B8B8B8;
-      --text-muted: #929292;
-      --accent: #C2C2C2;
-      --accent-dim: rgba(194,194,194,.14);
-      --teal: #A5A5A5;
-      --teal-dim: rgba(165,165,165,.14);
-      --healthy: #B5B5B5;
-      --healthy-dim: rgba(181,181,181,.14);
-      --warning: #929292;
-      --warning-dim: rgba(146,146,146,.14);
-      --isolated: #929292;
-      --isolated-dim: rgba(146,146,146,.14);
-      --critical: #D0D0D0;
-      --critical-dim: rgba(208,208,208,.14);
+      --text-primary: #E2E9F0;
+      --text-sec: #B8C8D8;
+      --text-muted: #8FA2B7;
+      --accent: #AFC6DB;
+      --accent-dim: rgba(175,198,219,.14);
+      --teal: #79BFC6;
+      --teal-dim: rgba(121,191,198,.14);
+      --healthy: #94CDB0;
+      --healthy-dim: rgba(148,205,176,.14);
+      --warning: #E5BA78;
+      --warning-dim: rgba(229,186,120,.14);
+      --isolated: #E5BA78;
+      --isolated-dim: rgba(229,186,120,.14);
+      --critical: #E7978C;
+      --critical-dim: rgba(231,151,140,.14);
       --radius: 5px;
       --radius-md: 7px;
     }
@@ -3698,11 +3698,11 @@ function updateDoughnutChart(chart, labels, data, colors) {
 
 function serverColor(srv) {
   const map = {
-    app1: '#C2C2C2',
-    app2: '#A5A5A5',
-    app3: '#858585',
-    app4: '#707070',
-    app5: '#D0D0D0'
+    app1: '#65C6D0',
+    app2: '#E8B45D',
+    app3: '#E58970',
+    app4: '#A98CD6',
+    app5: '#A7C78E'
   };
   return map[srv] || 'var(--text-sec)';
 }
@@ -3796,11 +3796,11 @@ function initCharts() {
     fill: false
   });
   const mkDatasets = () => [
-    ds('Server-1 (app1)', '#C2C2C2'),
-    ds('Server-2 (app2)', '#A5A5A5'),
-    ds('Server-3 (app3)', '#858585'),
-    ds('Server-4 (app4)', '#707070'),
-    ds('Server-5 (app5)', '#D0D0D0')
+    ds('Server-1 (app1)', '#65C6D0'),
+    ds('Server-2 (app2)', '#E8B45D'),
+    ds('Server-3 (app3)', '#E58970'),
+    ds('Server-4 (app4)', '#A98CD6'),
+    ds('Server-5 (app5)', '#A7C78E')
   ];
   _chartCpu  = mkLineChart('chart-cpu',  mkDatasets(), 'CPU %');
   _chartMem  = mkLineChart('chart-mem',  mkDatasets(), 'MB');
@@ -4065,7 +4065,7 @@ function renderEventsTable() {
     return;
   }
 
-  const serverColors = { app1: '#C2C2C2', app2: '#A5A5A5', app3: '#858585', app4: '#707070', app5: '#D0D0D0' };
+  const serverColors = { app1: '#65C6D0', app2: '#E8B45D', app3: '#E58970', app4: '#A98CD6', app5: '#A7C78E' };
 
   tbody.innerHTML = list.slice(0, 30).map(evt => {
     const ts = evt.timestamp || evt.detected_at || evt.started_at;
@@ -5512,7 +5512,7 @@ function renderAnalytics() {
   const mttrData = closed.filter(i => typeof i.mttr_seconds === 'number').slice(0, 20);
   const mttrLabels = mttrData.map(i => i.incident_id.substring(i.incident_id.lastIndexOf('-') + 1, i.incident_id.lastIndexOf('-') + 7));
   const mttrVals = mttrData.map(i => Number(i.mttr_seconds).toFixed(1));
-  const mttrColors = mttrData.map(i => i.anomaly_type === 'container_crash' ? '#B8B8B8' : '#C2C2C2');
+  const mttrColors = mttrData.map(i => i.anomaly_type === 'container_crash' ? '#E58970' : '#65C6D0');
 
   if (!_chartMttr) {
     _chartMttr = mkBarChart('chart-mttr', mttrLabels, mttrVals, mttrColors, 'seconds');
@@ -5525,7 +5525,7 @@ function renderAnalytics() {
   allInc.forEach(i => { typeCounts[i.anomaly_type || 'unknown'] = (typeCounts[i.anomaly_type || 'unknown'] || 0) + 1; });
   const typeLabels = Object.keys(typeCounts).map(anomalyLabel);
   const typeVals = Object.values(typeCounts);
-  const typeColors = ['#C2C2C2', '#A5A5A5', '#929292', '#707070', '#B8B8B8', '#A5A5A5', '#9AA6B5', '#6B7787'];
+  const typeColors = ['#65C6D0', '#E8B45D', '#E58970', '#A98CD6', '#A7C78E', '#79BFC6', '#94CDB0', '#B8C8D8'];
 
   if (!_chartIncType) {
     _chartIncType = mkBarChart('chart-inc-type', typeLabels, typeVals, typeColors.slice(0, typeLabels.length), 'incidents');
@@ -5627,7 +5627,7 @@ function renderAnalytics() {
         const disk = Number(m.disk_percent || 0);
         const lat = m.latency_ms !== null ? Number(m.latency_ms) : null;
         const sname = m.container && m.container.startsWith('app') ? `Server-${m.container.slice(3)} (${m.container})` : m.container;
-        const serverColors = { app1: '#C2C2C2', app2: '#A5A5A5', app3: '#858585', app4: '#707070', app5: '#D0D0D0' };
+        const serverColors = { app1: '#65C6D0', app2: '#E8B45D', app3: '#E58970', app4: '#A98CD6', app5: '#A7C78E' };
         const sc = serverColors[m.container] || '#C2C2C2';
         return `
           <tr>
