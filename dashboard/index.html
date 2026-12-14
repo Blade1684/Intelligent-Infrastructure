@@ -14,17 +14,17 @@
        DESIGN TOKENS
     ============================================================ */
     :root {
-      --bg:           #0E1217;
-      --surface:      #151A21;
-      --surface-2:    #1B222B;
-      --border:       #262F3A;
-      --border-subtle:#1E2730;
-      --text-primary: #E6EAF0;
-      --text-sec:     #9AA6B5;
-      --text-muted:   #6B7787;
-      --accent:       #5E9BE0;
-      --accent-dim:   rgba(94,155,224,0.12);
-      --teal:         #4FB3A9;
+      --bg:           #0B1020;
+      --surface:      #111A2B;
+      --surface-2:    #172338;
+      --border:       #26354C;
+      --border-subtle:#1B2940;
+      --text-primary: #E9F0FA;
+      --text-sec:     #A7B6CA;
+      --text-muted:   #71839D;
+      --accent:       #4D9EFF;
+      --accent-dim:   rgba(77,158,255,0.13);
+      --teal:         #43D6D0;
       --teal-dim:     rgba(79,179,169,0.12);
       --healthy:      #3FB27F;
       --healthy-dim:  rgba(63,178,127,0.12);
@@ -1075,6 +1075,124 @@
       display: flex; justify-content: space-between; align-items: center;
       font-size: 11px; font-family: var(--font-mono);
     }
+
+    /* Refined operations-console shell */
+    :root { --sidebar-w: 252px; --topbar-h: 64px; --radius: 10px; --radius-md: 12px; }
+    body { background: var(--bg); font-size: 13px; }
+    .sidebar { background: #0E1728; border-color: #1E2C43; transition: width .22s ease, transform .25s ease; }
+    .sidebar-brand { height: var(--topbar-h); padding: 0 18px; }
+    .brand-icon { width: 34px; height: 34px; border-radius: 10px; background: linear-gradient(145deg, rgba(77,158,255,.2), rgba(67,214,208,.08)); border-color: rgba(77,158,255,.25); }
+    .brand-icon svg { color: #57B8FF; }
+    .brand-name { font-size: 14px; letter-spacing: -.025em; }
+    .brand-sub { font-size: 10px; margin-top: 3px; }
+    .sidebar-section { padding: 19px 11px 0; }
+    .sidebar-section-label { padding: 0 10px 9px; font-size: 9px; letter-spacing: .13em; }
+    .nav-item { min-height: 38px; padding: 8px 11px; border-radius: 8px; gap: 11px; font-size: 12px; }
+    .nav-item.active { color: #71B6FF; background: linear-gradient(90deg, rgba(77,158,255,.17), rgba(77,158,255,.06)); box-shadow: inset 2px 0 #55A8FF; }
+    .nav-item svg { width: 16px; height: 16px; }
+    .sidebar-footer { padding: 14px 18px; border-color: #1E2C43; }
+    .conn-dot { box-shadow: 0 0 10px rgba(63,178,127,.5); }
+    .topbar { background: rgba(14,23,40,.96); border-color: #1E2C43; padding: 0 26px; gap: 14px; backdrop-filter: blur(14px); }
+    .topbar-title { font-size: 13px; font-weight: 600; letter-spacing: -.01em; }
+    .topbar-meta { gap: 14px; }
+    .topbar-health-pill { padding: 6px 10px; }
+    .ctrl-select { padding: 7px 10px; border-radius: 8px; font-family: var(--font-sans); }
+    .btn-icon { padding: 7px 10px; border-radius: 8px; }
+    .main { min-height: 100vh; }
+    .section { max-width: 1540px; padding: 30px 32px 54px; }
+    .section-header { border: 0; padding: 2px 0 18px; margin-bottom: 18px; }
+    .section-title { font-size: 23px; letter-spacing: -.035em; }
+    .section-desc { margin-top: 5px; font-size: 12px; }
+    .clean-banner { border-radius: 12px; padding: 16px 20px; margin-bottom: 18px; }
+    .clean-glance-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .clean-glance-card, .card { background: linear-gradient(145deg, #141F32, #111A2B); border-color: #26354C; border-radius: 12px; }
+    .clean-glance-card { padding: 17px 18px; }
+    .clean-glance-card:hover, .card:hover { border-color: #344967; }
+    .clean-glance-card .glance-label { font-size: 10px; letter-spacing: .08em; }
+    .clean-glance-card .glance-val { font-size: 27px; letter-spacing: -.04em; }
+    .clean-glance-card .glance-sub { font-size: 11px; }
+    .card { padding: 18px; }
+    .card-title { color: #B6C6DA; font-size: 11px; letter-spacing: .08em; }
+    .clean-server-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 11px; }
+    .clean-server-card { background: #101A2B; border-color: #25354D; border-radius: 10px; padding: 14px; }
+    .clean-server-card.healthy { border-left: 1px solid #2B4B48; }
+    .data-table th { padding: 10px 12px; }
+    .data-table td { padding: 11px 12px; }
+    .shell.is-collapsed { --sidebar-w: 76px; }
+    .shell.is-collapsed .sidebar-brand { justify-content: center; padding: 0; }
+    .shell.is-collapsed .sidebar-brand > div:last-child { display: none; }
+    .shell.is-collapsed .sidebar-section-label,
+    .shell.is-collapsed .nav-item { font-size: 0; }
+    .shell.is-collapsed .sidebar-section { padding-inline: 14px; }
+    .shell.is-collapsed .nav-item { justify-content: center; padding: 10px; }
+    .shell.is-collapsed .nav-item svg { width: 18px; height: 18px; }
+    .shell.is-collapsed .nav-badge,
+    .shell.is-collapsed .sidebar-footer span,
+    .shell.is-collapsed #sidebar-last-sync { display: none; }
+    .shell.is-collapsed .sidebar-footer { display: flex; justify-content: center; }
+    .shell.is-collapsed .sidebar-section-label { height: 0; padding: 0; overflow: hidden; }
+    .shell-toggle, .mobile-nav-toggle { display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--border); color: var(--text-sec); background: var(--surface-2); border-radius: 8px; width: 34px; height: 34px; }
+    .shell-toggle:hover, .mobile-nav-toggle:hover { color: var(--text-primary); border-color: var(--accent); }
+    .mobile-nav-toggle { display: none; }
+    .topbar-live { display: inline-flex; align-items: center; gap: 7px; color: #61D8A5; font-size: 11px; font-weight: 600; }
+    .topbar-live .pulse-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; box-shadow: 0 0 9px currentColor; animation: pulse 1.8s infinite; }
+    .topbar-profile { display: flex; align-items: center; gap: 9px; border: 0; background: none; color: var(--text-primary); text-align: left; }
+    .topbar-avatar { display: grid; place-items: center; width: 31px; height: 31px; border-radius: 50%; background: #213856; border: 1px solid #35577E; color: #9BCBFF; font-size: 10px; font-weight: 700; }
+    .topbar-profile-label { font-size: 11px; color: var(--text-sec); }
+    .stale-badge { color: #8CC9FF; background: rgba(77,158,255,.11); border-color: rgba(77,158,255,.25); }
+    .topbar-live.sample-state { display: none; color: #8CC9FF; }
+    .topbar-live.sample-state .pulse-dot { background: currentColor; box-shadow: none; animation: none; }
+    .topbar-live.live-state { color: #61D8A5; }
+    .topbar-live.stale-state { color: #E7BA64; }
+    .topbar-live.stale-state .pulse-dot { background: currentColor; box-shadow: none; animation: none; }
+    .conn-dot.sample { background: #55A8FF; box-shadow: 0 0 8px rgba(85,168,255,.35); }
+    .sample-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .sample-metric { min-width: 0; padding: 15px 17px; border: 1px solid #26354C; border-radius: 11px; background: #101A2B; }
+    .sample-metric-label { color: #8192A8; font-size: 10px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; }
+    .sample-metric-value { margin-top: 8px; color: #E7EDF5; font-size: 24px; font-weight: 650; letter-spacing: -.04em; }
+    .sample-metric-unit { color: #90A1B6; font-size: 12px; font-weight: 500; letter-spacing: 0; }
+    .sample-metric-foot { margin-top: 4px; color: #788BA2; font-size: 10px; }
+    .history-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .history-card { min-width: 0; padding: 17px 18px 12px; border: 1px solid #26354C; border-radius: 12px; background: linear-gradient(145deg, #141F32, #111A2B); }
+    .history-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .history-card-title { color: #D8E2EF; font-size: 12px; font-weight: 600; }
+    .history-card-subtitle { margin-top: 4px; color: #7D90A8; font-size: 10px; }
+    .sample-tag { flex: none; padding: 4px 7px; border: 1px solid rgba(77,158,255,.25); border-radius: 99px; background: rgba(77,158,255,.09); color: #8CC9FF; font-size: 9px; font-weight: 700; letter-spacing: .08em; }
+    .history-canvas { height: 190px; margin-top: 12px; }
+    .history-canvas canvas { width: 100% !important; height: 100% !important; }
+    @media (max-width: 1100px) {
+      .clean-server-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .section { padding-inline: 24px; }
+    }
+    @media (max-width: 700px) {
+      :root { --topbar-h: 58px; }
+      .sidebar { width: min(290px, 86vw); }
+      .sidebar.open { box-shadow: 18px 0 50px rgba(0,0,0,.42); }
+      .main { margin-left: 0; }
+      .topbar { padding: 0 14px; gap: 10px; }
+      .mobile-nav-toggle { display: inline-flex; }
+      .shell-toggle, .topbar-live, .topbar-profile-label, .topbar-divider { display: none; }
+      .topbar-meta { gap: 8px; }
+      .topbar .clean-status-pill { font-size: 9px; }
+      .topbar-health-pill { padding: 4px 7px; white-space: nowrap; }
+      .topbar-ctrl .ctrl-select { display: none; }
+      #btn-refresh { width: 32px; height: 32px; padding: 6px !important; font-size: 0 !important; }
+      #btn-refresh svg { width: 15px; height: 15px; }
+      .topbar-meta > button[aria-label="View incidents"], .topbar-profile { display: none; }
+      .section { padding: 23px 16px 40px; }
+      .section-title { font-size: 20px; }
+      .clean-glance-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .sample-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+      .sample-metric { padding: 13px; }
+      .sample-metric-value { font-size: 21px; }
+      .history-grid { grid-template-columns: 1fr; gap: 10px; }
+      .history-canvas { height: 170px; }
+      .clean-server-grid { grid-template-columns: 1fr; }
+      .clean-banner { align-items: flex-start; gap: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .topbar-live .pulse-dot { animation: none; }
+    }
   </style>
 </head>
 <body>
@@ -1169,12 +1287,19 @@
        TOPBAR
   ============================================================ -->
   <header class="topbar" role="banner">
+    <button class="mobile-nav-toggle" type="button" aria-label="Open navigation" aria-controls="sidebar" onclick="toggleSidebar()">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <button class="shell-toggle" type="button" aria-label="Collapse sidebar" aria-pressed="false" onclick="toggleSidebarCollapse(this)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
     <div class="topbar-title" id="topbar-title">Overview</div>
 
-    <span class="stale-badge" id="stale-badge">STALE DATA</span>
+    <span class="stale-badge visible" id="stale-badge" role="status" aria-live="polite">SAMPLE DATA</span>
 
     <div class="topbar-meta">
-      <div class="clean-status-pill healthy" id="topbar-health-pill">
+      <span class="topbar-live sample-state"><span class="pulse-dot" aria-hidden="true"></span><span id="topbar-live-label">SAMPLE DATA</span></span>
+      <div class="clean-status-pill healthy topbar-health-pill" id="topbar-health-pill">
         <span class="pill-dot"></span>
         <span id="top-healthy">5 / 5</span>&nbsp;<span id="topbar-health-text">Servers Healthy</span>
       </div>
@@ -1192,6 +1317,14 @@
           Refresh
         </button>
       </div>
+      <div class="topbar-divider"></div>
+      <button class="btn-icon" type="button" aria-label="View incidents" title="View incidents" onclick="nav('incidents')">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+      </button>
+      <button class="topbar-profile" type="button" aria-label="Operator profile">
+        <span class="topbar-avatar" aria-hidden="true">OP</span>
+        <span class="topbar-profile-label">Operator</span>
+      </button>
     </div>
   </header>
 
@@ -1260,6 +1393,52 @@
         </div>
       </div>
 
+      <div class="sample-metrics" role="region" aria-label="Performance snapshot">
+        <article class="sample-metric">
+          <div class="sample-metric-label">Average CPU</div>
+          <div class="sample-metric-value"><span id="overview-cpu-value">36.3</span><span class="sample-metric-unit">%</span></div>
+          <div class="sample-metric-foot">Across active application servers</div>
+        </article>
+        <article class="sample-metric">
+          <div class="sample-metric-label">Average Memory</div>
+          <div class="sample-metric-value"><span id="overview-memory-value">157.6</span><span class="sample-metric-unit"> MB</span></div>
+          <div class="sample-metric-foot">Mean resident memory per server</div>
+        </article>
+        <article class="sample-metric">
+          <div class="sample-metric-label">Request Throughput</div>
+          <div class="sample-metric-value"><span id="overview-throughput-value">1,284</span><span class="sample-metric-unit"> req/s</span></div>
+          <div class="sample-metric-foot">Aggregate across the fleet</div>
+        </article>
+        <article class="sample-metric">
+          <div class="sample-metric-label">Average Latency</div>
+          <div class="sample-metric-value"><span id="overview-latency-value">34.6</span><span class="sample-metric-unit"> ms</span></div>
+          <div class="sample-metric-foot">Mean response time</div>
+        </article>
+      </div>
+
+      <div class="history-grid" role="region" aria-label="Historical resource utilization">
+        <article class="history-card">
+          <div class="history-card-head">
+            <div>
+              <div class="history-card-title">CPU utilization</div>
+              <div class="history-card-subtitle">Last 30 minutes · percent</div>
+            </div>
+            <span class="sample-tag" id="overview-chart-mode">SAMPLE</span>
+          </div>
+          <div class="history-canvas"><canvas id="overview-chart-cpu" role="img" aria-label="CPU utilization history across five application servers for the last 30 minutes"></canvas></div>
+        </article>
+        <article class="history-card">
+          <div class="history-card-head">
+            <div>
+              <div class="history-card-title">Memory utilization</div>
+              <div class="history-card-subtitle">Last 30 minutes · megabytes</div>
+            </div>
+            <span class="sample-tag" aria-hidden="true">SAMPLE</span>
+          </div>
+          <div class="history-canvas"><canvas id="overview-chart-memory" role="img" aria-label="Memory usage history across five application servers for the last 30 minutes"></canvas></div>
+        </article>
+      </div>
+
       <!-- Hidden elements to preserve JS compatibility -->
       <span style="display:none;" id="kpi-recovering">0</span>
       <span style="display:none;" id="kpi-monitor">UP</span>
@@ -1270,7 +1449,7 @@
         <div class="card-header" style="display:flex;justify-content:space-between;align-items:center;">
           <div>
             <span class="card-title">Application Servers Status</span>
-            <span style="font-size:11px;color:var(--text-muted);margin-left:8px;">Live resource usage and response times</span>
+            <span id="overview-card-source" style="font-size:11px;color:var(--text-muted);margin-left:8px;">Illustrative sample values · not live telemetry</span>
           </div>
           <button class="btn-secondary" onclick="nav('servers')" style="font-size:11px;padding:4px 10px;">Detailed View &rarr;</button>
         </div>
@@ -2863,6 +3042,8 @@ let _serverStates = {};
 let _selectedIncident = null;
 let _isStale = false;
 let _lastPollOk = false;
+let _hasLiveOverview = false;
+let _overviewMode = 'sample';
 let _activeTrackedTests = {};
 
 // Charts
@@ -2874,7 +3055,39 @@ let _chartMttr = null;
 let _chartIncType = null;
 let _chartStrategyDist = null;
 let _chartOutcomeDist = null;
+let _overviewCpuChart = null;
+let _overviewMemoryChart = null;
 let _analyticsFilterServer = 'all';
+
+const SAMPLE_OVERVIEW = {
+  labels: ['−30m', '−25m', '−20m', '−15m', '−10m', '−5m', 'Now'],
+  servers: [
+    { container: 'app1', cpu_percent: 32.4, memory_mb: 142, latency_ms: 31, backend_rps: 286 },
+    { container: 'app2', cpu_percent: 38.7, memory_mb: 158, latency_ms: 35, backend_rps: 247 },
+    { container: 'app3', cpu_percent: 41.2, memory_mb: 176, latency_ms: 39, backend_rps: 253 },
+    { container: 'app4', cpu_percent: 34.8, memory_mb: 149, latency_ms: 32, backend_rps: 238 },
+    { container: 'app5', cpu_percent: 34.4, memory_mb: 163, latency_ms: 36, backend_rps: 260 }
+  ],
+  cpuSeries: [
+    [28, 31, 34, 30, 33, 35, 32.4],
+    [35, 36, 39, 37, 40, 38, 38.7],
+    [38, 40, 42, 39, 44, 42, 41.2],
+    [31, 33, 35, 32, 36, 35, 34.8],
+    [29, 32, 35, 34, 36, 33, 34.4]
+  ],
+  memorySeries: [
+    [128, 132, 135, 138, 140, 141, 142],
+    [145, 148, 151, 153, 155, 157, 158],
+    [160, 164, 168, 170, 173, 175, 176],
+    [138, 141, 144, 146, 147, 148, 149],
+    [151, 154, 157, 159, 160, 162, 163]
+  ],
+  events: [
+    { server: 'app3', event_type: 'high_latency', timestamp: new Date(Date.now() - 1000 * 60 * 8).toISOString(), details: { reason: 'Latency briefly exceeded the sample baseline; no traffic was lost.' } },
+    { server: 'app3', event_type: 'recovery_succeeded', timestamp: new Date(Date.now() - 1000 * 60 * 7).toISOString(), details: { reason: 'Automated recovery restored the sample server to its normal range.' }, mttr_seconds: 18.4 },
+    { server: 'app1', event_type: 'system_healthy', timestamp: new Date(Date.now() - 1000 * 60 * 3).toISOString(), details: { reason: 'Health check passed; all sample services are responding.' } }
+  ]
+};
 
 // Current section
 let _currentSection = 'overview';
@@ -3218,6 +3431,23 @@ function notify(msg, type = 'info') {
 // ----------------------------------------------------------------
 // NAVIGATION
 // ----------------------------------------------------------------
+function toggleSidebar() {
+  const sidebar = $('sidebar');
+  const isOpen = sidebar.classList.toggle('open');
+  const toggle = document.querySelector('.mobile-nav-toggle');
+  if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
+}
+
+function toggleSidebarCollapse(button) {
+  const shell = document.querySelector('.shell');
+  const isCollapsed = shell.classList.toggle('is-collapsed');
+  button.setAttribute('aria-pressed', String(isCollapsed));
+  button.setAttribute('aria-label', isCollapsed ? 'Expand sidebar' : 'Collapse sidebar');
+  button.innerHTML = isCollapsed
+    ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>'
+    : '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>';
+}
+
 function nav(id) {
   document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
   document.querySelectorAll('.nav-item').forEach(n => { n.classList.remove('active'); n.removeAttribute('aria-current'); });
@@ -3236,6 +3466,10 @@ function nav(id) {
     prediction: 'Predictive Failure Prevention'
   };
   $('topbar-title').textContent = titles[id] || id;
+  if (window.innerWidth <= 700) {
+    $('sidebar').classList.remove('open');
+    document.querySelector('.mobile-nav-toggle')?.setAttribute('aria-expanded', 'false');
+  }
   if (id === 'incidents') {
     renderIncidents(true);
   }
@@ -3413,6 +3647,71 @@ function serverLabel(srv) {
   return map[srv] || srv || '—';
 }
 
+function setOverviewMode(mode) {
+  _overviewMode = mode;
+  const badge = $('stale-badge');
+  const liveLabel = $('topbar-live-label');
+  const liveIndicator = document.querySelector('.topbar-live');
+  const chartMode = $('overview-chart-mode');
+  const cardSource = $('overview-card-source');
+  const connectionDot = $('sidebar-conn-dot');
+  const connectionLabel = $('sidebar-conn-label');
+
+  if (mode === 'live') {
+    badge?.classList.remove('visible');
+    if (liveLabel) liveLabel.textContent = 'LIVE MONITORING';
+    liveIndicator?.classList.remove('sample-state', 'stale-state');
+    liveIndicator?.classList.add('live-state');
+    if (chartMode) chartMode.textContent = 'LIVE';
+    if (cardSource) cardSource.textContent = 'Live resource usage and response times';
+    if (connectionDot) connectionDot.className = 'conn-dot';
+    if (connectionLabel) connectionLabel.textContent = 'Connected';
+    return;
+  }
+
+  badge?.classList.add('visible');
+  if (mode === 'stale') {
+    if (badge) badge.textContent = 'STALE DATA';
+    if (liveLabel) liveLabel.textContent = 'CONNECTION LOST';
+    liveIndicator?.classList.remove('sample-state', 'live-state');
+    liveIndicator?.classList.add('stale-state');
+    if (chartMode) chartMode.textContent = 'LAST SYNC';
+    if (connectionDot) connectionDot.className = 'conn-dot error';
+    if (connectionLabel) connectionLabel.textContent = 'Monitor unreachable';
+    return;
+  }
+
+  if (badge) badge.textContent = 'SAMPLE DATA';
+  if (liveLabel) liveLabel.textContent = 'SAMPLE DATA';
+  liveIndicator?.classList.remove('live-state', 'stale-state');
+  liveIndicator?.classList.add('sample-state');
+  if (chartMode) chartMode.textContent = 'SAMPLE';
+  if (cardSource) cardSource.textContent = 'Illustrative sample values · not live telemetry';
+  if (connectionDot) connectionDot.className = 'conn-dot sample';
+  if (connectionLabel) connectionLabel.textContent = 'Prototype preview';
+  if ($('kpi-monitor')) $('kpi-monitor').textContent = 'SAMPLE';
+}
+
+function updateOverviewMetrics(metricsServers) {
+  const servers = Array.isArray(metricsServers) ? metricsServers : [];
+  const average = key => {
+    const values = servers
+      .map(server => server[key])
+      .filter(value => value !== null && value !== undefined && Number.isFinite(Number(value)))
+      .map(Number);
+    return values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : null;
+  };
+  const setMetric = (id, value, digits = 1) => {
+    const target = $(id);
+    if (target) target.textContent = value === null ? '—' : value.toLocaleString(undefined, { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  };
+  const totalThroughput = servers.reduce((sum, server) => sum + (Number(server.backend_rps ?? server.current_rps) || 0), 0);
+  setMetric('overview-cpu-value', average('cpu_percent'));
+  setMetric('overview-memory-value', average('memory_mb'));
+  setMetric('overview-throughput-value', totalThroughput || null, 0);
+  setMetric('overview-latency-value', average('latency_ms'));
+}
+
 function initCharts() {
   const ds = (label, color) => ({
     label,
@@ -3436,6 +3735,10 @@ function initCharts() {
   _chartMem  = mkLineChart('chart-mem',  mkDatasets(), 'MB');
   _chartLat  = mkLineChart('chart-lat',  mkDatasets(), 'ms');
   _chartDisk = mkLineChart('chart-disk', mkDatasets(), '%');
+  _overviewCpuChart = mkLineChart('overview-chart-cpu', mkDatasets(), 'CPU %');
+  _overviewMemoryChart = mkLineChart('overview-chart-memory', mkDatasets(), 'MB');
+  updateLineChart(_overviewCpuChart, SAMPLE_OVERVIEW.labels, SAMPLE_OVERVIEW.cpuSeries);
+  updateLineChart(_overviewMemoryChart, SAMPLE_OVERVIEW.labels, SAMPLE_OVERVIEW.memorySeries);
 }
 
 function updateLineChart(chart, labels, dataArrays) {
@@ -3551,9 +3854,13 @@ function renderOverviewCards(metricsServers) {
 
   const cards = metricsServers.map(m => {
     const s = m.container;
-    const stateObj = _serverStates[s] || { state: 'healthy', reason: null };
+    const stateObj = _overviewMode === 'sample'
+      ? { state: 'healthy', reason: null }
+      : (_serverStates[s] || { state: 'healthy', reason: null });
     const activeInc = (_allIncidents.active || []).find(i => i.server === s);
-    const sinfo = deriveServerState(s, m, stateObj, activeInc, _serverEvents[s]);
+    const sinfo = _overviewMode === 'sample'
+      ? { overallState: 'healthy', haproxyStatus: 'UP' }
+      : deriveServerState(s, m, stateObj, activeInc, _serverEvents[s]);
 
     const isHealthy = sinfo.overallState === 'healthy';
     if (isHealthy) healthyCount++;
@@ -3881,9 +4188,13 @@ function updateTopology(metricsServers) {
   if (sum) {
     sum.innerHTML = metricsServers.map(m => {
       const s = m.container;
-      const stateObj = _serverStates[s] || { state: 'healthy', reason: null };
+    const stateObj = _overviewMode === 'sample'
+      ? { state: 'healthy', reason: null }
+      : (_serverStates[s] || { state: 'healthy', reason: null });
       const activeInc = (_allIncidents.active||[]).find(i => i.server === s);
-      const sinfo = deriveServerState(s, m, stateObj, activeInc, _serverEvents[s]);
+    const sinfo = _overviewMode === 'sample'
+      ? { overallState: 'healthy', haproxyStatus: 'UP' }
+      : deriveServerState(s, m, stateObj, activeInc, _serverEvents[s]);
       const sname = s.startsWith('app') ? `Server-${s.slice(3)} (${s})` : s;
       return `
         <div class="card" style="border-left: 3px solid ${stateColors[sinfo.overallBadgeClass] || 'var(--border)'};">
@@ -6656,7 +6967,8 @@ async function doRefresh() {
     const pollMs = Math.round(performance.now() - t0);
     _lastPollOk = true;
     _isStale = false;
-    $('stale-badge')?.classList.remove('visible');
+    _hasLiveOverview = true;
+    setOverviewMode('live');
 
     // Update connection indicators
     const dot = $('sidebar-conn-dot'); if (dot) { dot.className = 'conn-dot'; }
@@ -6681,6 +6993,7 @@ async function doRefresh() {
     // KPIs
     let healthy=0, isolated=0, recovering=0;
     const servers = metricsRes.servers||[];
+    updateOverviewMetrics(servers);
     const active  = incidentsRes.active||[];
     const closed  = incidentsRes.closed||[];
 
@@ -6799,6 +7112,14 @@ async function doRefresh() {
       a4s.map(x => x.disk_percent || 0),
       a5s.map(x => x.disk_percent || 0)
     ]);
+    updateLineChart(_overviewCpuChart, chartLabels, [
+      a1s.map(x => x.cpu_percent || 0), a2s.map(x => x.cpu_percent || 0), a3s.map(x => x.cpu_percent || 0),
+      a4s.map(x => x.cpu_percent || 0), a5s.map(x => x.cpu_percent || 0)
+    ]);
+    updateLineChart(_overviewMemoryChart, chartLabels, [
+      a1s.map(x => x.memory_mb || 0), a2s.map(x => x.memory_mb || 0), a3s.map(x => x.memory_mb || 0),
+      a4s.map(x => x.memory_mb || 0), a5s.map(x => x.memory_mb || 0)
+    ]);
 
     // Server detail cards (All 5 Application Servers)
     ['app1', 'app2', 'app3', 'app4', 'app5'].forEach(srv => {
@@ -6858,10 +7179,10 @@ async function doRefresh() {
   } catch (err) {
     _lastPollOk = false;
     _isStale = true;
-    $('stale-badge')?.classList.add('visible');
-    const dot = $('sidebar-conn-dot'); if (dot) dot.className = 'conn-dot error';
-    const lbl = $('sidebar-conn-label'); if (lbl) lbl.textContent = 'Monitor unreachable';
-    const km = $('kpi-monitor'); if (km) { km.textContent = 'OFFLINE'; km.style.color = 'var(--critical)'; }
+    setOverviewMode(_hasLiveOverview ? 'stale' : 'sample');
+    if (_hasLiveOverview) {
+      const km = $('kpi-monitor'); if (km) { km.textContent = 'STALE'; km.style.color = 'var(--warning)'; }
+    }
     console.warn('Poll error:', err);
   }
 }
@@ -7354,6 +7675,11 @@ document.addEventListener('visibilitychange', () => {
 // ----------------------------------------------------------------
 document.addEventListener('DOMContentLoaded', () => {
   initCharts();
+  setOverviewMode('sample');
+  updateOverviewMetrics(SAMPLE_OVERVIEW.servers);
+  renderOverviewCards(SAMPLE_OVERVIEW.servers);
+  _rawEvents = SAMPLE_OVERVIEW.events;
+  renderEventsTable();
 
   $('refresh-select').addEventListener('change', e => {
     _refreshInterval = parseInt(e.target.value, 10);
