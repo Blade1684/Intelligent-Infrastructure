@@ -26,13 +26,13 @@
       --accent-dim:   rgba(77,158,255,0.13);
       --teal:         #43D6D0;
       --teal-dim:     rgba(79,179,169,0.12);
-      --healthy:      #3FB27F;
+      --healthy:      #A5A5A5;
       --healthy-dim:  rgba(63,178,127,0.12);
-      --warning:      #D9A441;
+      --warning:      #929292;
       --warning-dim:  rgba(217,164,65,0.12);
-      --isolated:     #E08A4C;
+      --isolated:     #707070;
       --isolated-dim: rgba(224,138,76,0.12);
-      --critical:     #D95C5C;
+      --critical:     #B8B8B8;
       --critical-dim: rgba(217,92,92,0.12);
       --sidebar-w:    220px;
       --topbar-h:     52px;
@@ -1196,38 +1196,38 @@
 
     /* Mineral charcoal with aged brass and lichen: dark, tactile, and deliberately non-neon. */
     :root {
-      --bg: #151A18;
-      --surface: #1D2420;
-      --surface-2: #28312B;
-      --border: #39443C;
-      --border-subtle: #303A33;
-      --text-primary: #E0DED3;
-      --text-sec: #B4B6A8;
-      --text-muted: #92998C;
-      --accent: #B99A67;
-      --accent-dim: rgba(185,154,103,.16);
-      --teal: #91A197;
-      --teal-dim: rgba(145,161,151,.15);
-      --healthy: #91A184;
-      --healthy-dim: rgba(145,161,132,.16);
-      --warning: #C69A62;
-      --warning-dim: rgba(198,154,98,.16);
-      --isolated: #C69A62;
-      --isolated-dim: rgba(198,154,98,.16);
-      --critical: #C47C6D;
-      --critical-dim: rgba(196,124,109,.16);
+      --bg: #151515;
+      --surface: #1F1F1F;
+      --surface-2: #2B2B2B;
+      --border: #404040;
+      --border-subtle: #333333;
+      --text-primary: #E5E5E5;
+      --text-sec: #B8B8B8;
+      --text-muted: #929292;
+      --accent: #C2C2C2;
+      --accent-dim: rgba(194,194,194,.14);
+      --teal: #A5A5A5;
+      --teal-dim: rgba(165,165,165,.14);
+      --healthy: #B5B5B5;
+      --healthy-dim: rgba(181,181,181,.14);
+      --warning: #929292;
+      --warning-dim: rgba(146,146,146,.14);
+      --isolated: #929292;
+      --isolated-dim: rgba(146,146,146,.14);
+      --critical: #D0D0D0;
+      --critical-dim: rgba(208,208,208,.14);
       --radius: 5px;
       --radius-md: 7px;
     }
     body { background: var(--bg); color: var(--text-primary); }
-    .sidebar { background: #191F1B; border-color: var(--border); color: var(--text-sec); }
+    .sidebar { background: #191919; border-color: var(--border); color: var(--text-sec); }
     .sidebar-brand, .sidebar-footer { border-color: var(--border); }
     .brand-icon { background: var(--accent-dim); border-color: var(--border); border-radius: 6px; }
     .brand-icon svg { color: var(--accent); }
     .brand-name { color: var(--text-primary); letter-spacing: -.01em; }
     .nav-item { border-radius: 5px; color: var(--text-sec); }
-    .nav-item.active { color: var(--accent); background: rgba(185,154,103,.13); box-shadow: inset 2px 0 var(--accent); }
-    .topbar { background: rgba(29,36,32,.97); border-color: var(--border); color: var(--text-primary); backdrop-filter: none; }
+    .nav-item.active { color: var(--accent); background: rgba(194,194,194,.12); box-shadow: inset 2px 0 var(--accent); }
+    .topbar { background: rgba(31,31,31,.97); border-color: var(--border); color: var(--text-primary); backdrop-filter: none; }
     .topbar-live, .topbar-live.live-state { color: var(--healthy); }
     .topbar-live .pulse-dot { box-shadow: none; }
     .topbar-live.sample-state { color: var(--warning); }
@@ -1235,10 +1235,12 @@
     .ctrl-select, .btn-icon, .shell-toggle, .mobile-nav-toggle { background: var(--surface); border-color: var(--border); color: var(--text-sec); border-radius: 5px; }
     .ctrl-select:focus, .btn-icon:hover, .shell-toggle:hover, .mobile-nav-toggle:hover { border-color: var(--accent); color: var(--accent); }
     .section-title { color: var(--text-primary); letter-spacing: -.025em; }
-    .clean-banner { background: #252F28; border-color: #414E44; color: var(--text-primary); border-radius: 6px; }
-    .clean-banner.warning { background: #3B342B; border-color: #65513A; color: #E0DED3; }
-    .clean-banner.critical { background: #3D302E; border-color: #654642; color: #E0DED3; }
-    .clean-banner-icon { border-radius: 6px; }
+    .clean-banner { background: #292929; border-color: #484848; color: var(--text-primary); border-radius: 6px; }
+    .clean-banner.warning { background: #303030; border-color: #555555; color: #E5E5E5; }
+    .clean-banner.critical { background: #363636; border-color: #606060; color: #E5E5E5; }
+    .clean-banner-icon { border-radius: 6px; background: var(--healthy-dim); color: var(--healthy); }
+    .clean-banner.warning .clean-banner-icon { background: var(--warning-dim); color: var(--warning); }
+    .clean-banner.critical .clean-banner-icon { background: var(--critical-dim); color: var(--critical); }
     .clean-glance-card, .card, .clean-server-card, .sample-metric, .history-card {
       background: var(--surface);
       color: var(--text-primary);
@@ -1246,15 +1248,15 @@
       border-radius: 6px;
       box-shadow: none;
     }
-    .clean-glance-card:hover, .card:hover { border-color: #667064; }
+    .clean-glance-card:hover, .card:hover { border-color: #686868; }
     .clean-glance-card .glance-val, .sample-metric-value { color: var(--text-primary); }
     .clean-glance-card .glance-label, .sample-metric-label { color: var(--text-muted); }
     .sample-metric-unit, .sample-metric-foot, .history-card-subtitle { color: var(--text-sec); }
     .history-card-title { color: var(--text-primary); }
-    .sample-tag { background: var(--accent-dim); border-color: #665A43; color: var(--accent); border-radius: 4px; }
+    .sample-tag { background: var(--accent-dim); border-color: #5A5A5A; color: var(--accent); border-radius: 4px; }
     .clean-server-card.healthy, .clean-server-card.warning, .clean-server-card.critical { border-left: 1px solid var(--border); }
     .data-table { color: var(--text-sec); }
-    .data-table tr:hover td { background: #28312B; color: var(--text-primary); }
+    .data-table tr:hover td { background: #2B2B2B; color: var(--text-primary); }
     .tech-details { background: var(--surface); color: var(--text-primary); }
     .tech-details > summary { background: var(--surface-2); color: var(--text-primary); }
     .stale-badge { color: var(--warning); background: var(--warning-dim); border-color: transparent; }
@@ -1635,22 +1637,22 @@
         <svg class="topo-svg" viewBox="0 -36 1020 576" xmlns="http://www.w3.org/2000/svg" aria-label="5-Server Infrastructure Topology Diagram" role="img" id="topo-svg-element">
           <defs>
             <marker id="arrow-traffic" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-              <path d="M0,0 L0,6 L8,3 z" fill="#B99A67" opacity="0.85"/>
+              <path d="M0,0 L0,6 L8,3 z" fill="#C2C2C2" opacity="0.85"/>
             </marker>
             <marker id="arrow-isolated" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-              <path d="M0,0 L0,6 L8,3 z" fill="#E08A4C" opacity="0.85"/>
+              <path d="M0,0 L0,6 L8,3 z" fill="#707070" opacity="0.85"/>
             </marker>
             <marker id="arrow-probe" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
               <path d="M0,0 L0,6 L8,3 z" fill="#6B7787" opacity="0.75"/>
             </marker>
             <marker id="arrow-remedy" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-              <path d="M0,0 L0,6 L8,3 z" fill="#3FB27F" opacity="0.9"/>
+              <path d="M0,0 L0,6 L8,3 z" fill="#A5A5A5" opacity="0.9"/>
             </marker>
             <filter id="glow-danger" x="-20%" y="-20%" width="140%" height="140%">
-              <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#D95C5C" flood-opacity="0.8"/>
+              <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#B8B8B8" flood-opacity="0.8"/>
             </filter>
             <filter id="glow-healthy" x="-20%" y="-20%" width="140%" height="140%">
-              <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#3FB27F" flood-opacity="0.7"/>
+              <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#A5A5A5" flood-opacity="0.7"/>
             </filter>
           </defs>
 
@@ -1663,92 +1665,92 @@
           </g>
 
           <!-- User → NGINX Link -->
-          <line x1="100" y1="255" x2="140" y2="255" stroke="#B99A67" stroke-width="1.8" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <line x1="100" y1="255" x2="140" y2="255" stroke="#C2C2C2" stroke-width="1.8" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
 
           <!-- === 2. NGINX GATEWAY === -->
           <g id="topo-nginx">
-            <rect x="145" y="215" width="105" height="80" rx="6" fill="#1B222B" stroke="#B99A67" stroke-width="1.8"/>
-            <text x="197" y="240" text-anchor="middle" fill="#B99A67" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700">NGINX</text>
+            <rect x="145" y="215" width="105" height="80" rx="6" fill="#1B222B" stroke="#C2C2C2" stroke-width="1.8"/>
+            <text x="197" y="240" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700">NGINX</text>
             <text x="197" y="256" text-anchor="middle" fill="#9AA6B5" font-family="IBM Plex Sans,sans-serif" font-size="9" font-weight="600">Reverse Proxy</text>
             <text x="197" y="271" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Mono,monospace" font-size="8">UI &amp; API Router</text>
-            <text x="197" y="284" text-anchor="middle" fill="#B99A67" font-family="IBM Plex Mono,monospace" font-size="8">:8081 / :8500</text>
+            <text x="197" y="284" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="8">:8081 / :8500</text>
           </g>
 
           <!-- NGINX → HAProxy Link -->
-          <line x1="250" y1="255" x2="300" y2="255" stroke="#B99A67" stroke-width="2" stroke-opacity="0.9" marker-end="url(#arrow-traffic)"/>
-          <text x="275" y="247" text-anchor="middle" fill="#B99A67" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="600">PROXY</text>
+          <line x1="250" y1="255" x2="300" y2="255" stroke="#C2C2C2" stroke-width="2" stroke-opacity="0.9" marker-end="url(#arrow-traffic)"/>
+          <text x="275" y="247" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="600">PROXY</text>
 
           <!-- === 3. HAPROXY LOAD BALANCER === -->
           <g id="topo-haproxy">
-            <rect x="305" y="195" width="130" height="120" rx="6" fill="#1B222B" stroke="#B99A67" stroke-width="2"/>
-            <text x="370" y="224" text-anchor="middle" fill="#B99A67" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700">HAPROXY</text>
+            <rect x="305" y="195" width="130" height="120" rx="6" fill="#1B222B" stroke="#C2C2C2" stroke-width="2"/>
+            <text x="370" y="224" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700">HAPROXY</text>
             <text x="370" y="242" text-anchor="middle" fill="#9AA6B5" font-family="IBM Plex Sans,sans-serif" font-size="10" font-weight="600">Load Balancer</text>
-            <text x="370" y="258" text-anchor="middle" fill="#3FB27F" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="700">ROUND-ROBIN</text>
+            <text x="370" y="258" text-anchor="middle" fill="#A5A5A5" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="700">ROUND-ROBIN</text>
             <text x="370" y="273" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Sans,sans-serif" font-size="8">Port 8080 · 5 Backends</text>
-            <text x="370" y="288" text-anchor="middle" fill="#B99A67" font-family="IBM Plex Mono,monospace" font-size="8" id="topo-haproxy-status">Active Routing (5/5)</text>
+            <text x="370" y="288" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="8" id="topo-haproxy-status">Active Routing (5/5)</text>
           </g>
 
           <!-- === 4. HAPROXY TRAFFIC BRANCHING TO ALL 5 SERVERS === -->
-          <path id="topo-link-app1" d="M 435 220 C 475 220, 470 58, 495 58" fill="none" stroke="#B99A67" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
-          <path id="topo-link-app2" d="M 435 238 C 475 238, 470 158, 495 158" fill="none" stroke="#B99A67" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
-          <path id="topo-link-app3" d="M 435 255 L 495 255" fill="none" stroke="#B99A67" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
-          <path id="topo-link-app4" d="M 435 272 C 475 272, 470 355, 495 355" fill="none" stroke="#B99A67" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
-          <path id="topo-link-app5" d="M 435 290 C 475 290, 470 455, 495 455" fill="none" stroke="#B99A67" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app1" d="M 435 220 C 475 220, 470 58, 495 58" fill="none" stroke="#C2C2C2" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app2" d="M 435 238 C 475 238, 470 158, 495 158" fill="none" stroke="#C2C2C2" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app3" d="M 435 255 L 495 255" fill="none" stroke="#C2C2C2" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app4" d="M 435 272 C 475 272, 470 355, 495 355" fill="none" stroke="#C2C2C2" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app5" d="M 435 290 C 475 290, 470 455, 495 455" fill="none" stroke="#C2C2C2" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
 
           <!-- === 5. FIVE APPLICATION SERVERS (EQUAL FIRST-CLASS BACKENDS) === -->
           <!-- Server 1 (app1) -->
           <g id="topo-app1" transform="translate(500,20)">
-            <rect id="topo-app1-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#3FB27F" stroke-width="1.8"/>
-            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#3FB27F" id="topo-app1-label">Server-1</text>
+            <rect id="topo-app1-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#A5A5A5" stroke-width="1.8"/>
+            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#A5A5A5" id="topo-app1-label">Server-1</text>
             <text x="82" y="38" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" fill="#9AA6B5">app1 · PORT 5000</text>
-            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#3FB27F" id="topo-app1-state">HEALTHY</text>
+            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#A5A5A5" id="topo-app1-state">HEALTHY</text>
             <text x="82" y="66" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" fill="#6B7787" id="topo-app1-route">Weight: 100 · UP</text>
           </g>
 
           <!-- Server 2 (app2) -->
           <g id="topo-app2" transform="translate(500,120)">
-            <rect id="topo-app2-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#91A197" stroke-width="1.8"/>
-            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#91A197" id="topo-app2-label">Server-2</text>
+            <rect id="topo-app2-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#A5A5A5" stroke-width="1.8"/>
+            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#A5A5A5" id="topo-app2-label">Server-2</text>
             <text x="82" y="38" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" fill="#9AA6B5">app2 · PORT 5000</text>
-            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#91A197" id="topo-app2-state">HEALTHY</text>
+            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#A5A5A5" id="topo-app2-state">HEALTHY</text>
             <text x="82" y="66" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" fill="#6B7787" id="topo-app2-route">Weight: 100 · UP</text>
           </g>
 
           <!-- Server 3 (app3) -->
           <g id="topo-app3" transform="translate(500,220)">
-            <rect id="topo-app3-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#3FB27F" stroke-width="1.8"/>
-            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#3FB27F" id="topo-app3-label">Server-3</text>
+            <rect id="topo-app3-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#A5A5A5" stroke-width="1.8"/>
+            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#A5A5A5" id="topo-app3-label">Server-3</text>
             <text x="82" y="38" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" fill="#9AA6B5">app3 · PORT 5000</text>
-            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#3FB27F" id="topo-app3-state">HEALTHY</text>
+            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#A5A5A5" id="topo-app3-state">HEALTHY</text>
             <text x="82" y="66" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" fill="#6B7787" id="topo-app3-route">Weight: 100 · UP</text>
           </g>
 
           <!-- Server 4 (app4) -->
           <g id="topo-app4" transform="translate(500,320)">
-            <rect id="topo-app4-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#3FB27F" stroke-width="1.8"/>
-            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#3FB27F" id="topo-app4-label">Server-4</text>
+            <rect id="topo-app4-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#A5A5A5" stroke-width="1.8"/>
+            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#A5A5A5" id="topo-app4-label">Server-4</text>
             <text x="82" y="38" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" fill="#9AA6B5">app4 · PORT 5000</text>
-            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#3FB27F" id="topo-app4-state">HEALTHY</text>
+            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#A5A5A5" id="topo-app4-state">HEALTHY</text>
             <text x="82" y="66" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" fill="#6B7787" id="topo-app4-route">Weight: 100 · UP</text>
           </g>
 
           <!-- Server 5 (app5) -->
           <g id="topo-app5" transform="translate(500,420)">
-            <rect id="topo-app5-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#3FB27F" stroke-width="1.8"/>
-            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#3FB27F" id="topo-app5-label">Server-5</text>
+            <rect id="topo-app5-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#A5A5A5" stroke-width="1.8"/>
+            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#A5A5A5" id="topo-app5-label">Server-5</text>
             <text x="82" y="38" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" fill="#9AA6B5">app5 · PORT 5000</text>
-            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#3FB27F" id="topo-app5-state">HEALTHY</text>
+            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#A5A5A5" id="topo-app5-state">HEALTHY</text>
             <text x="82" y="66" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" fill="#6B7787" id="topo-app5-route">Weight: 100 · UP</text>
           </g>
 
           <!-- === 6. MONITOR & RECOVERY ENGINE === -->
           <g id="topo-monitor">
-            <rect x="765" y="45" width="220" height="110" rx="6" fill="#1B222B" stroke="#B99A67" stroke-width="1.8"/>
-            <text x="875" y="74" text-anchor="middle" fill="#B99A67" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700">MONITOR &amp; RECOVERY</text>
+            <rect x="765" y="45" width="220" height="110" rx="6" fill="#1B222B" stroke="#C2C2C2" stroke-width="1.8"/>
+            <text x="875" y="74" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700">MONITOR &amp; RECOVERY</text>
             <text x="875" y="92" text-anchor="middle" fill="#9AA6B5" font-family="IBM Plex Sans,sans-serif" font-size="10">Intelligent Orchestrator</text>
-            <text x="875" y="108" text-anchor="middle" fill="#3FB27F" font-family="IBM Plex Mono,monospace" font-size="9">ML Detection + Isolation Forest</text>
+            <text x="875" y="108" text-anchor="middle" fill="#A5A5A5" font-family="IBM Plex Mono,monospace" font-size="9">ML Detection + Isolation Forest</text>
             <text x="875" y="122" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Sans,sans-serif" font-size="9">Self-Healing + Bounded Escalation</text>
-            <text x="875" y="138" text-anchor="middle" fill="#B99A67" font-family="IBM Plex Mono,monospace" font-size="8">:5001 · Active Monitoring</text>
+            <text x="875" y="138" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="8">:5001 · Active Monitoring</text>
           </g>
 
           <!-- Monitor Probe Lines (Dotted) -->
@@ -1759,10 +1761,10 @@
           <path id="topo-probe-app5" d="M 765 140 C 720 140, 710 458, 665 458" fill="none" stroke="#6B7787" stroke-width="1.2" stroke-dasharray="3,3" marker-end="url(#arrow-probe)"/>
 
           <!-- Monitor Traffic Control Link to HAProxy (Clean routed architectural connector with label beside line) -->
-          <path id="topo-link-mon-haproxy" d="M 780 45 L 780 -2 Q 780 -10 772 -10 L 378 -10 Q 370 -10 370 -2 L 370 195" fill="none" stroke="#E08A4C" stroke-width="1.6" stroke-dasharray="4,4" marker-end="url(#arrow-isolated)"/>
+          <path id="topo-link-mon-haproxy" d="M 780 45 L 780 -2 Q 780 -10 772 -10 L 378 -10 Q 370 -10 370 -2 L 370 195" fill="none" stroke="#707070" stroke-width="1.6" stroke-dasharray="4,4" marker-end="url(#arrow-isolated)"/>
           <g id="topo-link-mon-haproxy-badge" transform="translate(560, -22)">
-            <rect x="-80" y="-9" width="160" height="18" rx="4" fill="#151A21" stroke="#E08A4C" stroke-width="1" stroke-opacity="0.85"/>
-            <text x="0" y="3.5" text-anchor="middle" fill="#E08A4C" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="600" letter-spacing="0.3px">HAProxy Socket: Drain/Restore</text>
+            <rect x="-80" y="-9" width="160" height="18" rx="4" fill="#151A21" stroke="#707070" stroke-width="1" stroke-opacity="0.85"/>
+            <text x="0" y="3.5" text-anchor="middle" fill="#707070" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="600" letter-spacing="0.3px">HAProxy Socket: Drain/Restore</text>
           </g>
 
           <!-- === 7. REDIS STATE STORE === -->
@@ -1772,7 +1774,7 @@
             <text x="875" y="372" text-anchor="middle" fill="#9AA6B5" font-family="IBM Plex Sans,sans-serif" font-size="10">Session &amp; Telemetry Store</text>
             <text x="875" y="388" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Sans,sans-serif" font-size="9">Incident Records &amp; Server States</text>
             <text x="875" y="404" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Sans,sans-serif" font-size="9">Time-Series History (200s Window)</text>
-            <text x="875" y="420" text-anchor="middle" fill="#B99A67" font-family="IBM Plex Mono,monospace" font-size="8">:6379 · In-Memory DB</text>
+            <text x="875" y="420" text-anchor="middle" fill="#C2C2C2" font-family="IBM Plex Mono,monospace" font-size="8">:6379 · In-Memory DB</text>
           </g>
 
           <!-- Monitor → Redis Link -->
@@ -3226,7 +3228,7 @@ function anomalyTooltip(type) {
 }
 
 function stateColor(state) {
-  const map = { healthy: '#3FB27F', recovering: '#D9A441', isolated: '#E08A4C', failed: '#D95C5C' };
+  const map = { healthy: '#A5A5A5', recovering: '#929292', isolated: '#707070', failed: '#B8B8B8' };
   return map[state] || '#9AA6B5';
 }
 
@@ -3696,11 +3698,11 @@ function updateDoughnutChart(chart, labels, data, colors) {
 
 function serverColor(srv) {
   const map = {
-    app1: '#B99A67',
-    app2: '#91A197',
-    app3: '#C69A62',
-    app4: '#9C7860',
-    app5: '#AEB09F'
+    app1: '#C2C2C2',
+    app2: '#A5A5A5',
+    app3: '#858585',
+    app4: '#707070',
+    app5: '#D0D0D0'
   };
   return map[srv] || 'var(--text-sec)';
 }
@@ -3794,11 +3796,11 @@ function initCharts() {
     fill: false
   });
   const mkDatasets = () => [
-    ds('Server-1 (app1)', '#B99A67'),
-    ds('Server-2 (app2)', '#91A197'),
-    ds('Server-3 (app3)', '#C69A62'),
-    ds('Server-4 (app4)', '#9C7860'),
-    ds('Server-5 (app5)', '#AEB09F')
+    ds('Server-1 (app1)', '#C2C2C2'),
+    ds('Server-2 (app2)', '#A5A5A5'),
+    ds('Server-3 (app3)', '#858585'),
+    ds('Server-4 (app4)', '#707070'),
+    ds('Server-5 (app5)', '#D0D0D0')
   ];
   _chartCpu  = mkLineChart('chart-cpu',  mkDatasets(), 'CPU %');
   _chartMem  = mkLineChart('chart-mem',  mkDatasets(), 'MB');
@@ -4063,7 +4065,7 @@ function renderEventsTable() {
     return;
   }
 
-  const serverColors = { app1: '#B99A67', app2: '#91A197', app3: '#C69A62', app4: '#9C7860', app5: '#AEB09F' };
+  const serverColors = { app1: '#C2C2C2', app2: '#A5A5A5', app3: '#858585', app4: '#707070', app5: '#D0D0D0' };
 
   tbody.innerHTML = list.slice(0, 30).map(evt => {
     const ts = evt.timestamp || evt.detected_at || evt.started_at;
@@ -4159,7 +4161,7 @@ function setRecoveryStep(stepNum, statusText, isError = false, targetServer = 'a
 function updateTopology(metricsServers) {
   const tsEl = $('topo-ts');
   if (tsEl) tsEl.textContent = formatTs(new Date().toISOString());
-  const stateColors = { healthy: '#3FB27F', recovering: '#D9A441', isolated: '#E08A4C', failed: '#D95C5C', neutral: '#9AA6B5' };
+  const stateColors = { healthy: '#A5A5A5', recovering: '#929292', isolated: '#707070', failed: '#B8B8B8', neutral: '#9AA6B5' };
 
   let activeIncidentServer = null;
   let activeIncObj = null;
@@ -4199,17 +4201,17 @@ function updateTopology(metricsServers) {
     }
     if (routeEl) {
       routeEl.textContent = sinfo.haproxyEligible ? 'Weight: 100 · UP' : 'Weight: 0 · DRAINED';
-      routeEl.setAttribute('fill', sinfo.haproxyEligible ? '#6B7787' : '#E08A4C');
+      routeEl.setAttribute('fill', sinfo.haproxyEligible ? '#6B7787' : '#707070');
     }
 
     if (linkEl) {
       if (sinfo.isTrafficIsolated) {
-        linkEl.setAttribute('stroke', '#E08A4C');
+        linkEl.setAttribute('stroke', '#707070');
         linkEl.setAttribute('stroke-dasharray', '5,4');
         linkEl.setAttribute('stroke-opacity', '0.45');
         linkEl.setAttribute('marker-end', 'url(#arrow-isolated)');
       } else {
-        linkEl.setAttribute('stroke', '#B99A67');
+        linkEl.setAttribute('stroke', '#C2C2C2');
         linkEl.removeAttribute('stroke-dasharray');
         linkEl.setAttribute('stroke-opacity', '0.85');
         linkEl.setAttribute('marker-end', 'url(#arrow-traffic)');
@@ -4374,19 +4376,19 @@ function triggerRecoverySimulation() {
       setRecoveryStep(cur.step, cur.text, false, server);
 
       if (cur.step === 4 && link) {
-        link.setAttribute('stroke', '#E08A4C');
+        link.setAttribute('stroke', '#707070');
         link.setAttribute('stroke-dasharray', '5,4');
         link.setAttribute('marker-end', 'url(#arrow-isolated)');
       }
       if (cur.step === 8 && link) {
-        link.setAttribute('stroke', '#B99A67');
+        link.setAttribute('stroke', '#C2C2C2');
         link.removeAttribute('stroke-dasharray');
         link.setAttribute('marker-end', 'url(#arrow-traffic)');
       }
       if (cur.step === 9 && rect) {
         rect.classList.remove('topo-pulsing-node');
         rect.removeAttribute('filter');
-        rect.setAttribute('stroke', '#3FB27F');
+        rect.setAttribute('stroke', '#A5A5A5');
       }
 
       _recoverySimStep++;
@@ -5299,11 +5301,11 @@ function renderAnalytics() {
     unspecified: 'Unspecified / Legacy Restart'
   };
   const stratColorsMap = {
-    cpu_worker_termination: '#B99A67',
-    memory_cleanup: '#91A197',
-    process_reload: '#D9A441',
-    disk_cleanup: '#3FB27F',
-    container_restart: '#E08A4C',
+    cpu_worker_termination: '#C2C2C2',
+    memory_cleanup: '#A5A5A5',
+    process_reload: '#929292',
+    disk_cleanup: '#A5A5A5',
+    container_restart: '#707070',
     unsupported: '#A371F7',
     unspecified: '#6B7787'
   };
@@ -5361,11 +5363,11 @@ function renderAnalytics() {
     unknown: 'Outcome Unavailable'
   };
   const outcomeColorsMap = {
-    recovered: '#3FB27F',
-    escalated_recovered: '#B99A67',
-    escalated_failed: '#E08A4C',
-    failed: '#D95C5C',
-    active: '#D9A441',
+    recovered: '#A5A5A5',
+    escalated_recovered: '#C2C2C2',
+    escalated_failed: '#707070',
+    failed: '#B8B8B8',
+    active: '#929292',
     unsupported: '#A371F7',
     unknown: '#6B7787'
   };
@@ -5510,7 +5512,7 @@ function renderAnalytics() {
   const mttrData = closed.filter(i => typeof i.mttr_seconds === 'number').slice(0, 20);
   const mttrLabels = mttrData.map(i => i.incident_id.substring(i.incident_id.lastIndexOf('-') + 1, i.incident_id.lastIndexOf('-') + 7));
   const mttrVals = mttrData.map(i => Number(i.mttr_seconds).toFixed(1));
-  const mttrColors = mttrData.map(i => i.anomaly_type === 'container_crash' ? '#D95C5C' : '#B99A67');
+  const mttrColors = mttrData.map(i => i.anomaly_type === 'container_crash' ? '#B8B8B8' : '#C2C2C2');
 
   if (!_chartMttr) {
     _chartMttr = mkBarChart('chart-mttr', mttrLabels, mttrVals, mttrColors, 'seconds');
@@ -5523,7 +5525,7 @@ function renderAnalytics() {
   allInc.forEach(i => { typeCounts[i.anomaly_type || 'unknown'] = (typeCounts[i.anomaly_type || 'unknown'] || 0) + 1; });
   const typeLabels = Object.keys(typeCounts).map(anomalyLabel);
   const typeVals = Object.values(typeCounts);
-  const typeColors = ['#B99A67', '#91A197', '#D9A441', '#E08A4C', '#D95C5C', '#3FB27F', '#9AA6B5', '#6B7787'];
+  const typeColors = ['#C2C2C2', '#A5A5A5', '#929292', '#707070', '#B8B8B8', '#A5A5A5', '#9AA6B5', '#6B7787'];
 
   if (!_chartIncType) {
     _chartIncType = mkBarChart('chart-inc-type', typeLabels, typeVals, typeColors.slice(0, typeLabels.length), 'incidents');
@@ -5604,7 +5606,7 @@ function renderAnalytics() {
   if (srvTbody) {
     const rows = Object.entries(byServer).map(([s, c]) => {
       const rate = c.total > 0 ? ((c.resolved / c.total) * 100).toFixed(0) + '%' : '—';
-      return `<tr><td class="mono" style="color:${s === 'app1' ? '#B99A67' : '#91A197'};font-weight:700;">${escapeHtml(s.toUpperCase())}</td><td class="mono">${c.total}</td><td class="mono">${c.resolved}</td><td class="mono">${c.active_c}</td><td class="mono" style="color:var(--healthy);">${rate}</td></tr>`;
+      return `<tr><td class="mono" style="color:${s === 'app1' ? '#C2C2C2' : '#A5A5A5'};font-weight:700;">${escapeHtml(s.toUpperCase())}</td><td class="mono">${c.total}</td><td class="mono">${c.resolved}</td><td class="mono">${c.active_c}</td><td class="mono" style="color:var(--healthy);">${rate}</td></tr>`;
     });
     srvTbody.innerHTML = rows.length ? rows.join('') : `<tr><td colspan="5" class="empty-state">No incident data for this server.</td></tr>`;
   }
@@ -5625,8 +5627,8 @@ function renderAnalytics() {
         const disk = Number(m.disk_percent || 0);
         const lat = m.latency_ms !== null ? Number(m.latency_ms) : null;
         const sname = m.container && m.container.startsWith('app') ? `Server-${m.container.slice(3)} (${m.container})` : m.container;
-        const serverColors = { app1: '#B99A67', app2: '#91A197', app3: '#C69A62', app4: '#9C7860', app5: '#AEB09F' };
-        const sc = serverColors[m.container] || '#B99A67';
+        const serverColors = { app1: '#C2C2C2', app2: '#A5A5A5', app3: '#858585', app4: '#707070', app5: '#D0D0D0' };
+        const sc = serverColors[m.container] || '#C2C2C2';
         return `
           <tr>
             <td class="mono" style="font-weight:700;color:${sc};">${escapeHtml(sname)}</td>
@@ -6594,10 +6596,10 @@ function renderLoadTestHistory(history) {
 function overloadBadgeProps(state) {
   const map = {
     'NORMAL': { cls: 'healthy', text: 'NORMAL', bg: 'var(--healthy-dim)', color: 'var(--healthy)' },
-    'HIGH_TRAFFIC_HEALTHY': { cls: 'info', text: 'HIGH TRAFFIC, HEALTHY', bg: 'rgba(79,179,169,0.15)', color: '#91A197' },
-    'EARLY_WARNING': { cls: 'warn', text: 'EARLY WARNING', bg: 'rgba(217,164,65,0.15)', color: '#D9A441' },
-    'OVERLOAD': { cls: 'isolated', text: 'OVERLOAD', bg: 'rgba(224,138,76,0.15)', color: '#E08A4C' },
-    'CRITICAL': { cls: 'critical', text: 'CRITICAL', bg: 'rgba(217,92,92,0.15)', color: '#D95C5C' },
+    'HIGH_TRAFFIC_HEALTHY': { cls: 'info', text: 'HIGH TRAFFIC, HEALTHY', bg: 'rgba(79,179,169,0.15)', color: '#A5A5A5' },
+    'EARLY_WARNING': { cls: 'warn', text: 'EARLY WARNING', bg: 'rgba(217,164,65,0.15)', color: '#929292' },
+    'OVERLOAD': { cls: 'isolated', text: 'OVERLOAD', bg: 'rgba(224,138,76,0.15)', color: '#707070' },
+    'CRITICAL': { cls: 'critical', text: 'CRITICAL', bg: 'rgba(217,92,92,0.15)', color: '#B8B8B8' },
     'OFFLINE': { cls: 'neutral', text: 'OFFLINE', bg: 'rgba(107,119,135,0.15)', color: '#6B7787' }
   };
   return map[state] || { cls: 'neutral', text: state || 'UNKNOWN', bg: 'var(--surface-2)', color: 'var(--text-sec)' };
@@ -7296,7 +7298,7 @@ function recoveryStateBadgeProps(state) {
   const map = {
     'healthy': { label: 'HEALTHY', color: '#27C281', bg: 'rgba(39,194,129,0.12)' },
     'degraded': { label: 'DEGRADED', color: '#F5A623', bg: 'rgba(245,166,35,0.12)' },
-    'recovering': { label: 'RECOVERING', color: '#B99A67', bg: 'rgba(94,155,224,0.12)' },
+    'recovering': { label: 'RECOVERING', color: '#C2C2C2', bg: 'rgba(94,155,224,0.12)' },
     'isolated': { label: 'ISOLATED', color: '#A371F7', bg: 'rgba(163,113,247,0.12)' },
     'failed': { label: 'FAILED', color: '#FF5C5C', bg: 'rgba(255,92,92,0.12)' }
   };
@@ -7307,7 +7309,7 @@ function selfHealingStateBadge(stage) {
   const s = String(stage || 'IDLE').toUpperCase();
   if (s === 'RECOVERED') return '<span class="badge healthy"><span class="badge-dot"></span>RECOVERED</span>';
   if (s === 'RECOVERY_IN_PROGRESS') return '<span class="badge warn" style="animation:tl-pulse 1.5s infinite;"><span class="badge-dot"></span>RECOVERY IN PROGRESS</span>';
-  if (s === 'VERIFICATION') return '<span class="badge" style="background:rgba(79,179,169,0.15);color:#91A197;border:1px solid #91A197;"><span class="badge-dot"></span>VERIFICATION PENDING</span>';
+  if (s === 'VERIFICATION') return '<span class="badge" style="background:rgba(79,179,169,0.15);color:#A5A5A5;border:1px solid #A5A5A5;"><span class="badge-dot"></span>VERIFICATION PENDING</span>';
   if (s === 'TRAFFIC_PROTECTED') return '<span class="badge isolated"><span class="badge-dot"></span>TRAFFIC PROTECTED</span>';
   if (s === 'DETECTED') return '<span class="badge warn"><span class="badge-dot"></span>DETECTED</span>';
   if (s === 'RECOVERY_FAILED') return '<span class="badge critical"><span class="badge-dot"></span>RECOVERY FAILED</span>';
@@ -7517,10 +7519,10 @@ function renderPredictionDashboard(statusData, accData) {
 
 function predictionStateBadge(st) {
   const map = {
-    NORMAL: { label: 'NOMINAL', color: '#3FB27F', bg: 'rgba(63,178,127,0.12)' },
-    EARLY_WARNING: { label: 'EARLY WARNING', color: '#D9A441', bg: 'rgba(217,164,65,0.12)' },
-    HIGH_RISK: { label: 'HIGH RISK', color: '#E08A4C', bg: 'rgba(224,138,76,0.12)' },
-    PREDICTED_SATURATION: { label: 'PREDICTED SATURATION', color: '#D95C5C', bg: 'rgba(217,92,92,0.12)' },
+    NORMAL: { label: 'NOMINAL', color: '#A5A5A5', bg: 'rgba(63,178,127,0.12)' },
+    EARLY_WARNING: { label: 'EARLY WARNING', color: '#929292', bg: 'rgba(217,164,65,0.12)' },
+    HIGH_RISK: { label: 'HIGH RISK', color: '#707070', bg: 'rgba(224,138,76,0.12)' },
+    PREDICTED_SATURATION: { label: 'PREDICTED SATURATION', color: '#B8B8B8', bg: 'rgba(217,92,92,0.12)' },
     INSUFFICIENT_DATA: { label: 'INSUFFICIENT DATA', color: '#6B7787', bg: 'rgba(107,119,135,0.12)' },
     UNRELIABLE_PREDICTION: { label: 'UNRELIABLE TREND', color: '#9AA6B5', bg: 'rgba(154,166,181,0.12)' }
   };
@@ -7690,7 +7692,7 @@ function renderPredictionChart() {
         {
           label: 'Observed Telemetry',
           data: actualData,
-          borderColor: '#B99A67',
+          borderColor: '#C2C2C2',
           backgroundColor: 'rgba(94,155,224,0.1)',
           tension: 0.1,
           borderWidth: 2,
@@ -7699,7 +7701,7 @@ function renderPredictionChart() {
         {
           label: 'Projected OLS Forecast',
           data: projectedData,
-          borderColor: '#E08A4C',
+          borderColor: '#707070',
           borderDash: [5, 5],
           tension: 0,
           borderWidth: 2,
@@ -7708,7 +7710,7 @@ function renderPredictionChart() {
         {
           label: 'Warning Threshold',
           data: threshData,
-          borderColor: '#D9A441',
+          borderColor: '#929292',
           borderDash: [2, 2],
           borderWidth: 1.5,
           pointRadius: 0,
