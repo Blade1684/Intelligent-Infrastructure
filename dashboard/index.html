@@ -1194,40 +1194,40 @@
       .topbar-live .pulse-dot { animation: none; }
     }
 
-    /* Cool slate and marine blue for a restrained operations desk. */
+    /* Soft stone, walnut and muted sage for a warm, human-scaled operations desk. */
     :root {
-      --bg: #EEF1F4;
-      --surface: #FAFBFC;
-      --surface-2: #E4EAF0;
-      --border: #D3DCE5;
-      --border-subtle: #E1E7ED;
-      --text-primary: #283746;
-      --text-sec: #536577;
-      --text-muted: #728294;
-      --accent: #446B8A;
-      --accent-dim: rgba(68,107,138,.11);
-      --teal: #527B82;
-      --teal-dim: rgba(82,123,130,.1);
-      --healthy: #527A61;
-      --healthy-dim: rgba(82,122,97,.12);
-      --warning: #B28143;
-      --warning-dim: rgba(178,129,67,.12);
-      --isolated: #B28143;
-      --isolated-dim: rgba(178,129,67,.12);
-      --critical: #A85A52;
-      --critical-dim: rgba(168,90,82,.11);
+      --bg: #F1EEE8;
+      --surface: #FBF9F5;
+      --surface-2: #E9E4DC;
+      --border: #DAD4CA;
+      --border-subtle: #E6E0D7;
+      --text-primary: #373630;
+      --text-sec: #625E56;
+      --text-muted: #817B71;
+      --accent: #845E49;
+      --accent-dim: rgba(132,94,73,.11);
+      --teal: #718073;
+      --teal-dim: rgba(113,128,115,.1);
+      --healthy: #687B62;
+      --healthy-dim: rgba(104,123,98,.12);
+      --warning: #A97B3F;
+      --warning-dim: rgba(169,123,63,.12);
+      --isolated: #A97B3F;
+      --isolated-dim: rgba(169,123,63,.12);
+      --critical: #9A534B;
+      --critical-dim: rgba(154,83,75,.11);
       --radius: 5px;
       --radius-md: 7px;
     }
     body { background: var(--bg); color: var(--text-primary); }
-    .sidebar { background: #E5EBF0; border-color: var(--border); }
+    .sidebar { background: #EAE6DE; border-color: var(--border); }
     .sidebar-brand, .sidebar-footer { border-color: var(--border); }
     .brand-icon { background: var(--accent-dim); border-color: var(--border); border-radius: 6px; }
     .brand-icon svg { color: var(--accent); }
     .brand-name { letter-spacing: -.01em; }
     .nav-item { border-radius: 5px; }
-    .nav-item.active { color: var(--accent); background: rgba(68,107,138,.1); box-shadow: inset 2px 0 var(--accent); }
-    .topbar { background: rgba(250,251,252,.97); border-color: var(--border); backdrop-filter: none; }
+    .nav-item.active { color: var(--accent); background: rgba(132,94,73,.1); box-shadow: inset 2px 0 var(--accent); }
+    .topbar { background: rgba(251,249,245,.97); border-color: var(--border); backdrop-filter: none; }
     .topbar-live, .topbar-live.live-state { color: var(--healthy); }
     .topbar-live .pulse-dot { box-shadow: none; }
     .topbar-live.sample-state { color: var(--warning); }
@@ -1235,7 +1235,7 @@
     .ctrl-select, .btn-icon, .shell-toggle, .mobile-nav-toggle { background: var(--surface); border-color: var(--border); color: var(--text-sec); border-radius: 5px; }
     .ctrl-select:focus, .btn-icon:hover, .shell-toggle:hover, .mobile-nav-toggle:hover { border-color: var(--accent); color: var(--accent); }
     .section-title { letter-spacing: -.025em; }
-    .clean-banner { background: #E5EDF3; border-color: #CDD9E4; border-radius: 6px; }
+    .clean-banner { background: #E8ECE5; border-color: #D2D9CE; border-radius: 6px; }
     .clean-banner.warning { background: #F2EDE4; border-color: #E2D4C0; }
     .clean-banner.critical { background: #F2E8E5; border-color: #E2CBC6; }
     .clean-banner-icon { border-radius: 6px; }
@@ -1245,20 +1245,20 @@
       border-radius: 6px;
       box-shadow: none;
     }
-    .clean-glance-card:hover, .card:hover { border-color: #B9C8D5; }
+    .clean-glance-card:hover, .card:hover { border-color: #C8BCAF; }
     .clean-glance-card .glance-val, .sample-metric-value { color: var(--text-primary); }
     .clean-glance-card .glance-label, .sample-metric-label { color: var(--text-muted); }
     .sample-metric-unit, .sample-metric-foot, .history-card-subtitle { color: var(--text-sec); }
     .history-card-title { color: var(--text-primary); }
-    .sample-tag { background: var(--accent-dim); border-color: #C7D5E0; color: var(--accent); border-radius: 4px; }
+    .sample-tag { background: var(--accent-dim); border-color: #D8C9BE; color: var(--accent); border-radius: 4px; }
     .clean-server-card.healthy, .clean-server-card.warning, .clean-server-card.critical { border-left: 1px solid var(--border); }
-    .data-table tr:hover td { background: #F0F3F6; }
+    .data-table tr:hover td { background: #F2EFE9; }
     .tech-details { background: var(--surface); }
     .tech-details > summary { background: var(--surface-2); }
     .stale-badge { color: var(--warning); background: var(--warning-dim); border-color: transparent; }
     .badge.unsupported { background: var(--surface-2); color: var(--text-sec); border-color: var(--border); }
     @media (max-width: 700px) {
-      .sidebar.open { box-shadow: 12px 0 28px rgba(40,55,70,.12); }
+      .sidebar.open { box-shadow: 12px 0 28px rgba(55,54,48,.12); }
     }
   </style>
 </head>
@@ -1633,7 +1633,7 @@
         <svg class="topo-svg" viewBox="0 -36 1020 576" xmlns="http://www.w3.org/2000/svg" aria-label="5-Server Infrastructure Topology Diagram" role="img" id="topo-svg-element">
           <defs>
             <marker id="arrow-traffic" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
-              <path d="M0,0 L0,6 L8,3 z" fill="#446B8A" opacity="0.85"/>
+              <path d="M0,0 L0,6 L8,3 z" fill="#845E49" opacity="0.85"/>
             </marker>
             <marker id="arrow-isolated" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
               <path d="M0,0 L0,6 L8,3 z" fill="#E08A4C" opacity="0.85"/>
@@ -1661,37 +1661,37 @@
           </g>
 
           <!-- User → NGINX Link -->
-          <line x1="100" y1="255" x2="140" y2="255" stroke="#446B8A" stroke-width="1.8" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <line x1="100" y1="255" x2="140" y2="255" stroke="#845E49" stroke-width="1.8" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
 
           <!-- === 2. NGINX GATEWAY === -->
           <g id="topo-nginx">
-            <rect x="145" y="215" width="105" height="80" rx="6" fill="#1B222B" stroke="#446B8A" stroke-width="1.8"/>
-            <text x="197" y="240" text-anchor="middle" fill="#446B8A" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700">NGINX</text>
+            <rect x="145" y="215" width="105" height="80" rx="6" fill="#1B222B" stroke="#845E49" stroke-width="1.8"/>
+            <text x="197" y="240" text-anchor="middle" fill="#845E49" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700">NGINX</text>
             <text x="197" y="256" text-anchor="middle" fill="#9AA6B5" font-family="IBM Plex Sans,sans-serif" font-size="9" font-weight="600">Reverse Proxy</text>
             <text x="197" y="271" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Mono,monospace" font-size="8">UI &amp; API Router</text>
-            <text x="197" y="284" text-anchor="middle" fill="#446B8A" font-family="IBM Plex Mono,monospace" font-size="8">:8081 / :8500</text>
+            <text x="197" y="284" text-anchor="middle" fill="#845E49" font-family="IBM Plex Mono,monospace" font-size="8">:8081 / :8500</text>
           </g>
 
           <!-- NGINX → HAProxy Link -->
-          <line x1="250" y1="255" x2="300" y2="255" stroke="#446B8A" stroke-width="2" stroke-opacity="0.9" marker-end="url(#arrow-traffic)"/>
-          <text x="275" y="247" text-anchor="middle" fill="#446B8A" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="600">PROXY</text>
+          <line x1="250" y1="255" x2="300" y2="255" stroke="#845E49" stroke-width="2" stroke-opacity="0.9" marker-end="url(#arrow-traffic)"/>
+          <text x="275" y="247" text-anchor="middle" fill="#845E49" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="600">PROXY</text>
 
           <!-- === 3. HAPROXY LOAD BALANCER === -->
           <g id="topo-haproxy">
-            <rect x="305" y="195" width="130" height="120" rx="6" fill="#1B222B" stroke="#446B8A" stroke-width="2"/>
-            <text x="370" y="224" text-anchor="middle" fill="#446B8A" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700">HAPROXY</text>
+            <rect x="305" y="195" width="130" height="120" rx="6" fill="#1B222B" stroke="#845E49" stroke-width="2"/>
+            <text x="370" y="224" text-anchor="middle" fill="#845E49" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700">HAPROXY</text>
             <text x="370" y="242" text-anchor="middle" fill="#9AA6B5" font-family="IBM Plex Sans,sans-serif" font-size="10" font-weight="600">Load Balancer</text>
             <text x="370" y="258" text-anchor="middle" fill="#3FB27F" font-family="IBM Plex Mono,monospace" font-size="8" font-weight="700">ROUND-ROBIN</text>
             <text x="370" y="273" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Sans,sans-serif" font-size="8">Port 8080 · 5 Backends</text>
-            <text x="370" y="288" text-anchor="middle" fill="#446B8A" font-family="IBM Plex Mono,monospace" font-size="8" id="topo-haproxy-status">Active Routing (5/5)</text>
+            <text x="370" y="288" text-anchor="middle" fill="#845E49" font-family="IBM Plex Mono,monospace" font-size="8" id="topo-haproxy-status">Active Routing (5/5)</text>
           </g>
 
           <!-- === 4. HAPROXY TRAFFIC BRANCHING TO ALL 5 SERVERS === -->
-          <path id="topo-link-app1" d="M 435 220 C 475 220, 470 58, 495 58" fill="none" stroke="#446B8A" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
-          <path id="topo-link-app2" d="M 435 238 C 475 238, 470 158, 495 158" fill="none" stroke="#446B8A" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
-          <path id="topo-link-app3" d="M 435 255 L 495 255" fill="none" stroke="#446B8A" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
-          <path id="topo-link-app4" d="M 435 272 C 475 272, 470 355, 495 355" fill="none" stroke="#446B8A" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
-          <path id="topo-link-app5" d="M 435 290 C 475 290, 470 455, 495 455" fill="none" stroke="#446B8A" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app1" d="M 435 220 C 475 220, 470 58, 495 58" fill="none" stroke="#845E49" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app2" d="M 435 238 C 475 238, 470 158, 495 158" fill="none" stroke="#845E49" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app3" d="M 435 255 L 495 255" fill="none" stroke="#845E49" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app4" d="M 435 272 C 475 272, 470 355, 495 355" fill="none" stroke="#845E49" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
+          <path id="topo-link-app5" d="M 435 290 C 475 290, 470 455, 495 455" fill="none" stroke="#845E49" stroke-width="1.6" stroke-opacity="0.8" marker-end="url(#arrow-traffic)"/>
 
           <!-- === 5. FIVE APPLICATION SERVERS (EQUAL FIRST-CLASS BACKENDS) === -->
           <!-- Server 1 (app1) -->
@@ -1705,10 +1705,10 @@
 
           <!-- Server 2 (app2) -->
           <g id="topo-app2" transform="translate(500,120)">
-            <rect id="topo-app2-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#71889B" stroke-width="1.8"/>
-            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#71889B" id="topo-app2-label">Server-2</text>
+            <rect id="topo-app2-rect" x="0" y="0" width="165" height="76" rx="6" fill="#1B222B" stroke="#9A8976" stroke-width="1.8"/>
+            <text x="82" y="22" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="11" font-weight="700" fill="#9A8976" id="topo-app2-label">Server-2</text>
             <text x="82" y="38" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="9" fill="#9AA6B5">app2 · PORT 5000</text>
-            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#71889B" id="topo-app2-state">HEALTHY</text>
+            <text x="82" y="52" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="9" font-weight="600" fill="#9A8976" id="topo-app2-state">HEALTHY</text>
             <text x="82" y="66" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="8" fill="#6B7787" id="topo-app2-route">Weight: 100 · UP</text>
           </g>
 
@@ -1741,12 +1741,12 @@
 
           <!-- === 6. MONITOR & RECOVERY ENGINE === -->
           <g id="topo-monitor">
-            <rect x="765" y="45" width="220" height="110" rx="6" fill="#1B222B" stroke="#446B8A" stroke-width="1.8"/>
-            <text x="875" y="74" text-anchor="middle" fill="#446B8A" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700">MONITOR &amp; RECOVERY</text>
+            <rect x="765" y="45" width="220" height="110" rx="6" fill="#1B222B" stroke="#845E49" stroke-width="1.8"/>
+            <text x="875" y="74" text-anchor="middle" fill="#845E49" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700">MONITOR &amp; RECOVERY</text>
             <text x="875" y="92" text-anchor="middle" fill="#9AA6B5" font-family="IBM Plex Sans,sans-serif" font-size="10">Intelligent Orchestrator</text>
             <text x="875" y="108" text-anchor="middle" fill="#3FB27F" font-family="IBM Plex Mono,monospace" font-size="9">ML Detection + Isolation Forest</text>
             <text x="875" y="122" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Sans,sans-serif" font-size="9">Self-Healing + Bounded Escalation</text>
-            <text x="875" y="138" text-anchor="middle" fill="#446B8A" font-family="IBM Plex Mono,monospace" font-size="8">:5001 · Active Monitoring</text>
+            <text x="875" y="138" text-anchor="middle" fill="#845E49" font-family="IBM Plex Mono,monospace" font-size="8">:5001 · Active Monitoring</text>
           </g>
 
           <!-- Monitor Probe Lines (Dotted) -->
@@ -1770,7 +1770,7 @@
             <text x="875" y="372" text-anchor="middle" fill="#9AA6B5" font-family="IBM Plex Sans,sans-serif" font-size="10">Session &amp; Telemetry Store</text>
             <text x="875" y="388" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Sans,sans-serif" font-size="9">Incident Records &amp; Server States</text>
             <text x="875" y="404" text-anchor="middle" fill="#6B7787" font-family="IBM Plex Sans,sans-serif" font-size="9">Time-Series History (200s Window)</text>
-            <text x="875" y="420" text-anchor="middle" fill="#446B8A" font-family="IBM Plex Mono,monospace" font-size="8">:6379 · In-Memory DB</text>
+            <text x="875" y="420" text-anchor="middle" fill="#845E49" font-family="IBM Plex Mono,monospace" font-size="8">:6379 · In-Memory DB</text>
           </g>
 
           <!-- Monitor → Redis Link -->
@@ -3694,11 +3694,11 @@ function updateDoughnutChart(chart, labels, data, colors) {
 
 function serverColor(srv) {
   const map = {
-    app1: '#446B8A',
-    app2: '#71889B',
-    app3: '#B28143',
+    app1: '#845E49',
+    app2: '#9A8976',
+    app3: '#A97B3F',
     app4: '#9C7860',
-    app5: '#9BAAAB'
+    app5: '#A1A28C'
   };
   return map[srv] || 'var(--text-sec)';
 }
@@ -3792,11 +3792,11 @@ function initCharts() {
     fill: false
   });
   const mkDatasets = () => [
-    ds('Server-1 (app1)', '#446B8A'),
-    ds('Server-2 (app2)', '#71889B'),
-    ds('Server-3 (app3)', '#B28143'),
+    ds('Server-1 (app1)', '#845E49'),
+    ds('Server-2 (app2)', '#9A8976'),
+    ds('Server-3 (app3)', '#A97B3F'),
     ds('Server-4 (app4)', '#9C7860'),
-    ds('Server-5 (app5)', '#9BAAAB')
+    ds('Server-5 (app5)', '#A1A28C')
   ];
   _chartCpu  = mkLineChart('chart-cpu',  mkDatasets(), 'CPU %');
   _chartMem  = mkLineChart('chart-mem',  mkDatasets(), 'MB');
@@ -4061,7 +4061,7 @@ function renderEventsTable() {
     return;
   }
 
-  const serverColors = { app1: '#446B8A', app2: '#71889B', app3: '#B28143', app4: '#9C7860', app5: '#9BAAAB' };
+  const serverColors = { app1: '#845E49', app2: '#9A8976', app3: '#A97B3F', app4: '#9C7860', app5: '#A1A28C' };
 
   tbody.innerHTML = list.slice(0, 30).map(evt => {
     const ts = evt.timestamp || evt.detected_at || evt.started_at;
@@ -4207,7 +4207,7 @@ function updateTopology(metricsServers) {
         linkEl.setAttribute('stroke-opacity', '0.45');
         linkEl.setAttribute('marker-end', 'url(#arrow-isolated)');
       } else {
-        linkEl.setAttribute('stroke', '#446B8A');
+        linkEl.setAttribute('stroke', '#845E49');
         linkEl.removeAttribute('stroke-dasharray');
         linkEl.setAttribute('stroke-opacity', '0.85');
         linkEl.setAttribute('marker-end', 'url(#arrow-traffic)');
@@ -4377,7 +4377,7 @@ function triggerRecoverySimulation() {
         link.setAttribute('marker-end', 'url(#arrow-isolated)');
       }
       if (cur.step === 8 && link) {
-        link.setAttribute('stroke', '#446B8A');
+        link.setAttribute('stroke', '#845E49');
         link.removeAttribute('stroke-dasharray');
         link.setAttribute('marker-end', 'url(#arrow-traffic)');
       }
@@ -5297,8 +5297,8 @@ function renderAnalytics() {
     unspecified: 'Unspecified / Legacy Restart'
   };
   const stratColorsMap = {
-    cpu_worker_termination: '#446B8A',
-    memory_cleanup: '#71889B',
+    cpu_worker_termination: '#845E49',
+    memory_cleanup: '#9A8976',
     process_reload: '#D9A441',
     disk_cleanup: '#3FB27F',
     container_restart: '#E08A4C',
@@ -5360,7 +5360,7 @@ function renderAnalytics() {
   };
   const outcomeColorsMap = {
     recovered: '#3FB27F',
-    escalated_recovered: '#446B8A',
+    escalated_recovered: '#845E49',
     escalated_failed: '#E08A4C',
     failed: '#D95C5C',
     active: '#D9A441',
@@ -5508,7 +5508,7 @@ function renderAnalytics() {
   const mttrData = closed.filter(i => typeof i.mttr_seconds === 'number').slice(0, 20);
   const mttrLabels = mttrData.map(i => i.incident_id.substring(i.incident_id.lastIndexOf('-') + 1, i.incident_id.lastIndexOf('-') + 7));
   const mttrVals = mttrData.map(i => Number(i.mttr_seconds).toFixed(1));
-  const mttrColors = mttrData.map(i => i.anomaly_type === 'container_crash' ? '#D95C5C' : '#446B8A');
+  const mttrColors = mttrData.map(i => i.anomaly_type === 'container_crash' ? '#D95C5C' : '#845E49');
 
   if (!_chartMttr) {
     _chartMttr = mkBarChart('chart-mttr', mttrLabels, mttrVals, mttrColors, 'seconds');
@@ -5521,7 +5521,7 @@ function renderAnalytics() {
   allInc.forEach(i => { typeCounts[i.anomaly_type || 'unknown'] = (typeCounts[i.anomaly_type || 'unknown'] || 0) + 1; });
   const typeLabels = Object.keys(typeCounts).map(anomalyLabel);
   const typeVals = Object.values(typeCounts);
-  const typeColors = ['#446B8A', '#71889B', '#D9A441', '#E08A4C', '#D95C5C', '#3FB27F', '#9AA6B5', '#6B7787'];
+  const typeColors = ['#845E49', '#9A8976', '#D9A441', '#E08A4C', '#D95C5C', '#3FB27F', '#9AA6B5', '#6B7787'];
 
   if (!_chartIncType) {
     _chartIncType = mkBarChart('chart-inc-type', typeLabels, typeVals, typeColors.slice(0, typeLabels.length), 'incidents');
@@ -5602,7 +5602,7 @@ function renderAnalytics() {
   if (srvTbody) {
     const rows = Object.entries(byServer).map(([s, c]) => {
       const rate = c.total > 0 ? ((c.resolved / c.total) * 100).toFixed(0) + '%' : '—';
-      return `<tr><td class="mono" style="color:${s === 'app1' ? '#446B8A' : '#71889B'};font-weight:700;">${escapeHtml(s.toUpperCase())}</td><td class="mono">${c.total}</td><td class="mono">${c.resolved}</td><td class="mono">${c.active_c}</td><td class="mono" style="color:var(--healthy);">${rate}</td></tr>`;
+      return `<tr><td class="mono" style="color:${s === 'app1' ? '#845E49' : '#9A8976'};font-weight:700;">${escapeHtml(s.toUpperCase())}</td><td class="mono">${c.total}</td><td class="mono">${c.resolved}</td><td class="mono">${c.active_c}</td><td class="mono" style="color:var(--healthy);">${rate}</td></tr>`;
     });
     srvTbody.innerHTML = rows.length ? rows.join('') : `<tr><td colspan="5" class="empty-state">No incident data for this server.</td></tr>`;
   }
@@ -5623,8 +5623,8 @@ function renderAnalytics() {
         const disk = Number(m.disk_percent || 0);
         const lat = m.latency_ms !== null ? Number(m.latency_ms) : null;
         const sname = m.container && m.container.startsWith('app') ? `Server-${m.container.slice(3)} (${m.container})` : m.container;
-        const serverColors = { app1: '#446B8A', app2: '#71889B', app3: '#B28143', app4: '#9C7860', app5: '#9BAAAB' };
-        const sc = serverColors[m.container] || '#446B8A';
+        const serverColors = { app1: '#845E49', app2: '#9A8976', app3: '#A97B3F', app4: '#9C7860', app5: '#A1A28C' };
+        const sc = serverColors[m.container] || '#845E49';
         return `
           <tr>
             <td class="mono" style="font-weight:700;color:${sc};">${escapeHtml(sname)}</td>
@@ -6592,7 +6592,7 @@ function renderLoadTestHistory(history) {
 function overloadBadgeProps(state) {
   const map = {
     'NORMAL': { cls: 'healthy', text: 'NORMAL', bg: 'var(--healthy-dim)', color: 'var(--healthy)' },
-    'HIGH_TRAFFIC_HEALTHY': { cls: 'info', text: 'HIGH TRAFFIC, HEALTHY', bg: 'rgba(79,179,169,0.15)', color: '#71889B' },
+    'HIGH_TRAFFIC_HEALTHY': { cls: 'info', text: 'HIGH TRAFFIC, HEALTHY', bg: 'rgba(79,179,169,0.15)', color: '#9A8976' },
     'EARLY_WARNING': { cls: 'warn', text: 'EARLY WARNING', bg: 'rgba(217,164,65,0.15)', color: '#D9A441' },
     'OVERLOAD': { cls: 'isolated', text: 'OVERLOAD', bg: 'rgba(224,138,76,0.15)', color: '#E08A4C' },
     'CRITICAL': { cls: 'critical', text: 'CRITICAL', bg: 'rgba(217,92,92,0.15)', color: '#D95C5C' },
@@ -7294,7 +7294,7 @@ function recoveryStateBadgeProps(state) {
   const map = {
     'healthy': { label: 'HEALTHY', color: '#27C281', bg: 'rgba(39,194,129,0.12)' },
     'degraded': { label: 'DEGRADED', color: '#F5A623', bg: 'rgba(245,166,35,0.12)' },
-    'recovering': { label: 'RECOVERING', color: '#446B8A', bg: 'rgba(94,155,224,0.12)' },
+    'recovering': { label: 'RECOVERING', color: '#845E49', bg: 'rgba(94,155,224,0.12)' },
     'isolated': { label: 'ISOLATED', color: '#A371F7', bg: 'rgba(163,113,247,0.12)' },
     'failed': { label: 'FAILED', color: '#FF5C5C', bg: 'rgba(255,92,92,0.12)' }
   };
@@ -7305,7 +7305,7 @@ function selfHealingStateBadge(stage) {
   const s = String(stage || 'IDLE').toUpperCase();
   if (s === 'RECOVERED') return '<span class="badge healthy"><span class="badge-dot"></span>RECOVERED</span>';
   if (s === 'RECOVERY_IN_PROGRESS') return '<span class="badge warn" style="animation:tl-pulse 1.5s infinite;"><span class="badge-dot"></span>RECOVERY IN PROGRESS</span>';
-  if (s === 'VERIFICATION') return '<span class="badge" style="background:rgba(79,179,169,0.15);color:#71889B;border:1px solid #71889B;"><span class="badge-dot"></span>VERIFICATION PENDING</span>';
+  if (s === 'VERIFICATION') return '<span class="badge" style="background:rgba(79,179,169,0.15);color:#9A8976;border:1px solid #9A8976;"><span class="badge-dot"></span>VERIFICATION PENDING</span>';
   if (s === 'TRAFFIC_PROTECTED') return '<span class="badge isolated"><span class="badge-dot"></span>TRAFFIC PROTECTED</span>';
   if (s === 'DETECTED') return '<span class="badge warn"><span class="badge-dot"></span>DETECTED</span>';
   if (s === 'RECOVERY_FAILED') return '<span class="badge critical"><span class="badge-dot"></span>RECOVERY FAILED</span>';
@@ -7688,7 +7688,7 @@ function renderPredictionChart() {
         {
           label: 'Observed Telemetry',
           data: actualData,
-          borderColor: '#446B8A',
+          borderColor: '#845E49',
           backgroundColor: 'rgba(94,155,224,0.1)',
           tension: 0.1,
           borderWidth: 2,
